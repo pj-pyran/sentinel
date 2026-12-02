@@ -1,6 +1,25 @@
 Crisis / situation: Syrian Arab Republic
 
---- Report 1: SCPR (2026-12-01) ---
+--- Report 1: Health Cluster (2026-12-02) ---
+KEY ISSUES
+• Situation Overview
+• Public health risks, priorities, needs and
+gaps
+• Advocacy donor briefings and financing
+• Key observations, recommendations on
+responsible coordination and prioritization
+• Polio outbreak
+• Updates of Health Sector Partners –
+Annex 1
+
+--- Report 2: Protection Cluster (2026-12-01) ---
+The July–September 2026 monitoring round (Round 4) consolidated information from 3,604 key informant interviews (KIIs) conducted by 47 contributing partners across all 14 governorates, covering 183 sub-districts and 654 communities. The assessment employed a purposive sampling approach. Geographic coverage was concentrated in Aleppo (38% of KIIs), Idleb (21%) and Rural Damascus (8%). Compared with Round 3, the sample was smaller (3,604 vs. 5,209 KIIs in the consolidated dataset) and its geographic mix shifted, with a lower share of interviews in Ar-Raqqa and Idleb and a higher share in Rural Damascus, Dar’a and Hama. Findings should therefore be interpreted as indicative rather than representative and are considered more robust where multiple key informants provided consistent responses.
+At the national level, the findings indicate that the gradual improvement observed across the first three rounds did not continue in Round 4. After declining between Round 1 and Round 3, reporting increased for most monitored risks, most notably civil documentation challenges, psychological distress, GBV, explosive ordnance (EO) contamination and barriers to information. Analysis of the same 94 sub-districts assessed in both Round 3 and Round 4 shows that these increases persist when the geographic sample is held constant, suggesting that they reflect a genuine deterioration in reporting rather than only a change in where data was collected. The child protection environment was the only major indicator to continue improving.
+More than half of assessed communities (56%) had at least one KI reporting that community members had experienced psychological or emotional abuse or distress. Civil documentation challenges affecting many or all residents were reported in 43% of communities, Housing, Land and Property (HLP) issues in 45%, and restrictions on population movement in 37%. EO contamination within 10 km was reported in 37% of communities, while 33% indicated that incidents of violence against women and girls were heard of often or a lot. One quarter of communities (25%) described the environment for children as bad or very bad, and 17% reported having observed or heard about trafficking, forced labour or slavery-like practices.
+Several sub-districts presented particularly concentrated protection risk profiles. The most notable include Madiq Castle and Kafr Zeita in Hama, Al-Qusayr in Homs, Menbij in Aleppo, Nawa in Dar’a, Kafr Nobol and Ma’arrat An Nu’man in Idleb, and Markaz Darayya, Duma and Haran Al’awameed in Rural Damascus. These locations combine high levels of return with overlapping HLP concerns, EO contamination, GBV, psychological distress and, in several cases, movement restrictions, trafficking risks and adverse conditions for children. Suran, Nawa, Haran Al’awameed and Menbij were also among the priority locations identified in Round 3, indicating persistent hotspots.
+Returnee arrivals continued to be reported in 73% of assessed communities and by 59% of KIs, a level broadly unchanged from Round 3 (59%) following steady declines in earlier rounds. Returns increasingly concentrate in the former front-line areas of southern Idleb and northern Hama, as well as in Rural Damascus, Homs and Deir-ez-Zor, where they coincide with damaged housing, unresolved HLP claims, EO contamination and high psychosocial needs. These conditions continue to limit the prospects for safe, dignified and sustainable return.
+
+--- Report 3: SCPR (2026-12-01) ---
 Executive Summary
 
 Syria’s Consumer Price Index (CPI) rose from 1098.0 points in September to 1137.5 in October 2026. Prices rose by 12.0 per cent between August and October, after increases of 8.1 per cent in September and 3.6 per cent in October. Annual inflation reached 38.0 per cent. Education and rents became more prominent in the monthly increase, alongside continued pressure from energy costs and the exchange rate. The burden varies across households by income, location, the number of students and housing circumstances
@@ -11,7 +30,7 @@ The Syrian pound continued to weaken on the parallel market in October 2026. The
 After adjustment using the national CPI, the real wage fell by 3.2 per cent for a public-sector employee with a university degree and rose by 0.5 per cent for a shop worker and 0.8 per cent for a civil society sector employee with a university degree.
 The monthly household abject poverty line stood at SYP 3.83 million, the lower poverty line at SYP 6.03 million and the upper poverty line at SYP 8.33 million. The wage of a civil society sector employee with a university degree slightly exceeded the lower line and covered about 73 per cent of the upper line.
 
---- Report 2: Protection Cluster (2026-11-30) ---
+--- Report 4: Protection Cluster (2026-11-30) ---
 1. Overview
 Returns continued alongside new and protracted displacement during the third quarter of 2026. UNHCR estimated that approximately 98,000 refugees and 60,000 internally displaced persons (IDPs) returned during July–September, while more than five million people remained internally displaced. Damaged housing, unresolved housing, land and property (HLP) claims, missing civil documentation, explosive ordnance (EO), limited livelihoods and inadequate services continued to undermine safe and sustainable reintegration.
 In southern Syria, Israeli military incursions, localized violence and movement restrictions disrupted civilian access to services, agricultural land and livelihoods, particularly in Quneitra and parts of Dar’a and Rural Damascus. Insecurity also constrained humanitarian access across much of As-Sweida. Against this background, Protection Sector partners recorded a Q3 reach of 688,315 through regular and emergency responses, with activities reported across 244 sub-districts in all 14 governorates.
