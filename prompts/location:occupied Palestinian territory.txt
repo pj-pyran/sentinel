@@ -1,6 +1,10 @@
 Crisis / situation: occupied Palestinian territory
 
---- Report 1: Insecurity Insight (2026-12-01) ---
+--- Report 1: ETC (2026-12-03) ---
+Operation overview
+The WFP-led Emergency Telecommunications Cluster (ETC), now the Telecoms Area of the Logistics and Telecommunications Cluster (LTC), was activated on 31 October 2023 in response to the crisis in Gaza. LTC Telecoms supports humanitarian organizations through shared security communications, connectivity, technical coordination and information management.
+
+--- Report 2: Insecurity Insight (2026-12-01) ---
 Data collected by Insecurity Insight shows that over 3,600 incidents affecting health care took place in the State of Palestine between 07 October 2023 and 31 October 2026. 94% of all incidents were attributed to Israeli forces. In Gaza, where 2,439 incidents affecting health care were recorded, health facilities were damaged 461 times, 794 health workers were killed and 399 arrested. At least 184 incidents have been recorded since the 10 October 2025 ceasefire.
 In the West Bank, where 1,085 incidents affecting health care were recorded, health facilities were damaged 33 times, 13 health workers were killed and 211 arrested while ambulances and health workers were prevented from providing vital medical care to people in need over 670 times.
 View incidents since 2016 on our interactive map. Download the data. Data is continuously updated and numbers may change if/ when further information is made available. See here for methodology. For data enquiries, please get in touch.
@@ -21,12 +25,3 @@ West Bank
 Past briefs: 16-31 October; 01-15 October; 16-30 September; 01-15 September; 19-31 August; 05-18 August; 22 July-04 August; 08-21 July; 24 June-07 July; 10-23 June; 27 May-09 June; 13-26 May; 29 April-12 May; 15-28 April; All
 SHCC Chapters (EN): 2025; 2024; 2023; 2022; 2021. (AR): 2025; 2024; 2023; 2022; 2021.
 Help support the protection of health care by sharing this resource. Please copy and paste this link: https://bit.ly/01-15Nov2026PSEHealth. Visit our website. Join our mailing for the latest resources.
-
---- Report 2: UNICEF (2026-11-30) ---
-Highlights
-
-The update examines the impact of the first major November rains on children and families across the Gaza Strip and the West Bank, including East Jerusalem. In Gaza, more than 226,000 people have been affected by heavy rains, with over 40,000 shelters damaged. In the West Bank, displacement, movement restrictions and economic hardship are leaving vulnerable families less able to cope with winter conditions.
-It highlights the compounded risks for children, including exposure to cold and hypothermia, sewage-contaminated floodwater, disease and disruptions to health, nutrition, education and protection services. A joint flood-risk assessment identified 1,128 families across 17 displacement sites in Gaza requiring relocation support.
-It outlines UNICEF’s integrated winter response for October 2026 to March 2027, including winter clothing already reaching over 110,000 children; flood-mitigation machinery operations reaching 129 displacement sites and approximately 126,870 people; drainage and sewer clearance at 173 locations; tarpaulin support; repairs to 57 flood-affected classrooms; newborn care; and cash assistance to flood-affected families.
-The update calls for the rapid and predictable entry of essential winter supplies, machinery and operating materials, urgent drainage and wastewater infrastructure repairs, protection of children, sustained humanitarian access, and timely, flexible funding. UNICEF requires US$97.5 million for its integrated winter response to reach 540,000 children and their families through March 2027.
-It also presents the funding status of UNICEF’s 2026 Humanitarian Action for Children appeal: USD 746.8 million required, 49.8 per cent funded as of mid-November, with a remaining gap of USD 375.2 million.
