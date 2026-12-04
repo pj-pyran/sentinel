@@ -1,6 +1,12 @@
 Crisis / situation: Sudan
 
---- Report 1: Insecurity Insight (2026-12-03) ---
+--- Report 1: ETC (2026-12-04) ---
+Summary Points
+• LTC Telecoms sustained shared internet connectivity for approximately 1,700 users across 70 humanitarian locations during November, including 44 sites in Port Sudan and 21 in Kassala, while services continued across other operational locations.
+• In Wad Madani, LTC Telecoms separated the shared inter-agency network from WFP’s internal infrastructure, enabling independent management, stronger cybersecurity controls and dedicated service continuity for humanitarian partners.
+• At the Ald-Aim Community Centre, 806 people accessed internet connectivity and mobile-phone charging services during November, while network improvements strengthened service management and usage monitoring to inform future community connectivity planning.
+
+--- Report 2: Insecurity Insight (2026-12-03) ---
 Data collected by Insecurity Insight shows that at least 820 incidents affecting health care took place in Sudan since fighting started between the SAF and RSF in April 2023 and 31 October 2026:
 
 health facilities were attacked and damaged 235 times
@@ -21,19 +27,7 @@ Past briefs: 16-31 October; 01-15 October; 16-30 September; 01-15 September; 19-
 SHCC chapters (EN): 2025; 2024; 2023; 2022; 2021. (AR): 2025; 2024; 2023; 2022; 2021.
 Help support the protection of health care by sharing this resource. Please copy and paste this link: https://bit.ly/01-15Nov2026SDNHealth
 
---- Report 2: UNFPA (2026-12-02) ---
+--- Report 3: UNFPA (2026-12-02) ---
 The humanitarian situation in Sudan deteriorated further in October 2026. Intensified hostilities in Kordofan, renewed displacement across Kordofan, Darfur and Blue Nile, and attacks on civilian and energy infrastructure have strained host communities and disrupted health services. Fuel shortages and electricity outages are undermining the functioning of health facilities, while insecurity and access constraints limit women's and girls' ability to reach life-saving sexual and reproductive health and gender-based violence services. An estimated 8.1 million women of reproductive age, including 805,000 pregnant women, are in need.
 In October, UNFPA and its partners provided nearly 115,000 sexual and reproductive health services across 17 states, including antenatal and postnatal care, family planning, safe deliveries and emergency obstetric and newborn care. More than 89,000 people received gender-based violence prevention and response services, and more than 39,000 women and girls accessed support for the first time through 85 UNFPA-supported women and girls’ safe spaces. Nine communities in Blue Nile and West Kordofan publicly declared their abandonment of female genital mutilation.
 In 2026, UNFPA is appealing for US$129.2 million to meet critical needs in Sudan. Only around 40 per cent of this amount has been received, leaving a gap of US$78 million. Funding shortages have already reduced support to emergency obstetric care facilities in South Kordofan. UNFPA calls for urgent and sustained funding so that women and girls can continue to access the care and protection they need.
-
---- Report 3: OCHA (2026-12-01) ---
-HIGHLIGHTS
-
-As conflict and displacement drive growing humanitarian needs across Blue Nile State, humanitarian organizations are scaling up efforts to provide displaced families with food, safe water, healthcare, cash assistance, emergency shelter and other essential supplies.
-The International Organization for Migration reports that the number of people displaced by insecurity in Blue Nile State this year has more than doubled since mid-October, rising from nearly 120,000 to more than 257,000 as of 25 November. In addition, 10,000 people have crossed into South Sudan over the past two months, according to UNHCR.
-Humanitarian operations face growing constraints due to funding shortfalls, insecurity, restricted access and severe fuel shortages.
-
-SITUATION OVERVIEW
-Since early November 2026, the security situation in Blue Nile State has deteriorated rapidly, particularly in Geisan, Kurmuk, Baw and Wad Al Mahi localities. The situation has been characterized by intensified armed confrontations and drone attacks, resulting in shifting front lines and growing insecurity.
-As a result, humanitarian needs are mounting, with increasing numbers of civilians forced to flee their homes in search of safety and assistance. Drone strikes on Ed Damazine and Ar Rusayris towns on 24 November reportedly killed dozens of civilians and injured many others, while earlier strikes hit fuel stations, displacement sites, health facilities and other civilian infrastructure. Severe fuel shortages have also been reported across the state, with prices increasing rapidly.
-The situation is further compounded by significant rainfall deficits, which have undermined agricultural activities and livelihoods, exacerbated food insecurity and placed additional pressure on already vulnerable communities. Humanitarian partners have also reported that rainfall deficits are driving population movements within the state, as people seek food, livelihood opportunities and access to basic services.

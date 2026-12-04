@@ -1,6 +1,23 @@
 Crisis / situation: Pacific: Drought - Sep 2026
 
---- Report 1: Govt. Fiji (2026-12-03) ---
+--- Report 1: Govt. Tonga (2026-12-04) ---
+No summary available.
+
+--- Report 2: Govt. Fiji (2026-12-03) ---
+No summary available.
+
+--- Report 3: Govt. Tonga (2026-12-03) ---
+Response Highlights Key highlights from across the response which are crucial for readers to know:
+• Deploy drought response teams to Haápai, ‘Eua and Vava’u Islands with desalination plant and water trucks for distribution.
+• Purify and deliver 282,100 Liters of water at Haápai.
+• Purify and deliver 154,000 Liters of water at Vava’u.
+• Pump and deliver 208,000 Liters of water at ‘Eua.
+• Total number of 644,100 Liters has been distributed across these 3 islands.
+
+--- Report 4: Govt. Tonga (2026-12-03) ---
+No summary available.
+
+--- Report 5: Govt. Fiji (2026-12-03) ---
 1.0. HIGHLIGHTS
 • NEOC status on Standby to monitor situation and assist DivEOCs with resource mobilisation.
 • Divisional Emergency Operation Centres are currently monitoring the impact of El Niño.
@@ -9,7 +26,7 @@ Crisis / situation: Pacific: Drought - Sep 2026
 • Batiki District School urgently requires water carting, as a 14-day notice of abatement was issued on September 9, 2026, due to the lack of water supply at the school.
 • The Western Division continues to monitor impacts of prolonged dry weather particularly across maritime communities in Vatulele, Malolo and Yasawa with impacts affecting their daily activities and well being.
 
---- Report 2: Govt. Fiji (2026-12-03) ---
+--- Report 6: Govt. Fiji (2026-12-03) ---
 1. Highlights
 • Emergency Water Supply (EWS) operations are underway across all four divisions to support maritime and
 island communities affected by water shortages, coordinated by the Divisional Commissioners with the Water
@@ -33,7 +50,7 @@ combined population of 2,726, are being facilitated by the Commissioner Northern
 EWS allocation. Support includes the procurement of water tanks, water cartage and bottled water
 for schools. Additional external support will be sought if required
 
---- Report 3: Govt. Fiji (2026-12-03) ---
+--- Report 7: Govt. Fiji (2026-12-03) ---
 1. Highlights
 ● The National Disaster Risk Management Council (NDRMC), chaired by Hon. Mosese Bulitavu,
 met on 30 September 2026 and endorsed key strategic response documents, including the
@@ -50,7 +67,7 @@ Vatulele relief runs (57,100 L total) and is refilling in Suva. Interim water ca
 ● In the Eastern Division, Emergency water carting on Batiki Island has delivered a cumulative total of 90,300 Litres across Batiki District School (62,400 L), Nursing Station (7,200 L), Talatala Residence (10,500 L), and Mua Village (10,200 L). WAF technical teams completed pipeline maintenance and dam inspections on site. MLC Vatulawa has temporarily repositioned to Gau due to rough seas, pending favorable weather to service Naigani Village. Daily monitoring is active for Buliya and Dravuni Islands in Kadavu.
 ● Red Zone population in the Northern Division mapping identifies 1,667,500 L required across 36 locations (541 households, 2,726 people). Critical water depletion at Udu District School (boarding/Year 8 exams) and Cikobia District School has triggered an urgent request for bottled drinking water procurement and barge transfer pumps.
 
---- Report 4: Govt. Fiji (2026-12-03) ---
+--- Report 8: Govt. Fiji (2026-12-03) ---
 1. Highlights
 National Drought Preparedness and Response Plan
 • Members of the Fiji Cluster system through the Cluster Leads provided updates on their proposed
@@ -63,14 +80,14 @@ Draft Multi-Sectoral Damage Assessment Form
 damage assessment form which is expected to be presented at the next Inter-Cluster Coordination Meeting
 scheduled for Thursday 15th October 2026.
 
---- Report 5: Govt. Fiji (2026-12-03) ---
+--- Report 9: Govt. Fiji (2026-12-03) ---
 1. Highlights
 ● The National Emergency Operations Centre (NEOC) maintains full operational oversight of the nationwide supporting the Northern and Western Divisional Emergency Operation Centres El Niño response .
 ● The Inter-Cluster Coordination Meeting was convened today, Thursday 15 October 2026, bringing together national cluster leads, NGOs, and humanitarian partners. The meeting established streamlined reporting protocols to ensure all cluster field interventions are cleared through NEOC and reported directly to respective Divisional EOCs (DivEOCs). This ensures full operational visibility and enables NEOC to capture all non-governmental partner contributions in official Situation Reports and public advisories.
 ● Technical consultations with line agencies remain ongoing to assess operational indicators against the National Drought Framework. This review will advise National Command on potential status escalation from Yellow Standby to AMBER (Crisis Response Phase) to unlock emergency funding and surge mechanisms if conditions deteriorate.
 ● Multi-agency emergency water carting operations are actively underway across outer islands in the Northern and Western Divisions using government vessels (MLC Vatulawa and MLC Vunilagi). To date, over 355,000 litres of potable water have been committed or delivered to vulnerable maritime communities, schools, and health facilities.
 
---- Report 6: Govt. Fiji (2026-12-03) ---
+--- Report 10: Govt. Fiji (2026-12-03) ---
 1. Highlights
 • The National Emergency Operations Centre (NEOC) maintains full operational oversight of the nationwide El Niño response, supporting the Northern and Western Divisional Emergency Operation Centres.
 • Multi-agency emergency water carting operations remain actively underway across outer islands in the Northern and Western Divisions using government vessels (MLC Vatulawa and MLC Vunilagi).
@@ -79,7 +96,7 @@ scheduled for Thursday 15th October 2026.
 • The Water, Sanitation, and Hygiene (WASH) Cluster has submitted its updated Drought Preparedness and Response Plan.
 • Public information outreach continued, including an NDRMO interview on FBC's &quot;Na Vakekeli&quot; talk show; a media-raised water concern in Tabia, Labasa, was actioned by WAF in the Northern Division.
 
---- Report 7: Govt. Fiji (2026-12-03) ---
+--- Report 11: Govt. Fiji (2026-12-03) ---
 1. Highlights
 • The National Emergency Operations Centre (NEOC) maintains full operational oversight of the nationwide El Niño response, supporting the Northern and Western Divisional Emergency Operation Centres.
 • Multi-agency emergency water carting operations remain actively underway across outer islands in the Northern and Western Divisions using government vessels (MLC Vatulawa and MLC Vunilagi).
@@ -96,7 +113,7 @@ scheduled for Thursday 15th October 2026.
 • The WASH Cluster has submitted its updated El Nino Weekly Preparedness and Response Plan.
 • The Divisional EOCs are currently conducting an assessment to verify the El Nino impact on the ground.
 
---- Report 8: Govt. Fiji (2026-12-03) ---
+--- Report 12: Govt. Fiji (2026-12-03) ---
 1. Highlights
 • The National Emergency Operations Centre (NEOC) maintains full operational oversight
 of the nationwide El Niño response, supporting the Northern, Western, Central, and
@@ -112,7 +129,7 @@ Approaching Critical, and 18 (40.9%) Normal. If dry conditions persist, Critical
 2
 projected to reach 59% by late November and 82% by January 2027. 26,100 people are currently affected nationally.
 
---- Report 9: Govt. Fiji (2026-12-03) ---
+--- Report 13: Govt. Fiji (2026-12-03) ---
 Highlights
 
 • State of National Disaster &amp; Emergency Committee Activation: Following the formal declaration of a State of National Disaster on the 18th of November for the 2026 El Niño event, the National Emergency Committee (comprising Permanent Secretaries and key agency Directors) will convene on Monday, 23 November 2026. In the Northern Division, Divisional Heads of Department (HODs), key stakeholders, and development partners convened today (20 November 2026) to align operational responses with active State of Emergency directives.
@@ -123,11 +140,11 @@ Highlights
 • Borehole Depletion &amp; Field Verification Findings: Out of 63 communities citing a borehole as a primary water source or problem area, 54 communities (10,159 residents) are Critical or have completely failed. These discrepancies have been identified between Mineral Resources Department (MRD) desktop records (where government geological maps still list older wells as active) and field reality (where ground inspections show underground water tables have dropped too low or pumps have failed), highlighting an urgent need for physical yield re-testing (measuring hourly pump rates) and rehabilitation. This data will be validated over the next few days.
 • Education Phased Action Plan &amp; Examination Protection: Under the Ministry of Education (MoE) 4-Week El Niño Action Plan (9 Nov – 4 Dec 2026. Schools operated under Stage 2 — Heightened Alert (Open with Restrictions) during Week 11 (16–22 Nov) and will transition to Stage 3 — Closure Readiness (Conditional Opening / Partial Closure) for Week 12 (23–29 Nov). Final Year 12 external examinations take place on Monday, 23 November 2026; schools in affected Northern districts have been advised to bring forward prize-giving ceremonies ahead of possible early closures.
 
---- Report 10: Govt. Fiji (2026-12-03) ---
+--- Report 14: Govt. Fiji (2026-12-03) ---
 Water stress. About 66,700 people face critical or failed community supplies. 92 communities (9,182 people) have no water, including 82 in the North. 27 of 44 WAF sources are critical. WAF carted 13.46 million L in 2,159 trips on 15–21 November.
 National response. The 30-day disaster declaration remains in force, with FJD 20 million redirected and all EOCs at RED. Schools close to students 30 November–4 December. The draft outlook indicates no major rainfall and strong El Niño into early 2027.
 
---- Report 11: Govt. Fiji (2026-12-03) ---
+--- Report 15: Govt. Fiji (2026-12-03) ---
 Response and outlook. National and divisional EOCs are at RED. The disaster declaration runs through 17
 December. Below-normal rainfall is forecast through March–May 2027. Vaturu Dam is at 520.960 m. Overnight
 rationing continues as Nadi and Lautoka prepare for possible Level 3 restrictions.
@@ -135,7 +152,7 @@ Funding and power. FJD 526,711 of the FJD 600,000 Emergency Water Supply budget 
 about FJD 1.67 million left from its emergency grant. Monasavu stands at 725.26 m, 5.26 m above minimum safe
 operating level. EFL is maximising diesel generation to conserve dam water.
 
---- Report 12: UNICEF (2026-12-02) ---
+--- Report 16: UNICEF (2026-12-02) ---
 Situation in numbers
 
 1 million people exposed to drought-related risks across affected Pacific countries
