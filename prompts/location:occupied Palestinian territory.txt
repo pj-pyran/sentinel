@@ -1,27 +1,22 @@
 Crisis / situation: occupied Palestinian territory
 
---- Report 1: ETC (2026-12-03) ---
+--- Report 1: OCHA (2026-12-04) ---
+Key Highlights
+
+Two aid workers were killed in an Israeli drone strike while on duty at a medical clinic, bringing the total number of aid workers killed in Gaza since October 2023 to at least 602, including 15 since the October 2025 ceasefire.
+Critical fuel shortages threaten to further disrupt already severely constrained water and health care services across Gaza. According to the Health Cluster, at least 26 health facilities, including four major referral hospitals, are at risk of exhausting their fuel reserves within seven days.
+Nearly 295,000 households in Gaza need winter shelter assistance, but only 10 per cent of the estimated US$283 million in requirements has been covered through assistance delivered. Even if all anticipated supplies enter Gaza, a funding gap of $144 million (51 per cent) would remain.
+In the West Bank, 110 Palestinians, including 73 children, were displaced in one week due to demolitions for lacking Israeli-issued building permits and settler violence and related access restrictions.
+On 1 December, Israeli settlers carried out arson attacks targeting three Christian religious sites in the West Bank. Since 2020, about 900 settler attacks involving arson have been documented, over a quarter of them in 2026 alone.
+The Water, Sanitation and Hygiene (WASH) Cluster documented 152 settler attacks affecting water and sanitation infrastructure across 80 Palestinian communities between January and October 2026. Nearly 40 per cent of these attacks affected community-level infrastructure.
+
+--- Report 2: ETC (2026-12-03) ---
+The World Food Programme (WFP)-led Emergency Telecommunications Cluster (ETC), now the telecoms area of the Logistics and Telecommunications Cluster (LTC)1 , was activated on 31 October 2023 in response to the crisis in Gaza. This Situation Report provides a monthly update on LTC Telecoms activities.
+Summary Points
+• LTC Telecoms coordinated access between Paltel and humanitarian partners for repairs to three breaks affecting the main fibre route between Khan Younis and Gaza City. Repairs were completed on 17 November, mitigating an imminent risk of widespread internet disruption across Gaza.
+• LTC Telecoms strengthened the common operational picture of telecoms risks by mapping mobile operators’ cell sites against population locations, displacement sites and the Yellow Line. The analysis supports humanitarian access and operational planning by identifying communications infrastructure potentially exposed to disruption.
+• LTC Telecoms continued to strengthen the shared UN security communications system across Gaza, extending standardized VHF radio programming to a 14th UN organization and progressing common-user training and technical work to improve VHF coverage in North Gaza.
+
+--- Report 3: ETC (2026-12-03) ---
 Operation overview
 The WFP-led Emergency Telecommunications Cluster (ETC), now the Telecoms Area of the Logistics and Telecommunications Cluster (LTC), was activated on 31 October 2023 in response to the crisis in Gaza. LTC Telecoms supports humanitarian organizations through shared security communications, connectivity, technical coordination and information management.
-
---- Report 2: Insecurity Insight (2026-12-01) ---
-Data collected by Insecurity Insight shows that over 3,600 incidents affecting health care took place in the State of Palestine between 07 October 2023 and 31 October 2026. 94% of all incidents were attributed to Israeli forces. In Gaza, where 2,439 incidents affecting health care were recorded, health facilities were damaged 461 times, 794 health workers were killed and 399 arrested. At least 184 incidents have been recorded since the 10 October 2025 ceasefire.
-In the West Bank, where 1,085 incidents affecting health care were recorded, health facilities were damaged 33 times, 13 health workers were killed and 211 arrested while ambulances and health workers were prevented from providing vital medical care to people in need over 670 times.
-View incidents since 2016 on our interactive map. Download the data. Data is continuously updated and numbers may change if/ when further information is made available. See here for methodology. For data enquiries, please get in touch.
-Suggested citation: Insecurity Insight. 2026. 01-15 November 2026 Attacks on Health Care in the State of Palestine. Switzerland: Insecurity Insight. https://bit.ly/01-15Nov2026PSEHealth
-Documented incidents
-01-15 November 2026
-The publicly reported incidents below are not a complete nor a representative list of all incidents that affected the provision of health care between 01-15 November 2026. The incidents below have not been verified through ground investigations. There is a delay in reporting incidents due to our open source verification protocol.
-Gaza
-10 November 2026: In Tel al-Hawa neighbourhood, Gaza city and governorate, a home and a workshop near the Jordanian Field Hospital were hit and destroyed by an Israeli airstrike. Attacks near health facilities increase insecurity, disrupting the safe access of patients, staff, transport, and essential supplies. Sources: Quds News Network and Quds News Network I
-12 November 2026: In Khan Yunis city and governorate, Nasser Hospital, supported by the NGO Medical Aid for Palestinians (MAP), was struck by an Israeli airstrike involving two missiles at around 0039hrs, which hit the upper floors of the Yassin Building inside the hospital complex. The strikes directly hit the surgical department, damaging the intensive care wards. The attack killed at least six people, including a doctor and a 13-year-old child, and injured at least 30 others, including patients and health workers. One of the injured, a 20-year-old man, later died from his injuries. One missile failed to explode and remained inside the building, posing an additional threat to patients and health workers. The attack disrupted services in four departments: surgery, inpatient surgical wards, radiology and laboratories. Hospital staff and Civil Defence teams evacuated injured patients and moved other patients to safer departments. Sources: Al Manar, Drop Site News, MAP, MAP I, Libnan News, Quds News Network, Quds News Network I, Quds News Network II, Quds News Network III, UNSCO and WAFA
-West Bank
-01 November 2026: In Masafer Yatta area, Hebron governorate, health workers were surrounded by Israeli settlers and prevented from reaching several residential communities, including Khirbet al-Majaz, obstructing the delivery of medical assistance and depriving residents of access to healthcare services. Sources: Quds News Network and WAFA
-02 November 2026: In Hebron city and governorate, a PRCS ambulance crew was delayed in reaching an injured Palestinian child who had fractured his leg after falling while walking home from school. The child was left waiting for approximately 1 hour and 28 minutes before paramedics reached him and transported him to hospital. Source: Quds News Network
-04 November 2026: In Jenin city and governorate, a female doctor was arrested by Israeli forces. Source: Quds News Network
-07 November 2026: In Al-Dhahiriya city, Hebron governorate, a medical centre was set on fire and damaged by an unidentified perpetrator, who was arrested by Palestinian police following an investigation. Source: WAFA
-09 November 2026: In Burqa village, Nablus governorate, PRCS health workers were prevented by Israeli forces from reaching an injured person and providing medical assistance. Israeli forces also detained three PRCS volunteers while they were performing their humanitarian duties in the town. Sources: Quds News Network, Quds News Network I and WAFA
-12 November 2026: In Khirbet Makhoul area, northern Jordan Valley, a truck belonging to the NGO Norwegian Refugee Council (NRC) was seized by Israeli forces while its crew was providing health units to residents as part of humanitarian assistance to the community. Sources: Negotiation Affairs Department and WAFA
-Past briefs: 16-31 October; 01-15 October; 16-30 September; 01-15 September; 19-31 August; 05-18 August; 22 July-04 August; 08-21 July; 24 June-07 July; 10-23 June; 27 May-09 June; 13-26 May; 29 April-12 May; 15-28 April; All
-SHCC Chapters (EN): 2025; 2024; 2023; 2022; 2021. (AR): 2025; 2024; 2023; 2022; 2021.
-Help support the protection of health care by sharing this resource. Please copy and paste this link: https://bit.ly/01-15Nov2026PSEHealth. Visit our website. Join our mailing for the latest resources.
