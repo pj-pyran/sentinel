@@ -1,10 +1,16 @@
 Crisis / situation: World
 
---- Report 1: PAHO (2026-12-07) ---
+--- Report 1: OCHA (2026-12-07) ---
+Acting early to protect lives and livelihoods
+On 11 June 2026, National Oceanic and Atmospheric Administration (NOAA) formally declared the onset of El Niño, with the World Meteorological Organization (WMO) subsequently confirming on 3 July that El Niño conditions had developed and were expected to strengthen rapidly. The event is expected to continue to strengthen through the end of 2026, peaking in December at potentially unprecedented levels of strength and likely to persist into early 2027. It has already started to compound food insecurity and climate vulnerability through drought, heavy rainfall, flooding and other extreme weather events, and threatens to further deepen humanitarian needs amid severe funding constraints.
+Building on lessons from previous El Niño events, the UN’s Global Emergency Fund CERF is acting early to protect lives and livelihoods ahead of anticipated, emerging and materializing impacts. A significantly expanded anticipatory action portfolio, close monitoring of forecasts and flexible funding tools enable CERF and its partners to deliver timely assistance, reduce humanitarian losses and help limited funding go further.
+El Niño explained: El Niño is a climate pattern of unusual warming of the eastern tropical Pacific Ocean, which has a wide impact across continents. This phenomenon can cause drought, cyclones and floods among others. This can contribute to humanitarian emergencies in countries which do not have sufficient prevention and resilience mechanisms in place. CERF funds life-saving mitigation and responses to such emergencies.
+
+--- Report 2: PAHO (2026-12-07) ---
 Vol. 32, Epi-Week 1-53, 2025 (12/29/2024 to 01/03/2026)
 Updated: 4 December 2026
 
---- Report 2: ETC (2026-12-07) ---
+--- Report 3: ETC (2026-12-07) ---
 Following our initial period of capability development activities, the PWTA is now entering a phase of growth focused on delivering larger-scale and more sustainable emergency telecommunications training and development opportunities across the Pacific region in 2027.
 Through classroom-based training, eLearning, webinars, simulation exercises, and regional knowledge-sharing programmes, this renewed initiative seeks to strengthen the emergency preparedness and response capabilities of telecommunications personnel from NDMOs.
 PWTA aims to bring together Pacific telecoms professionals and emergency responders to enhance collaboration, shared expertise, and collective preparedness for future emergencies.
