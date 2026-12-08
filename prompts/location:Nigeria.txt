@@ -1,11 +1,82 @@
 Crisis / situation: Nigeria
 
---- Report 1: ETC (2026-12-02) ---
-No summary available.
+--- Report 1: IFRC (2026-12-08) ---
+Sources for data marked as Other
+https://punchng.com/plateau-attack-photos-show-victims-as-30-killed-over-1000-houses-burnt/ https://www.thecable.ng/over-60-feared-dead-1000-houses-razed-in-fresh-attack-on-plateau-communities/ https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240 https://leadership.ng/gunmen-kill-3-farmers-in-fresh-plateau-attac/ https://www.legit.ng/nigeria/1745145-plateau-attack-death-toll-rises-80-bodies-communities/ https://www.vanguardngr.com/2026/12/plateau-attacks-they-have-declared-war-on-us-mutfwang/
+Description
+Barkin Ladi, Plateau State, is experiencing its worst violence in years. Attacks started on Thursday night, 3 December 2026. By Saturday they were still going on in some villages, and the toll rose sharply over the weekend. This brief sets out what is known as of Sunday 6 December.
+What happened
 
---- Report 2: UNHCR (2026-11-30) ---
-Cross-border displacement trends
-■ Violence and insecurity in Borno and Yobe States in north-east Nigeria, and in Katsina, Zamfara and Sokoto States in the north-west, have intensified since the start of 2026, driving internal displacement and cross-border movements. By 20 November, around 72,300 Nigerian refugees and asylum-seekers had arrived in Benin and Niger, compared with 66,000 at the end of October.
-■ In Niger, which hosts around 84 per cent of all new arrivals, cumulative arrivals reached 60,800 people, a slight increase from 60,000 at the end of October. In Diffa region, monthly arrivals are accelerating again: 2,300 people arrived between 1 and 20 November, a 92 per cent increase on the 1,200 in October. Cumulative arrivals in Diffa have risen by about 10 per cent since the end of October, from 23,400 to 25,700, indicating renewed displacement pressure. Around 71 per cent of new arrivals are from Borno State and 29 per cent from Yobe State.
-■ Tahoua hosts the largest number of new arrivals, an estimated 35,000 people. Reported monthly arrivals fell from nearly 700 in September to around 400 in October, with none reported in November, but this may reflect under-reporting and restricted access, particularly through Bangui, where restrictions were previously reported. Authorization granted by Niger’s Minister of Interior on 24 November to access Nigerian arrivals in Tahoua and conduct biometric registration should provide clearer, disaggregated data on recent movements, population profiles and protection needs.
-■ Continuing arrivals are compounding already dire humanitarian needs in Niger, which hosted half a million refugees and asylum-seekers as of October 2026, of whom 327,800 (about 65 per cent) are from Nigeria, as well as 548,300 internally displaced persons (IDPs). Diffa and Tahoua, where most new arrivals are concentrated, face insecurity, climate shocks and overstretched services, and host around 611,000 forcibly displaced people.
+Start: Armed assailants attacked communities in Barkin Ladi LGA on the evening of Thursday 3 December 2026. According to the Berom Youth Molders Association (BYM), the first wave lasted until about 4 pm on Friday 4 December.
+New attacks Saturday: Bet and Zargwok were hit on Saturday 5 December. Three people were reportedly killed in Zargwok while Governor Caleb Mutfwang was in the LGA, and houses and a church in Bet were burnt.
+Communities named:
+Gashish District: Kafi Abu, Exland (Gidan/Gindin Akwati), Kakuruk, Kura Berom, Ngar, Kachin, Kuzen, Zat, Razat
+Ropp District: Rakwok
+Also: Bet and Zargwok
+Bokkos: Violence also reached neighboring Bokkos LGA. Gunmen reportedly entered Sandare, in Mangor District, around 4 pm on Friday, burning homes and injuring residents.
+Deaths by community, as of Saturday (BYM): Kakurkek 7, Kuzen 8, Kura Berom 1, Rakok 12 (pregnant women and children among them).
+Destruction: BYM says more than 1,000 houses, churches and food barns have been destroyed since Thursday night.
+Injured: A resident said some injured victims were being treated locally because they had not yet been taken to hospitals with better care.
+
+Request For Assistance
+Government Requests International Assistance: No
+NS Requests International Assistance: No
+Information Bulletin Published
+Planned
+Actions taken by National Society
+General
+
+First Aid
+Evacuation
+Search &amp; Rescue
+Damage/Needs assessment
+RFL
+Psychosocial support services
+Camp management
+
+Summary
+CURRENT BRANCH OPERATIONS Reinforcement of emergency medical response: Today, the Branch deployed one Land Cruiser ambulance to Barkin Ladi, equipped with additional first aid kits, stretchers, and volunteer bibs. ACCESS CONSTRAINTS Operational visibility, rapid needs assessments, and aid delivery remain severely constrained by limited safe access to several unassessed areas and remote villages within Barkin Ladi LGA.
+Actions taken by others
+The state government ordered tighter security. The Commissioner of Police led a joint security deployment to the affected areas. On Saturday 5 December the governor visited displaced residents and promised state and federal help. The state also: suspended all political activity statewide *banned motorcycles after 5 pm and ordered filling stations to stop selling petrol in jerrycans to close, saying the attackers were using motorcycles and jerrycan fuel
+Planned International Response
+DREF: Planned
+Contacts
+Originator
+RASAKI OLATUNDE YINUSA, Disaster Management Officer, rasaki.yinusa@redcrossnigeria.org, tel:07063876751
+NationalSociety
+Benson Agbro, Director, Disaster Management, benson.agbro@redcrossnigeria.org, tel:08023015887
+Federation
+Idaraobong Ekanem, Senior Officer Disaster Management, idaraobong.ekanem@ifrc.org, tel:0706 608 6443
+
+--- Report 2: IFRC (2026-12-08) ---
+Sources for data marked as Other
+NRCS field assessment
+Description
+The Nigerian Red Cross Society (NRCS), Plateau State Branch, continues to provide humanitarian support to vulnerable populations affected by the recent security incident in Barkin Ladi LGA. The incident resulted in displacement, destruction of properties, loss of livelihoods, and increased humanitarian and protection needs.
+Preliminary reports indicate that approximately 34,500 persons have been displaced, while 12 persons are reportedly missing. Among the affected population are pregnant women, children, older persons, and persons with disabilities who require urgent medical care, protection, and psychosocial support.
+Request For Assistance
+Government Requests International Assistance: No
+NS Requests International Assistance: No
+Information Bulletin Published
+No
+Actions taken by National Society
+General
+
+Evacuation
+CTP/Basic needs
+Search &amp; Rescue
+Damage/Needs assessment
+Human remains management and identification
+RFL
+Psychosocial support services
+Camp management
+
+Summary
+The Plateau State Branch has continued the following interventions: Provision of Psychological First Aid (PFA) to affected individuals and families. Hospital visitation and treatment follow-up. Humanitarian support to displaced persons, particularly vulnerable groups. Activation of Restoration of Family Links (RFL) services to trace the 12 missing persons. Continuous registration and profiling of IDPs. Coordination of humanitarian response activities. Engagement with NEMA, SEMA, security personnel, and other relevant stakeholders to facilitate response operations and humanitarian access.
+Contacts
+Originator
+RASAKI OLATUNDE YINUSA, Disaster Management Officer, rasaki.yinusa@redcrossnigeria.org, tel:07063876751
+NationalSociety
+Benson Agbro, Director, Disaster Management, benson.agbro@redcrossnigeria.org, tel:08023015887
+Federation
+Idaraobong Ekanem, Senior Officer Disaster Management, idaraobong.ekanem@ifrc.org, tel:0706 608 6443
