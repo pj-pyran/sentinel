@@ -1,37 +1,12 @@
 Crisis / situation: World
 
---- Report 1: UNHCR (2026-11-26) ---
-Highlights
-1. The Central Mediterranean Route recorded a moderate increase in September, driven by sea arrivals to Italy. Italy registered 3,329 arrivals, 11% more than in August, but 60% fewer than in September 2025. Nationality patterns also shifted : compared with September 2025, when Bangladeshis and Egyptians predominated, the September 2026 profile was led by Algerians, Eritreans, Bangladeshis and Somalis.
-2. Arrivals to Spain increased in September, driven by a rise in arrivals to the Canary Islands in the Western Africa Atlantic Route. Spain recorded 4,229 arrivals during the month, 27% more than in August and 24% more than in September 2025. Arrivals along the Western Africa Atlantic Route increased from 488 in August to 1,970 in September, while arrivals to mainland Spain and the Bale aric Islands along the Western Mediterranean Route declined from 2,832 to 2,259. In Algeria, disembarkations following interceptions or rescue operations increased moderately, from 686 in August to 788 in September, but remained below the 1,405 recorded in September 2025. Overall, Spain recorded 24,646 sea and land arrivals between January and September 2026, 10% fewer than during the same period in 2025.
-3. Maritime movements along the South and South -East Asia Route reached their highest level for the first nine months of any year since systematic tracking began in 2022. Around 6,000 maritime movements were recorded between January and September 2026, alongside an estimated 10,700 land movements. The majority of maritime arrivals occurred along routes between Myanmar and Malaysia, while most estimated land movements were t owards Bangladesh .
+--- Report 1: PAHO (2026-12-07) ---
+Vol. 32, Epi-Week 1-53, 2025 (12/29/2024 to 01/03/2026)
+Updated: 4 December 2026
 
---- Report 2: Insecurity Insight (2026-11-26) ---
-This News Brief bears testimony to the brave survivors who speak about sexual violence by state bodies or conflict actors. Most events of violence are never reported. This compilation is neither complete nor representative of the extent or nature of sexual violence in general. It brings together dispersed accounts about survivors from around the world who broke the silence. Help support our work by sharing this resource with your networks. Please copy and paste this link: https://bit.ly/Oct2026SV
-Past editions: September; August; July; June; May; April; March; February; January; December: November; All
-Please get in touch if you are interested in curated datasets, if you have made a public statement that you would like us to include in this News Brief, to report an incident or if you have additional information on an incident we have reported on. Visit our website, join our mailing list.
-Reporting Sexual Violence
-By state bodies or conflict actors that particularly targets IDPs and refugees, aid, health workers or educators or students among others.
-Africa
-Central African Republic
-01 October 2026: In Bar village, Zemio sub prefecture, Haut-Mbomou prefecture, an unspecified number of women and girls were taken away and sexually assaulted by Wagner Group and their auxiliaries, the &quot;Black Russians' during the evening and throughout the night. The perpetrators had stormed the village in the early hours of the morning, beating and injuring some civilians. Source: Corbeau News
-Kenya
-09 October 2026: In Imenti Central sub-county, Meru county, a three-and-a-half-year-old girl was sexually assaulted by suspected police officers at the Kinjo Police Patrol Base. Following the attack, the child was taken to Nairobi Women’s Hospital in Meru where doctors conducted a medical examination. On 11 November, two officers were taken into custody. Source: People Daily
-Nigeria
-As reported on 08 October 2026: In an undisclosed location in Kaduna state, a woman was reportedly sexually abused by a Kaduna militia after they reportedly abducted her to facilitate a ransom demand for the release of a suspect arrested by police forces. The victim was killed after they collected the ransom. Source: Punch NG
-Asia
-India
-10-11 October 2026: In Delhi city and state, three journalists were sexually harassed by police officers during a protest calling for the resignation of the country’s top election official. Source: Human Rights Watch
-29 October 2026: In Saraikela-Kharsawan district, Saraikela town, Jharkhand state, a woman was raped by a police constable inside Gamharia police station after going there to seek police assistance after a dispute with her husband. The constable was arrested and five police personnel were suspended for negligence. Source: The New Indian Express
-Middle East and North Africa
-Syrian Arab Republic
-11 October 2026: In Hama Hama governorate, a 15-year-old girl from the Alawite sect from Tal Sekkin village was sexually assaulted after being lured away in the evening by a suspected member of the General Security forces along with suspected local individuals . She was later found at the junction of Al-Hemeiri village in a critical physical and psychological condition. There were accusations of attempts to cover up the case, intimidate the girl's family and some villagers, and detain some of them. Source: SOHR
-Yemen
-04 October 2026: In Taiz city and governorate, a Houthi forces member was killed, stripped of clothing and had his private parts exposed, photographed and the images published by mercenaries of the Saudi-led coalition. Source: Yemen News Agency
-The Americas
-Chile
-03 October 2026: At the Naval Maritime Garrisson, Easter Island, a 23-year-old Indigenous Rapa Nui woman was raped by at least four Marine Corps officers in the early hours of the morning during an unauthorised party. Two sergeants were later formally charged with raping the young woman. Source: Biobio Chile
-Haiti
-As reported on 02 October 2026: In Haiti, more than 1,000 women and girls have been raped in 2026 up until 11 September amid the gang violence crisis. Source: Africa News
-As reported on 09 October 2026: In Port-au-Prince city and arrondissement, West department, 2,485 survivors of sexual violence were cared for by Doctors Without Borders (MSF) between January and May 2026, in areas affected by gang conflicts. Source: Le Nouvelliste
-Insecurity Insight. 2026. Reporting Sexual Violence Monthly News Brief, October 2026. Switzerland: Insecurity Insight. https://bit.ly/Oct2026SV
+--- Report 2: ETC (2026-12-07) ---
+Following our initial period of capability development activities, the PWTA is now entering a phase of growth focused on delivering larger-scale and more sustainable emergency telecommunications training and development opportunities across the Pacific region in 2027.
+Through classroom-based training, eLearning, webinars, simulation exercises, and regional knowledge-sharing programmes, this renewed initiative seeks to strengthen the emergency preparedness and response capabilities of telecommunications personnel from NDMOs.
+PWTA aims to bring together Pacific telecoms professionals and emergency responders to enhance collaboration, shared expertise, and collective preparedness for future emergencies.
+The renewed PWTA initiative is built around 4 interconnected Pathways to support capability, readiness, and learning. Together, they provide a practical and scalable framework for strengthening emergency telecommunications preparedness, response capability, and professional development across the Pacific.
+Through partnerships, learning networks, and telecoms-focused capability development initiatives, the PWTA will strengthen collaboration, interoperability, and knowledge exchange, helping to build a resilient and connected emergency telecommunications community across the Pacific. Together, these pathways will create a sustainable and progressive framework that empowers Pacific emergency responders to connect, coordinate, and communicate effectively when communities need them most.
