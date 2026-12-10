@@ -1,97 +1,55 @@
 Crisis / situation: Ukraine
 
---- Report 1: WFP (2026-11-18) ---
-HIGHLIGHTS:
-
-WFP assisted an estimated 504,300 people across its activities in Ukraine in October, including 298,500 people provided with emergency food and cash assistance in frontline areas.
-As Russian forces continued attacks across Ukrainian frontline and urban areas, October saw multiple incidents of hostilities impacting WFP and cooperating partner staff, assets, and infrastructure.
-WFP and UNICEF have begun trialing integrated logistics and programme solutions in Kharkiv region, including shared warehousing and joint frontline deliveries
-
-SITUATION OVERVIEW
-Security Situation:
-
-Russian attacks increase intensity in targeting Ukrainian energy infrastructure and focus on Kyiv city in multiple large-scale attacks, weakening the country and capital further as winter approaches.
-In frontline and border areas, drone attacks against civilian vehicles, humanitarian movements and emergency services continued, including multiple instances of “double tap” strikes impacting emergency response, recovery and repair activities.
-Repeated damage to critical infrastructure across central, eastern, southern and western regions of Ukraine is increasingly affecting the reliability of services supporting humanitarian operations beyond the immediate frontline.
-
-WFP Impact:
-
-The number of armed conflict incidents in Ukraine involving WFP or WFP cooperating partners this year (January – October) is already 81 percent higher than in 2025.
-On 14 October, a WFP cooperating partner staff member of a was killed in an airstrike in the city of Sloviansk (Donetsk region).
-The attack came just one day after a cooperating partner warehouse was attacked in Barvinokve (Kharkiv region) on 13 October, injuring two people and leading to the loss of 23 mt of WFP food.
-In two separate incidents, two trucks belonging to WFP-supported bakeries were attacked by drones in Kherson region on 19 October.
-Deteriorating security conditions in eastern Ukraine are increasingly limiting the willingness and ability of commercial transporters and humanitarian partners to access frontline areas. As such, WFP is increasingly leveraging its own delivery capacity to sustain humanitarian supply lines in frontline areas.
-
---- Report 2: UNHCR (2026-11-18) ---
-POST DISTRIBUTION MONITORING: CASH ASSISTANCE
-As part of its accountability to affected people, UNHCR consistently conducts monitoring exercises during and after service delivery. The post-distribution monitoring (PDM) of UNHCR’s Multi-Purpose Cash Assistance (MPCA) programme in 2025 confirms the relevance, effectiveness and impact of cash assistance in helping conflict-affected households meet their most urgent needs. Key findings from the PDM report include:
-
-Contributes to protection by improving overall living conditions &amp; wellbeing: 57% of recipients reported improved living conditions following receipt of assistance, while 62% reported reduced stress levels.
-Preferred modality: Recipients overwhelmingly preferred cash assistance, with 83% preferring cash only and a further 15% preferring a combination of cash and in-kind support. Only 1% preferred in-kind assistance alone.
-Meets identified needs: Cash assistance enabled households to cover essential needs that otherwise would have remained unmet, including utility bills, rent, clothing, shelter-related expenses, as well as food and healthcare costs.
-Cash assistance delivered in a safe, accessible, accountable, &amp; participatory manner: 96% of recipients reported satisfaction with the assistance process, 96% experienced no difficulties during registration or enrolment, and 98% felt safe receiving, keeping and spending the assistance. • Market resilience: In almost all cases (96%), recipients reported that the goods and services they needed were available in local markets, while 88% reported access to quality goods and services.
-
---- Report 3: World Vision (2026-11-18) ---
-World Vision started working in Ukraine in March 2022 through 6 and now 3 active offices in Ukraine (Kyiv, Dnipro, Mykolaiv), which currently support aid efforts reaching conflict-affected people. While also supported Ukrainian refugees and host communities in Moldova, Romania, and Georgia. WV UCR in Moldova concluded its operations in June 2025 and transitioned to WV Romania registered Moldova Foundation.
-World Vision’s Ukraine Crisis Response and its local partners have reached over 2.4 million people, including more than 1 million children, providing essential support through food, non-food items, cash assistance, protection and education interventions, livelihood, and mental health &amp; psychosocial support programming.
-In 2025, World Vision intentionally incorporated early recovery and economic development into its programming, expanding livelihood opportunities for affected families and creating new jobs.
-Its microfinance arm, VisionFund, is operating in Ukraine in the field of medium- to long-term recovery and development via financing small and medium-sized businesses for further growth, opportunities to generate income and create new jobs.
-Ukraine Crisis Response Goal
-The Ukrainian children, refugees and IDPs, as well as the host communities in Ukraine, Moldova, Romania, and Georgia have the support to overcome the humanitarian consequences of the war crisis.
-UCR Strategic Objectives
-1 Early recovery and economic development opportunities are created for IDP and refugee households, as well as host communities for improved and self-reliant livelihood.
-2 Children, their families and communities benefit from enhanced social protection mechanisms and education opportunities in Ukraine and host countries.
-3 Basic needs of vulnerable children, families and communities affected by the war are met in Ukraine and host countries.
-4 Equitable and complementary partnerships with national and local actors are encultured and promoted to enable them take stronger leadership role in delivering the humanitarian response and managing the transition to rehabilitation and development.
-September 2026 in a glance:
-
-2,809 people reached inside Ukraine (989 families, incl.1,781 children, 838 women, 190 men):
-2,693 – by MHPSS Support;
-63 – by Cash Assistance;
-53 – by Livelihoods Activities.
-
---- Report 4: ACLED (2026-11-18) ---
+--- Report 1: ACLED (2026-12-09) ---
 Ukraine Conflict Monitor  Update
-Russia is targeting Ukrainian healthcare facilities and workers ahead of winter while Ukraine targets Russian oil infrastructure.
-1,789 conflict events
-6% increase compared to last week
-216 incidents of violence targeting civilians
-29% increase compared to last week
-At least 127 civilians killed by targeted violence
-55% increase compared to last week
-1,150 air- and drone strikes
-17% increase compared to last week
-210 shelling events
-18% decrease compared to last week
-427 armed clashes
+Ukraine intensifies its strikes against Russia’s military targets and expands the scope and frequency of its attacks against Russia’s oil infrastructure.
+1,748 conflict events
+8% decrease compared to last week
+170 incidents of violence targeting civilians
+17% decrease compared to last week
+At least 101 civilians killed by targeted violence
+1% increase compared to last week
+1,159 air- and drone strikes
+4% decrease compared to last week
+228 shelling events
+28% decrease compared to last week
+353 armed clashes
 1% decrease compared to last week
-278 Russian attacks on civilian infrastructure
-15% increase compared to last week
+206 Russian attacks on civilian infrastructure
+29% decrease compared to last week
 Number of events and change compared to last week (per target):
-Education: 23 events
-Healthcare: 10 events
-Energy: 73 events
-Residential: 216 events
+Education: 19 events
+Healthcare: 8 events
+Energy: 57 events
+Residential: 159 events
 
-At least nine healthcare facilities came under fire in the Kharkiv, Donetsk, Dnipropetrovsk, and Kherson regions. Strikes on three medical facilities in Kharkiv caused the highest number of casualties. At least 73 people were injured or are suffering acute stress reactions, and 226 patients were relocated. The latest attacks come amid a broader increase in attacks on healthcare facilities and healthcare workers, particularly in front line regions where health services have already been compromised by years of war. ACLED records an all-time high of 63 attacks against healthcare facilities and workers in October, up from 50 events in September. The attacks are likely to continue in November as Russia intensifies its campaign against critical infrastructure and services ahead of winter.
-Ukrainian forces launched long-range strikes against oil refineries in Russia’s Krasnodar, Saratov, Ryazan, Yaroslav, and Nizhny Novgorod regions. They also targeted the Samara oil pumping and dispatch station near Prosvet, a key storage and transit facility within Russia’s oil transportation network. Ahead of the United States-mediated trilateral talks in Abu Dhabi, the attacks likely aim to strengthen Ukraine’s negotiating position.
-
-
-
-2 Nov.
-Zaporizhia — Nine Russian guided aerial bombs strike an aid distribution center, killing at least 55 people, including aid workers, police officers, and first responders, in Komyshuvakha
+Ukrainian forces intensified their campaign against Russia’s aviation, air defense, and military infrastructure in Russia and occupied Ukraine. They launched strikes on Marinovka and Savasleyka air bases and damaged five aircraft at the latter, which hosts Su-34 fighter jets. These strikes come amid a notable increase in Ukrainian strikes against Russian military aviation assets since October, which have targeted Russia’s aerial capabilities by targeting air defense systems, electronic warfare equipment, and radar installations across Russia and occupied parts of Ukraine, including the Luhansk, Donetsk, and Zaporizhzhia regions. Ukraine is likely to sustain these strikes into December, especially in southern and western parts of Russia and occupied eastern and southern Ukraine, where Ukraine has focused its attacks against Russia’s military infrastructure in recent months.
+Ukrainian forces have expanded the scope and frequency of attacks against Russia’s oil infrastructure. ACLED records 31% more refinery strikes in November than in October, with six occurring during the reporting week. Recent attacks increasingly target facilities along supporting pipelines and pumping stations. By repeatedly striking previously targeted refineries, including those in Krasnodar Krai, Volgograd, Ryazan, Rostov, and Samara regions, Ukraine likely aims to further undermine Russia’s oil revenues and exacerbate nationwide fuel shortages. This will increase the likelihood of renewed fuel shortages and potentially broader regional supply disruptions across Russia and occupied Ukraine.
 
 
-6 Nov.
-Kyiv — Russian drones strike Kyiv City’s Northern Bridge, causing damage and temporarily suspending traffic
+
+22 Nov.
+Benghazi — Naval drones operated by Ukraine’s Security Service enter the naval base in the eastern Libyan port of Benghazi and strike the Russian Navy corvette Merkury, triggering several explosions that capsize the vessel.
 
 
-6 Nov.
-Bryansk, Russia — Ukrainian drones strike two Russian Iskander-M launchers and a Pantsir-S1 air-defense system in Bryansk
+22 Nov.
+Zaporizhia — Ukrainian forces strike Russia’s elite Rubikon drone unit in occupied Berdiansk.
 
---- Report 5: UNHCR (2026-11-18) ---
-OPERATIONAL CONTEXT &amp; HIGHLIGHTS:
-• Throughout October, the Russian Federation (RF) continued large-scale aerial attacks across Ukraine, increasingly targeting energy and other critical infrastructure as temperatures dropped and the winter season approached. Repeated attacks damaged energy facilities and disrupted electricity and water provision and other essential services, increasing risks for civilians during the cold season, particularly older people and persons with reduced mobility. According to the UN HRMMU, at least 372 civilians were killed and 1,981 injured in October 2026.
-• Humanitarian operations are increasingly facing security challenges, with at least seven incidents affecting UNHCR partners while implementing UNHCR’s programmes in October. These included strikes impacting humanitarian personnel and operations, damage to humanitarian vehicles and partners’ premises, and repeated damage to interim evacuation points. While no fatalities were reported among UNHCR or partner personnel, the incidents underscore the volatile operational environment and continued risks to humanitarian activities.
-• UNHCR supported the working visit of the delegation of the Ministry of Social Policy, Family and Unity of Ukraine (MoSP) to participate in the 77th session of the UNHCR Executive Committee (ExCom). Speaking at the ExCom session, Minister Uliutin underscored the importance of international humanitarian support to Ukraine, protection of internally displaced people (IDP) and investment in long-term solutions.
-• In the fifth year since the start of the Russian full-scale invasion of Ukraine, and more than 12 years since the war began, UNHCR’s pro gramme in Ukraine increasingly aims to help war-affected people and displaced people to find durable solutions, particularly through housing and strategic protection advocacy.
+
+26 Nov.
+Kyiv — Ukraine repatriates the remains of 250 allegedly Ukrainian service members and returns the remains of 22 service members to Russia.
+
+--- Report 2: OHCHR (2026-12-09) ---
+EXECUTIVE SUMMARY
+1. In the period from 1 June to 30 November 2026, civilian harm resulting from the full-scale armed attack of the Russian Federation against Ukraine increased significantly, reaching levels not seen since early 2022. In each month of the reporting period, the number of civilians killed and injured exceeded that verified in the corresponding month of 2022, 2023, 2024, and 2025. In July 2026, the monthly number of civilian casualties reached its highest level since March 2022.
+2. Attacks on electricity and heating infrastructure significantly intensified in the reporting period, causing extensive damage to energy infrastructure. The attacks caused widespread emergency power outages and forced authorities to adopt scheduled rolling power outages. Extensive outages in fall 2026 started earlier and were more extensive than in 2025.
+3. Attacks on other types of civilian infrastructure also surged. Russian armed forces attacked private commercial companies, shopping centres, railway and port infrastructure, and gas stations in Ukraine. Attacks intensified particularly in and around Kyiv city, where they were near continuous in certain periods. Ukrainian armed forces attacked e-commerce marketplace companies, oil refineries, port infrastructure and data centres in the Russian Federation. Both Russian and Ukrainian Government officials publicly stated that one objective for the increase in some of these attacks was to inflict harm on the economy of the other party, which is not of itself in line with international humanitarian law (IHL).
+4. Along the frontline, attacks on civilians and civilian objects using short-range drones increased dramatically, becoming more widespread both in terms of numbers and areas affected, particularly in Government-controlled territory of Ukraine. Humanitarian workers in Government-controlled territory were killed or injured while delivering assistance or conducting evacuations, and warehouses with humanitarian supplies were destroyed.
+5. The increased use by Russian armed forces of aerial glide bombs in populated areas of Ukraine also contributed to the rise in civilian casualties. In one of the deadliest attacks since 2022, multiple aerial bombs killed dozens of civilians in an underground shelter in Komyshuvakha, Zaporizhzhia region, on 2 November 2026.
+6. A local ceasefire in late October 2026 enabled evacuation of hundreds of people from Oleshky in the area of Kherson region occupied by the Russian Federation. Frequent drone attacks and the presence of landmines had left the population effectively trapped with severe shortages of food, water, medical care and supplies.
+7. Returned Ukrainian POWs experienced severe physical and mental health consequences as a result of the widespread and systematic torture and ill-treatment during captivity, requiring long-term support. POWs held by Ukraine also described torture and ill-treatment, primarily during the initial stages of captivity. Many third-country national POWs held by Ukraine faced prolonged internment and uncertainty about where they would be sent.
+8. The Russian Federation prosecuted at least 491 Ukrainian civilians in occupied territory for alleged treason and espionage in cases that raised multiple concerns under IHL and international human rights law (IHRL), including the use of torture to coerce confessions.
+9. Russian authorities implemented further changes to the education system in occupied territory to instate patriotic and military education aimed at preparing Ukrainian children for military service in the Russian armed forces. They conscripted Ukrainian residents of occupied territory and pressured them to enlist, in violation of IHL.
+10. In occupied territory, the Russian authorities confiscated private property on a large scale; designated human rights organizations as “foreign agents” or “undesirable organizations”; and restricted freedom of expression.
+11. In territory controlled by the Government of Ukraine, criminal proceedings related to collaboration continued to give insufficient attention to the overall adverse impact of the coercive conditions experienced by defendants under occupation. Criminal proceedings regarding expressions deemed to constitute “justification” or “glorification” of the full-scale invasion of Ukraine reflected broad interpretations of these concepts and a limited assessment of the expressions’ actual impact.
+12. The right to conscientious objection continued to be subjected to undue restrictions in law and practice by the Government of Ukraine. Conscientious objectors were prosecuted following their refusal to bear arms, notwithstanding a decision of the Supreme Court of Ukraine affirming that during military service, conscientious objectors should be assigned roles that do not involve the carrying or use of weapons.
