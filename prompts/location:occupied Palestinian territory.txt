@@ -1,85 +1,20 @@
 Crisis / situation: occupied Palestinian territory
 
---- Report 1: WFP (2026-12-10) ---
-HIGHLIGHTS
-
-Winter is compounding Gaza’s already fragile food security situation. Heavy rains and flooding are now destroying shelters and household food stocks, disrupting food distributions and communal kitchens, and leaving families struggling to access, prepare and store food.
-Humanitarian cargo movements into Gaza remained constrained in November, with low offloading rates, particularly
-along the Egypt corridor. Continued reliance on Kerem Shalom, alongside internal movement restrictions, underscores
-the urgent need for expanded, predictable and unimpeded humanitarian access, including direct entry to northern Gaza.
-WFP continues to deliver life-saving food and nutrition assistance, including in flood-affected areas, while prepositioning emergency supplies and supporting access to displacement sites and essential services.
-
---- Report 2: Protection Cluster (2026-12-09) ---
-Context
-September-October 2026 was marked by intensified settler violence across the West Bank, including East Jerusalem, alongside expanded movement and access restrictions, continued operations by the Israeli army, and growing pressure on Palestinian communities and livelihoods.
-The olive harvest took place amid attacks on Palestinian farmers, restricted access to agricultural land, damage to productive assets and crop theft. At the same time, Israeli authorities launched a large-scale, punitive operation in Hebron following a shooting attack on 23 October characterized by the displacement of entire neighborhoods in Hebron city (H1), extensive movement restrictions in the Governorate, and disruptions to essential services, which heightened humanitarian needs, and further constrained humanitarian operations and protective presence activities.
-Hebron operation: Displacement and widespread humanitarian impacts
-Following a shooting attack on 23 October 2026 during which two Israeli soldiers and the two Palestinian alleged attackers were killed, Israeli forces launched a large-scale operation in Hebron. Entire neighbourhoods were subjected to lockdown measures, with more than 3,000 residents reportedly displaced, many of whom sought refuge with relatives or in collective shelters. Lasting until 2 November, it was accompanied by demolitions of residential and commercial structures at the site of the attack, extensive movement restrictions, raids, arrests, home searches, and the reported conversion of residential properties into military positions.
-Reports indicated that hundreds of families lacked adequate shelter, while older persons, persons with disabilities, pregnant women and individuals with chronic health conditions faced heightened risks. Following the withdrawal of Israeli forces, families returning to affected neighbourhoods reported damage to homes and personal belongings.
-The operation also severely disrupted access to education, livelihoods and essential services.
-According to the Ministry of Education, remote learning measures affected hundreds of thousands of students across the Governorate. Local authorities reported widespread economic impacts, including damage to commercial infrastructure and business closures.
-The OPT Protection Cluster activated coordination mechanisms and worked with local actors to identify priority protection concerns. Partners provided case management, protection cash assistance, psychosocial support, dignity kits, and specialized child protection and gender-based violence interventions.
-However, humanitarian actors faced significant operational constraints throughout the operation, limiting assessments, access to affected communities and delivery of assistance. The scale of displacement, destruction of housing and civilian infrastructure, punitive demolitions, and prolonged movement restrictions raised serious protection concerns and underscored the broader humanitarian consequences of security operations conducted in densely populated civilian areas.
-
---- Report 3: UNICEF (2026-12-09) ---
+--- Report 1: UNICEF (2026-12-14) ---
 Highlights
 
-The update examines the second major winter storm in Gaza, including the reported drowning of a five-year-old boy on 2 December, extensive flooding of tents and displacement sites, and heightened risks for children. Some 1.36 million people are living in tents or makeshift shelters, with 400,000 at extremely high flood risk.
-It highlights disruptions to essential services and critical infrastructure, particularly the generator breakdown at the Sheikh Radwan stormwater pumping station, rising disease risks, and temporary closures of child protection, learning and nutrition service points. With UNICEF support, partners restored full pumping at Sheikh Radwan on 4 December, although inflows still exceed pumping capacity and further equipment and repairs are needed. In the West Bank, it draws attention to attacks on water and sanitation infrastructure, displacement and restricted access to essential services.
-It presents updated UNICEF winter response results: winter clothing reaching at least 250,000 children; flood-mitigation machinery reaching 200 displacement sites and approximately 240,000 people; sewer and drainage clearance at 285 locations; over 200,000 distributed to 530 vulnerable sites; 50,000 tarpaulins provided; maintenance completed at 22 learning centres; and health, nutrition, cash and community engagement support.
-It calls for rapid entry of approved winter and flood-mitigation supplies and equipment, urgent repairs at Sheikh Radwan and Sheikh Ejleen, and safe humanitarian access, including to vulnerable communities in the West Bank. UNICEF aims to reach 540,000 children and their families through its integrated winter response to March 2027.
-It also presents the funding status of UNICEF’s 2026 Humanitarian Action for Children appeal: USD 746.8 million required, 49.8 per cent funded as of mid-November, with a remaining gap of USD 375.2 million.
+The update highlights the continuing winter emergency in Gaza, where heavy rain has flooded displacement sites. At least six children have reportedly died from flooding, hypothermia and shelter-related tragedies since November, while flood alerts have affected 575 sites and 48,000 households.
+It reports that the Sheikh Radwan stormwater basin reached 6.35 metres on 10 December before falling to 5.15 metres by 12 December. The risk remains while rain continues; all 11 large dewatering pumps have now been deployed and critical repair equipment has entered Gaza.
+It draws attention to an acute engine oil shortage affecting health and other essential services. Three primary health care centres are already operating without generator oil, at least 26 other health facilities are at risk, and recent power cuts have also reduced water production.
+It presents updated UNICEF winter response results, including 138,525 tarpaulins dispatched, 640,000 winter clothing items dispatched and over 250,000 reaching children, 87,000 thermal blankets being distributed, flood-mitigation machinery reaching 247 sites, and more than 200,000 sandbags distributed to 530 sites. UNICEF and partners aim to reach 540,000 children and their families through March 2027.
+It calls for rapid and sustained entry of winter and flood-mitigation supplies, urgent resolution of engine oil and fuel shortages, critical infrastructure repairs, and improved access to services for vulnerable communities in the West Bank. It also presents the 2026 Humanitarian Action for Children funding status: USD 746.8 million required, 49.8 per cent funded as of mid-November, with a remaining gap of USD 375.2 million.
 
---- Report 4: UNRWA (2026-12-09) ---
-Highlights
-The Gaza Strip
+--- Report 2: OCHA (2026-12-14) ---
+Key Highlights
 
-After the first flooding of the season in early November, a second round of heavy rainfall on 2 December affected at least 16,644 households, including 2,880 households in displacement sites, according to OCHA, damaging shelters, bedding, clothing, and other essential household items. Across all 113 UNRWA collective emergency shelters, 1,898 households were affected, with impacts ranging from minor water accumulation to extensive flooding. Several displaced families from nearby flooded sites temporarily sought refuge in these shelters. Overall, 994 tents and 574 rooms were affected. Khan Younis and Gaza governorates were the hardest hit, accounting for 94 per cent of affected households in UNRWA collective emergency shelters.
-The rainfall caused widespread damage across UNRWA Temporary Learning Spaces, flooding 154 tents and damaging a further 26, particularly in West Khan Younis, West Gaza and Middle Area locations. In addition, 29 classrooms, mainly in the West Middle Area, were occupied by internally displaced persons (IDPs), further reducing the space available for learning. Student attendance was exceptionally low across nine educational areas. No students attended in West Gaza and South Rafah, while only one in eight attended in North Rafah, reflecting significant disruptions to access to education.
-In response, UNRWA and its partners are scaling up emergency preparedness and response measures. Activities include drainage and gully cleaning, clearing sewage networks and manholes, rainwater pipe cleaning, installing sandbag barriers at collective emergency shelters, and distributing tents, tarpaulins, and winter clothing kits. To date, UNRWA has distributed 28,000 winter clothing kits and more than 9,900 tarpaulins to priority groups. Among those prioritised are children aged 3 months to 16 years, households residing in severely deteriorated collective emergency shelters, families living in classrooms that require partitions to ensure privacy, and vulnerable households identified through protection and case management mechanisms.
-On 28 November, the Ministry of Health, UNICEF and UNRWA launched the seasonal influenza vaccination campaign. While the campaign aims to reach 160,000 people, only 12,000 doses have been received in the Gaza Strip to date. UNRWA will vaccinate approximately 1,000-1,500 people from priority groups, including older persons aged 60 years and above, pregnant women, and individuals with chronic diseases or immunocompromising health conditions.
-Critical shortages of lubricant oil and spare parts are having a devastating impact on UNRWA’s logistics capacity and essential infrastructure. More than half of the Agency’s fleet is currently out of service due to the lack of basic maintenance spare parts, including 15 buses, six garbage trucks, four water tankers and dozens of light vehicles. In addition, 20 generators are now nonoperational, forcing health teams in Asmaa, Beach, Bureij and Deir Al-Balah health centres to rely on mobile phone flashlights to continue delivering life-saving care.
-During the reporting period, intensified shelling and demolitions in the Husni area, east of Maghazi Camp, reportedly displaced nearly 400 families. Among them were 20 IDPs sheltering at UNRWA’s Maghazi Prep Boys A School, who fled following a strike by Israeli forces on a nearby building on 19 November. The strike damaged the school's perimeter wall, tents, and windows, as well as nearby UNRWA facilities, including Maghazi Health Centre and Maghazi Prep Boys B School. On 25 November, Maghazi Health Centre and Maghazi Prep Boys B School sustained further damage when a quadcopter dropped explosive devices onto the roof of a nearby building. • Shooting incidents in the vicinity of the so-called Yellow Line of control by Israeli forces, particularly to the west, continue to pose significant risks to both the population and UNRWA personnel operating in these areas, as does the use of drones and quadcopters. On 23 November, an onduty UNRWA staff member was killed when a drone strike by Israeli forces hit a group of people gathered in front of a water well in Jabalia Camp, North Gaza.
-
-The West Bank, including East Jerusalem
-
-Israeli forces renewed the military closure order affecting Jenin, Tulkarm, and Nur Shams camps in the northern West Bank until at least 31 January 2027. The camps have been largely emptied since early 2025 as a result of the ongoing Israeli operation ‘Iron Wall’.
-
-Key points
-The Gaza Strip
-Fatalities and Injuries
-
-Between 7 October 2023 and 29 November 2026, according to the Ministry of Health, as reported by the Health Cluster, 74,795 Palestinians were killed in the Gaza Strip and another 176,370 were injured. This includes 1,727 fatalities and 6,409 injuries between the announcement of a ceasefire agreement on 10 October 2025 and 29 November 2026.
-UNRWA has recorded 397 colleagues killed in the Gaza Strip since the start of the war (312 UNRWA personnel and 85 persons who were supporting UNRWA[2] ), as of 24 November.
-
-Health crisis
-
-Meningitis cases in the Gaza Strip continue to rise, prompting the Ministry of Health to issue an epidemic alert on 24 November. Since mid-October, the World Health Organization has reported more than 592 suspected cases and four deaths based on data from the Early Warning, Alert and Response System daily reporting by hospitals. Two of the deaths occurred in UNRWA collective emergency shelters: Khan Younis Elementary Boys School B and Al-Amal Elementary Girls School. According to line-listed cases compiled by Rapid Response Team members, children under one year of age account for 72.6 per cent of reported cases since October. Gaza and Khan Younis governorates are the most affected, accounting for 51 per cent and 30.5 per cent of reported cases, respectively.
-In response, UNRWA Health and WASH teams are implementing an integrated prevention response. The response combines enhanced surveillance, case detection, referral and infection prevention measures with strengthened water, sanitation, and environmental health interventions in overcrowded shelters, displacement sites, and other high-risk areas. It also includes community health messaging and coordination with the Ministry of Health and partners.
-
-Wash, sanitation and hygiene (WASH) needs
-
-According to the WASH Cluster’s Light Touch Monitoring Survey, completed in October, 85 per cent of the population of the Gaza Strip are experiencing frequent, unpredictable disruptions in access to safe, clean and reliable water for daily drinking, cooking and hygiene. Water insecurity thus remains a significant concern.
-Access to basic hygiene supplies also remains severely constrained, with 76 per cent of households reporting insufficient access to essential hygiene items.
-
-Displacement, site management
-
-UNRWA continues to monitor the movement of displaced persons across displacement sites. A total of 113 UNRWA collective emergency shelters host approximately 60,000 internally displaced persons.
-
-Shelter needs
-
-According to the Shelter Cluster’s latest Fact Sheet of October 2026, an estimated 1.98 million people, representing 94 per cent of the population of the Gaza Strip, require shelter and non-food item assistance.
-
-Operational implications and humanitarian response
-
-Around 10,500 Palestinian UNRWA personnel continue to provide services and assistance to people in the Gaza Strip. In the West Bank, UNRWA also plays a central role with around 4,500 of the Agency’s Palestinian personnel providing education, healthcare and other services to Palestine Refugees.
-All UNRWA international staff are prevented from entering the Occupied Palestinian Territory - the Gaza Strip and the West Bank, including East Jerusalem. This follows the implementation of laws passed by the Israeli parliament on 28 October 2024[3] that purport to prohibit UNRWA’s operations in areas that Israel considers its sovereign territory, including occupied East Jerusalem, and seek to bar any contact by Israeli officials with UNRWA. The Israeli authorities have not granted the Agency’s international staff visas or permits to enter the Occupied Palestinian Territory, including Gaza, since the end of January 2025.
-Since March 2025, the Israeli authorities have been blocking UNRWA from directly bringing humanitarian personnel and aid into the Gaza Strip. Despite the huge needs on the ground, UNRWA was therefore unable to distribute the aid it had pre-positioned outside the Gaza Strip, which included enough food parcels, flour, and shelter supplies for hundreds of thousands of people.
-
-The occupied West Bank, including East Jerusalem
-
-According to OCHA, between 7 October 2023 and 20 November 2026, 1,148 Palestinians – at least 251 of them children – were killed in the West Bank, including East Jerusalem. One hundred and one of them have been killed since the beginning of 2026.
-Israeli forces issued a renewal of the military closure order affecting Jenin, Tulkarm and Nur Shams camps in the northern West Bank, extending the near-total closure of the camps until at least 31 January 2027. As of October 2026, more than 33,000 Palestine Refugees remained forcibly displaced from the three camps, including at least 12,000 children. UNRWA continues to provide adapted services including healthcare and education in alternative locations outside the camps, meeting the essential needs of internally displaced persons.
-The 2026 olive harvest season continued to be the most violent recorded in the West Bank, with attacks on participating Palestinian communities and their agricultural produce. The Humanitarian Country Team of the Occupied Palestinian Territory, including UNRWA, released a joint statement calling on Israeli authorities to protect Palestinians participating in the annual olive harvest.
-On 22 November, the Israeli Civil Administration accompanied by Israeli forces demolished all of the residential and agricultural structures in the Bedouin community of Khirbet Samra in the northern Jordan Valley. According to non-governmental organisations, this marked the 23rd Bedouin and herder community to be displaced since the beginning of 2026.
-On the night of 30 November, Israeli settlers attacked at least three churches in the West Bank, including through attempted arson and the spraying of hostile graffiti. The incidents drew both domestic and international condemnation, including from the Secretary-General of the United Nations.
+Heavy rainfall and strong winds damage or destroy shelters at 510 displacement sites across Gaza, while critically high-water levels at stormwater lagoons heighten the risk of sewage overflow into surrounding communities.
+Joint Distribution Mechanism partners provided emergency assistance to about 5,000 of nearly 33,000 assessed households in Gaza, with response efforts constrained by critical supply shortages and operational challenges.
+Persons with disabilities face mounting barriers to essential services amid flooding and shortages of assistive devices, while a generator breakdown linked to engine oil shortages disrupts specialized rehabilitation services at Sheikh Hamad Hospital for Rehabilitation and Prosthetics.
+Israeli forces kill one Palestinian and injure 83 others during search-and-arrest operations and other raids, amid a 53 per cent decline in Palestinian injuries in this context in 2026 compared with the equivalent period in 2025.
+Israeli forces’ operations and demolitions displace 10 Palestinians, half of them children, while settler attacks on water and electricity infrastructure disrupt access to basic services.
+The 2026 olive harvest draws to a close amid record levels of harvest-related settler violence, with thousands of dunums of olive-planted land remaining inaccessible despite improved coordination arrangements in some areas.

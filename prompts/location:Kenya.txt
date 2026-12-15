@@ -1,6 +1,12 @@
 Crisis / situation: Kenya
 
---- Report 1: IFRC (2026-12-14) ---
+--- Report 1: UNHCR (2026-12-14) ---
+Situation and security overview
+This week (week of 14 December), senior Government officials, including representatives of the Ministry of Education (MoE), are expected to assess the situation on the ground and take decisions on the relocation of the displaced persons from the schools. With the need to restore educational services and ensure safe and dignified accommodation, these decisions are becoming increasingly urgent.
+The ceasefire in southern Ethiopia continues to hold, although the security situation remains fragile. Implementation of the six-point agreement remains uneven, including expansion of the buffer zone on the Ethiopian side, restoration of banking and electricity. Return of displaced populations in safety and dignity is not possible at this stage. Some cross-border trade has resumed, but movements largely continue through informal crossings. Renewed security incidents, including kidnappings, could undermine the fragile peace.
+PACIDA reported a serious child protection case on 11 December involving a displaced child living outside the designated sites. The child is now safe and receiving coordinated case management. The case highlights a wider gap: displaced families staying with relatives or in informal accommodation may be missed by site-centred assistance. Hosting households are under considerable strain, increasing risks of neglect, abuse and exploitation, particularly for children. Priority actions include mapping displaced households outside sites, extending protection monitoring and child protection outreach, raising awareness of reporting and referral channels among community leaders, host families and affected households.
+
+--- Report 2: IFRC (2026-12-14) ---
 SUMMARY OF THE EARLY ACTION PROTOCOL
 The IFRC Disaster Response Emergency Fund (DREF) has approved a total of CHF 945,510 for the implementation of the Kenya Red Cross Society and the Riverian Flood EAP. The approved amount consists of an allocation of CHF 187,362 for readiness, CHF 248,328 for stock prepositioning and CHF 509,965 allocated to implement early actions once the defined triggers are met (for two activations).
 Allocations are made from the Anticipatory Pillar of the DREF, under the DREF appeal code MDR00001. Unearmarked contributions to DREF are encouraged to guarantee enough funding is available for the Early Action Protocols being developed.
@@ -12,7 +18,7 @@ The EAP uses a forecast-based trigger system that combines hydrological and mete
 The trigger methodology provides approximately 7 days of lead time, enabling the implementation of timely anticipatory actions before floodwater reaches critical levels and humanitarian impacts materialize.
 The EAP assumes that forecast skill and river monitoring systems continue to provide reliable and timely information, that communities receive and act upon early warning messages, and that access, resources and operational capacities remain available to implement actions within the lead time. It further assumes effective coordination among KRCS, government agencies and partners to ensure timely activation and delivery of assistance to at-risk populations.
 
---- Report 2: IFRC (2026-12-14) ---
+--- Report 3: IFRC (2026-12-14) ---
 Description of the Event
 Date when the trigger was met
 27-08-2026
