@@ -1,20 +1,15 @@
 Crisis / situation: Somalia: Drought - 2015-2026
 
---- Report 1: FAO (2026-12-03) ---
-Review Summary:
+--- Report 1: WFP (2026-12-14) ---
+KEY FINDINGS
+The national total food and non-food basket costs US$209, 1.3 percent below a year ago and 0.5 percent below October, and has held above $200 since October 2025. This month, cheaper camel milk offset slightly dearer sorghum and cowpeas; over the year, lower sorghum and cowpea prices offset higher goat meat, rice and vegetable oil.
+Puntland recorded the sharpest rise in the food basket (+5.5 percent), as goat meat climbed 22 percent and sorghum 6 percent. In Somaliland, sorghum rose 20 percent after a below-average karan harvest [FEWSNET] and lower-than-expected market volumes [WFP field reports], but cheaper goat meat left the basket 3.7 percent lower. Nationally, camel milk fell 7 percent, consistent with the seasonal rise in deyr milk production [FEWSNET].
+Terms of trade improved for livestock keepers: a goat now buys 94 kg of sorghum, up from 82 kg in October and 88 kg a year ago. Goat prices rose 15.7 percent, led by Puntland (+51%) and Jubaland (+20%), consistent with better livestock body conditions and fewer distress sales during the deyr [FEWSNET]. A day's wage buys 7.6 kg against 8.9 kg a year ago (−15%), with wages flat.
+Diesel eased 4.5 percent to US$1.20 per litre, still 23 percent higher than a year ago and 29 percent above pre-Middle East crisis levels. Jubaland (−11%) and Southwest (−8%) led the fall, after Brent crude averaged 23 percent less in November than in October [EIA] as oil flows through the Strait of Hormuz recovered [AA].
 
-Very dry week across the country. During 24–30 November, rain was reported at only three stations, all in Bari region: Banderbeyla (12.9 mm in 2 rainy days), Bargaal (2.2 mm) and Buruc (2.0 mm). Satellite estimates (IMERG, 25 November–2 December) indicate less than 10 mm over parts of Bari and Lower Juba and only 0.5 mm over the river catchments in Ethiopia.
-Seasonal totals remain above normal at more than half of the stations. By 30 November, 37 stations, 33 of them with a Deyr normal above 15 mm, had already received their full Deyr normal, including Baidoa (405.5 mm, 176% of the Deyr normal), Galkacyo (253.5 mm, 390%) and Banderbeyla (139.6 mm, 348%). Borama (16%), Burao (21%) and Luuq (25%) remain far below normal.
-River levels continue to fall on both the Shabelle and Juba rivers. Belet Weyne fell from 3.00 m on 25 November to 2.60 m today, 3.90 m below its moderate flood-risk level, and Jowhar fell from 3.30 m to 2.40 m. Bulo Burti (1.98 m) and Luuq (2.28 m) eased slightly, while Dollow (2.32 m) shows no net change over the week.
-Flood water in Jowhar district continues to recede. Satellite images show about 30 km² of flood water in Jowhar district, down from about 46 km² last week. Radio Ergo callers (19–25 November) welcomed rains in Galgaduud, Hiraan, Bay, Gedo and Kismayo, but reported the rains tailing off, intense heat and water shortages in parts of Gedo and Bay.
-
---- Report 2: NRC (2026-12-01) ---
-HIGHLIGHTS
-OPERATIONAL OVERVIEW
-Deteriorating humanitarian and funding situation – Conflict, political instability, climate shocks and severe funding constraints deepened humanitarian needs and eroded household coping capacities. With the response only 35.6% funded, essential services, operational reach and emergency preparedness remained under pressure.
-Escalating displacement and protection risks – Approximately 874,000 displacement movements were recorded by October 2026, with conflict accounting for 52% of Q3 movements. Women and girls were affected in 84% of Q3 protection records, highlighting growing vulnerabilities amid insecurity and repeated displacement.
-Critical food insecurity and malnutrition – An estimated 5.4 million people face IPC Phase 3 or worse, including 1.5 million in Emergency (IPC 4). Approximately 1.92 million children are projected to require acute malnutrition treatment, while declining assistance threatens further deterioration.
-Political instability and humanitarian access constraints – Electoral tensions, federal–state disputes, non-state armed actor activity and uncertainty surrounding AUSSOM could intensify insecurity, restrict humanitarian access and trigger further displacement.
-Compounding climate and public health risks – Floods affected over 175,000 people, while 3.4 million faced high flood exposure. Uneven Deyr rainfall and approaching Jilaal conditions increased drought risks, while 3,009 suspected AWD/cholera cases highlighted growing public health concerns.
-Worsening humanitarian outlook – December 2026–March 2027 could bring further deterioration through conflict-related displacement, drought, disease outbreaks and declining assistance, reinforcing the need for scenario-based prioritization, localized early warning, anticipatory action and integrated first-line response.
-NRC reached 14,320 people in October, bringing cumulative reach to 706956 since January 2026, including 424,719 through first-line emergency response. MPCA and ICLA accounted for 95% of October’s reach. NRC supported 45 communities through Group Cash Transfers for locally led El Niño preparedness in Kismayo, Jowhar, South Galkacyo and Adado, coordinated with SoDMA and state-level MoHADM. In Baidoa, NRC continued MPCA, NFI and protection responses to conflict displacement, strengthening integrated assistance through SRF and RMS.
+--- Report 2: OCHA (2026-12-14) ---
+Humanitarian needs in Somalia are rising but the resources needs to respond are dwindling, forcing humanitarian agencies to scale back assistance.
+Somalia is among global hunger hotspots of highest concern. An estimated 5.3 million people are facing acute food insecurity, while 1.92 million children are expected to experience acute malnutrition.
+With the 2026 Humanitarian Response Plan only 37 per cent funded, critical health, nutrition and food security services have been scaled back even as needs continue to rise.
+In 2027, an estimated 5.8 million people are expected to require humanitarian assistance, around 20 per cent more than in 2026. Sustained donor engagement and additional funding will be needed.
+The Somalia Humanitarian Fund (SHF) continues to play a critical role as a flexible financing mechanism, allocating US$25.87 million to meet urgent needs this year.
