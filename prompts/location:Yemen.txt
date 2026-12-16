@@ -1,12 +1,41 @@
 Crisis / situation: Yemen
 
---- Report 1: Health Cluster (2026-12-01) ---
-No summary available.
+--- Report 1: FAO (2026-12-15) ---
+Overview:
+During the second dekad of December 2026, Yemen will continue to experience a gradual decrease in precipitation and temperatures, in line with seasonal trends. While predominantly dry weather supports post-harvest storage, severe nighttime cooling and recurrent frost episodes pose considerable risks to irrigated vegetables, fruit orchards, coffee, qat, and livestock across the Northern and Central Highlands
+Key Concerns:
 
---- Report 2: Health Cluster (2026-12-01) ---
-No summary available.
+Precipitation: Dry conditions are expected to dominate across the Central Highlands, Eastern Plateau, and Tihama Coastal Plains, with cumulative dekadal rainfall remaining below 5 mm. In contrast, episodic showers reaching up to 40 mm are anticipated across Socotra Island. Despite overall dryness, forecast models from the International Research Institute for Climate and Society (IRI) indicate slightly wetter-than-average tendencies relative to the long-term mean, most pronounced across the Central Highlands and northern parts of the Eastern regions.
+Temperature: Amid seasonal cooling ahead of winter, temperatures are expected to show contrasting spatial patterns. While above-average temperatures are likely across coastal areas (with probabilities exceeding 80%), minimum temperatures are projected to drop to 2–4°C across the Northern and Central Highlands, creating a localized, low-probability risk of frost episodes (Fig. 1A).
 
---- Report 3: UNFPA (2026-12-01) ---
-The security situation across Yemen remains highly volatile, with front lines shifting rapidly through Lahj towards Aden Governorate in November. Women and girls are facing heightened health and gender-based violence (GBV) risks as insecurity and shifting front lines disrupt access to healthcare and protection services.
-UNFPA estimates that more than 8,300 pregnant women are among the 376,000 people recently displaced. An estimated 1,000 women are expected to give birth within the next month.
-Road closures, insecurity and interrupted supply routes continue to impede access to and delivery of humanitarian assistance. Nevertheless, since January 2026, UNFPA has provided life-saving reproductive health, protection services and emergency relief to more than 838,000 people. This has been achieved through support to 21 health facilities,14 safe spaces, three women’s shelters, seven youth spaces, two specialized mental health centres and nine newly activated integrated mobile reproductive health and protection teams.
+Implications on Agricultural Livelihoods
+Based on the weather projections, several implications for agricultural livelihoods are anticipated across Yemen:
+Crops and Horticulture
+
+Highlands: Severe frost—predominantly nocturnal—is expected to pose a high risk of freezing damage, leaf scorching, and yield loss to frost-sensitive irrigated winter crops, coffee, and qat.
+Coastal Plains: Mild daytime temperatures favor winter vegetable and fruit production, although elevated humidity will increase pest and disease pressure, while minimal rainfall keeps irrigation requirements high.
+Eastern Plateau and Desert Regions: Rainfed cropping remains dormant. Irrigated winter wheat, citrus, and date palms rely entirely on groundwater extraction, compounding aquifer depletion and fuel or solar pumping costs.
+
+Livestock and Rangelands
+
+Highlands: Freezing overnight temperatures heighten the risk of cold stress and respiratory illness among newborn livestock in poorly insulated shelters, while depleted rangelands increase reliance on stored crop residues and fodder.
+Lowlands and Desert Rangelands: Drying rangelands and scarce surface water points are forcing pastoralists in Al Jawf, Ma’rib, Shabwah, and interior Hadramawt to rely more heavily on water trucking and supplementary concentrate feeding, squeezing household livestock margins.
+
+Fisheries
+
+Red Sea, Gulf of Aden, and Arabian Sea: Sea conditions remain generally favorable for artisanal fishing, though seasonal northeasterly monsoon winds may generate moderate swells around Socotra, warranting routine caution for small boats.
+
+Recommendations and Coping Strategies
+To mitigate these anticipated risks, FAO and partners recommend the following targeted actions:
+
+Authorities: Issue localized frost advisories across highland governorates, coordinate responses to increased pest pressure along the Red Sea and Gulf of Aden coastal plains, and enforce water-saving irrigation measures in groundwater-stressed basins.
+Local Agricultural Offices and Extension Services: Guide highland farmers on immediate frost protection (light evening/pre-dawn irrigation, mulching, row covers/plastic tunnels for nurseries and potatoes, and controlled orchard smudging during clear, calm nights) and promote integrated pest management (IPM) against fungal diseases in Tihama.
+Livestock and Veterinary Services: Advise herders to draft-proof night shelters, keep newborn and pregnant animals indoors overnight, supply high-energy supplementary feed (urea-treated straw, fodder blocks), and administer preventive vaccinations and treatments for cold-induced respiratory illnesses.
+Fishery Associations and Coastal Authorities: Check daily marine wind forecasts for the Gulf of Aden and Socotra before boats depart offshore, and strengthen cold-chain storage to curb post-harvest losses.
+Humanitarian and Development Partners: Expand early warning outreach via SMS, community radio, and Farmer Field Schools, and provide emergency frost-protection supplies (plastic sheeting, mulch, cold-tolerant seeds) alongside livestock fodder.
+
+--- Report 2: IOM (2026-12-14) ---
+SITUATION OVERVIEW
+Yemen’s security and humanitarian situation continued to deteriorate in November as Ansar Allah (AA) forces consolidated territorial gains across southwestern fronts, pushed essential health, water, and food systems toward collapse, and sustained cross-border missile and drone strikes that heightened regional instability. Heavy fighting remained concentrated in Taiz and Lahj alongside ongoing frontline clashes in Marib and Al-Jawf, while AA advances into western Lahj prompted Government of Yemen (GoY) forces to reinforce defenses around Aden. On 30 November, AA sent a peace proposal to Saudi Arabia that calls for a comprehensive ceasefire on land, sea, and air &quot;between Yemen and Saudi Arabia, as well as within Yemen,&quot; but regional security remains precarious with continued cross-border missile and drone strikes through the end of the month.
+79,176 individuals (13,196 households) were recorded to have displaced at least once in IOM DTM tracked governorates this month. Key commercial and humanitarian transport corridors to Taiz City remained blocked or compromised, critically isolating the population, while the Health Emergency Operation Center (HEOC) reported cumulative conflict casualties of 13,924 (11,464 injured and 2,460 deaths) between August and 30 November. Food insecurity and economic hardship worsened due to supply interruptions and severe access restrictions, and higher transport and fuel costs eroded household purchasing power. Although key food items remained available in markets, the cost of the Minimum Food Basket rose by 5 per cent or more across the assessed governorates.
+Despite severe security challenges, movement restrictions, and operational suspensions in frontline areas, IOM sustained its emergency response and multi-sectoral assistance across Yemen in November. Water, sanitation, and hygiene (WASH) interventions reached 26,551 beneficiaries through water supply and sanitation activities while supporting an additional 12,287 households (approximately 73,722 individuals) via IOM-hosted Emergency WASH Common Pipeline. Essential health services were supported across eight governorates, delivering 30,718 primary healthcare consultations. Site management, shelter, and non-food item (NFI) assistance continued across 21 displacement sites in five governorates—reaching approximately 27,689 households (an estimated 141,203 individuals). IOM also completed rehabilitation works at 13 schools in Aden, Lahj, and Taiz, and advanced Cash-for-Work, livelihood, and community cohesion activities. Protection assistance reached approximately 3,817 people across Aden, Marib, and Sana'a, while the Rapid Response Mechanism (RRM) provided RRM kits to 4,708 individuals (556 households) and distributed emergency Multi-Purpose Cash Assistance (MPCA) to 22,442 individuals (3,758 households) across eight governorates.
