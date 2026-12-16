@@ -1,15 +1,20 @@
 Crisis / situation: Haiti
 
---- Report 1: OCHA (2026-11-04) ---
+--- Report 1: OCHA (2026-12-16) ---
 HIGHLIGHTS
 
-1.49 million people displaced in August, up from 1.47 million in April, as the crisis spreads to rural areas and provincial towns.
-335,000 people lack adequate access to health care in Artibonite, where insecurity has forced the closure of 21 health facilities.
-253,725 children aged 6 to 59 months are at risk of acute malnutrition by May 2027. The national prevalence of global acute malnutrition rose from 5.1 per cent in 2023 to 7.4 per cent in 2026.
-Health partners conducted 74,614 medical consultations through 120 mobile clinic deployments.
+More than 30,000 people have been displaced byarmed violence in Carrefour and Port-au-Prince since30 November, according to a partial count by the International Organization for Migration (IOM).
+The Directorate General of Civil Protection (DGPC) andthe Economic and Social Assistance Fund (FAES) areorganizing transport for displaced people to othercommunes in Ouest department and to Sud department.
+Diquini Adventist Hospital has been closed since 11December, and only the maternity ward and emergency department are still operating at Raoul Pierre-Louis Hospital in Carrefour.
+GOAL, Médecins Sans Frontières (MSF) and Mouvman Fanm Vizyonè Dayiti (MOFAVIDA) have suspended activities in and around Carrefour due to access and security constraints.
+About 127,027 children no longer have access toeducation in Carrefour, where about 90 per cent of schools are no longer operating, according to the EducationCluster.
+Markets in Carrefour are disrupted. According to the World Food Programme (WFP), the price of a cup (
+gobelet)of rice (14.5 ounces) has reportedly risen from about US$0.76 to $2.29 (100 to 300 gourdes) at some traders.
 
---- Report 2: WFP (2026-11-04) ---
-SITUATION OVERVIEW
-• Haiti’s humanitarian crisis continued to deepen in September amid persistent insecurity, large-scale displacement, economic deterioration and climaterelated shocks. An estimated 5.8 million people faced acute food insecurity (IPC Phase 3 or above), including 1.8 million in IPC Phase 4. The number of internally displaced persons exceeded 1.49 million, equivalent to approximately 12 percent of the population – while over 200,000 forced repatriations have been recorded in 2026.
-• Insecurity continued to expand beyond Port-auPrince, with intensified clashes between the GSF and armed groups. Attacks, abductions and civilian casualties reported across Artibonite, Centre and other departments disrupted livelihoods, markets and access to basic services. The Central Bank of Haiti projected an eighth consecutive year of economic contraction, with consumer prices rising 17% year-onyear (food contributed 10.6 of the 17 points). Rising prices, limited livelihood opportunities and reduced purchasing power further constrained households’ ability to meet basic needs, placing additional pressure on overwhelmed social services.
-• By the end of September only 10% of the adult population (or roughly 717,000 people) had registered to vote (well below the minimum target). The Provisional Electoral Council appointed a new President of the Council, suggesting further uncertainty over long delayed elections set for December 2026, as insecurity, access constraints and logistical challenges continue to affect the electoral process.
+--- Report 2: UNICEF (2026-12-16) ---
+Highlights
+• Since 30 November, armed confrontations in the communes of Carrefour and Port-au-Prince, Ouest Department, have displaced an estimated 30,421 people (8,006 households), 70 per cent of whom are in displacement sites. Figures remain partial1 .
+• Children and families remaining in Carrefour face acute protection risks and severe disruptions to essential services. Some 16,000 displaced people are reported stranded at the Abraham/Karoli maritime terminal. Ongoing fighting in Gressier commune is also severely restricting humanitarian access.
+• UNICEF is scaling up assistance in Léogâne commune and supporting partner-led interventions in Gressier despite significant access constraints. As of 14 December, 273 hygiene kits had been distributed, approximately 623 displaced people reached with hygiene promotion and 138 people provided with essential primary health care services.
+• UNICEF is mobilizing additional emergency supplies and strengthening operational readiness to expand multisectoral assistance in displacement sites and host communities, and to reach affected populations in Carrefour and Gressier as access conditions permit.
+• Additional flexible funding is urgently needed to scale up child protection, education, water, sanitation and hygiene (WASH), health, nutrition and other cross-sectoral emergency interventions.
