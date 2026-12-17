@@ -1,6 +1,20 @@
 Crisis / situation: Yemen
 
---- Report 1: IOM (2026-12-16) ---
+--- Report 1: FAO (2026-12-17) ---
+Agricultural households in need of assistance
+In November, an estimated 821 104 agricultural households were in need of urgent food and livelihood support. This was split fairly evenly between internationally recognized government-controlled areas and areas controlled by the Sana’a-based authorities. These households need external support to prevent further food security and livelihood degradation.
+Persisting critical food security situation for agricultural households
+The overall food security and livelihoods situation of agricultural households in Yemen continues to be a very serious concern. The summer crop harvest has done little to improve access to food despite favourable prospects, with almost 75 percent of households classified as highly food-insecure in November, similar to the pre-harvest period.
+Economic shocks and income decline
+Yemen’s weak economic outlook for 2026 is also reflected at household level as almost one-third of the agricultural households reported loss of work as a critical shock. Income decline compared to the same period last year was widely reported by two-thirds of agricultural households. Nearly half of the agricultural households relied primarily on casual farm and off-farm work over the six months preceding the survey. About two-thirds reported earning less from their main income source than in the same period a year earlier. In November, nearly half relied primarily on casual work, with 25 percent citing off-farm work and 23 percent citing farm work as their main source of income.
+Crisis and emergency coping
+In November, 85 percent of agricultural households fell into the crisis or emergency livelihood coping categories, including 14 percent in the emergency category. Twenty- two percent had consumed seed stock held for next season.
+Crop livestock and fish production problems
+Marginal improvements were observed in the proportion of households reporting significant crop and livestock production problems compared to July 2026, although the level remains very high at 85 percent and 70 percent respectively. The main difficulties related to lack of irrigation for crop producers and access to feed for livestock producers. The proportion of fishing households facing production difficulties increased by 14 percentage points.
+Expressed needs of agricultural households across Yemen
+About 95 percent of agricultural households expressed a need for assistance in the coming months. The provision of seasonal agricultural support is critical to improving access to food and agricultural livelihoods. While 34 percent of households requested food assistance only, agricultural livelihood support appeared in 41 percent of the assistance packages requested by the households, usually in combination with non-farm and/or food assistance.
+
+--- Report 2: IOM (2026-12-16) ---
 IOM Yemen DTM’s Rapid Displacement Tracking (RDT) tool collects data on estimated numbers of households forced to flee on a daily basis from their locations of origin or displacement, allowing for regular reporting of new displacements in terms of estimated numbers, geography, and needs. It also tracks returnees who returned to their location of origin.
 From 1 January to 12 December 2026, IOM Yemen DTM tracked 71,967 households (HH) (431,802 Individuals) who experienced displacement at least once.
 Between 6 and 12 December 2026, IOM Yemen DTM tracked 828 households (4968 individuals) displaced at least once. The majority of people moved into/within the following governorates and districts:
@@ -17,7 +31,7 @@ Al Hodeidah (74 HHs) – Al Khukhah (31 HHs), Hays (27 HHs), At Tuhayta (7 HHs) 
 
 IOM identified 828 additional households displaced in the previous reporting period, which covered 29 November - 05 December 2026, in the governorates of Aden (449 HHs), Lahj (173 HHs), Ta'iz (92 HHs), Ma'rib (56 HHs), Abyan (25 HHs), Hadramawt (17 HHs), and Shabwah (16 HHs). These figures have been added to the cumulative displacement total recorded since the beginning of the year.
 
---- Report 2: FAO (2026-12-15) ---
+--- Report 3: FAO (2026-12-15) ---
 Overview:
 During the second dekad of December 2026, Yemen will continue to experience a gradual decrease in precipitation and temperatures, in line with seasonal trends. While predominantly dry weather supports post-harvest storage, severe nighttime cooling and recurrent frost episodes pose considerable risks to irrigated vegetables, fruit orchards, coffee, qat, and livestock across the Northern and Central Highlands
 Key Concerns:
