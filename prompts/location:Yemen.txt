@@ -1,6 +1,23 @@
 Crisis / situation: Yemen
 
---- Report 1: FAO (2026-12-15) ---
+--- Report 1: IOM (2026-12-16) ---
+IOM Yemen DTM’s Rapid Displacement Tracking (RDT) tool collects data on estimated numbers of households forced to flee on a daily basis from their locations of origin or displacement, allowing for regular reporting of new displacements in terms of estimated numbers, geography, and needs. It also tracks returnees who returned to their location of origin.
+From 1 January to 12 December 2026, IOM Yemen DTM tracked 71,967 households (HH) (431,802 Individuals) who experienced displacement at least once.
+Between 6 and 12 December 2026, IOM Yemen DTM tracked 828 households (4968 individuals) displaced at least once. The majority of people moved into/within the following governorates and districts:
+
+Aden (449 HHs) – Al Burayqah (327 HHs), Dar Sad (116 HHs), Al Mualla (2 HHs) districts. Most displacements in the governorate originated from Lahj and Ta’iz.
+Lahj (173 HHs) – Tuban (45 HHs), Tur Al Bahah (43 HHs), Al Hawtah (38 HHs) districts. Most displacements in the governorate were internal.
+Ta’iz (92 HHs) – Al Mudhaffar (57 HHs), Sabir Al Mawadim (20 HHs), Salah (8 HHs) districts. All displacements in the governorate were internal.
+
+The majority of people moved from the following governorates and districts:
+
+Lahj (410 HHs) – Al Madaribah Wa Al Aarah (237 HHs), Al Maqatirah (48 HHs), Tur Al Bahah (47 HHs) districts.
+Ta’iz (321 HHs) – Dhubab (90 HHs), Al Waziyah (41 HHs), Al Mudhaffar (36 HHs) districts.
+Al Hodeidah (74 HHs) – Al Khukhah (31 HHs), Hays (27 HHs), At Tuhayta (7 HHs) districts.
+
+IOM identified 828 additional households displaced in the previous reporting period, which covered 29 November - 05 December 2026, in the governorates of Aden (449 HHs), Lahj (173 HHs), Ta'iz (92 HHs), Ma'rib (56 HHs), Abyan (25 HHs), Hadramawt (17 HHs), and Shabwah (16 HHs). These figures have been added to the cumulative displacement total recorded since the beginning of the year.
+
+--- Report 2: FAO (2026-12-15) ---
 Overview:
 During the second dekad of December 2026, Yemen will continue to experience a gradual decrease in precipitation and temperatures, in line with seasonal trends. While predominantly dry weather supports post-harvest storage, severe nighttime cooling and recurrent frost episodes pose considerable risks to irrigated vegetables, fruit orchards, coffee, qat, and livestock across the Northern and Central Highlands
 Key Concerns:
@@ -33,9 +50,3 @@ Local Agricultural Offices and Extension Services: Guide highland farmers on imm
 Livestock and Veterinary Services: Advise herders to draft-proof night shelters, keep newborn and pregnant animals indoors overnight, supply high-energy supplementary feed (urea-treated straw, fodder blocks), and administer preventive vaccinations and treatments for cold-induced respiratory illnesses.
 Fishery Associations and Coastal Authorities: Check daily marine wind forecasts for the Gulf of Aden and Socotra before boats depart offshore, and strengthen cold-chain storage to curb post-harvest losses.
 Humanitarian and Development Partners: Expand early warning outreach via SMS, community radio, and Farmer Field Schools, and provide emergency frost-protection supplies (plastic sheeting, mulch, cold-tolerant seeds) alongside livestock fodder.
-
---- Report 2: IOM (2026-12-14) ---
-SITUATION OVERVIEW
-Yemen’s security and humanitarian situation continued to deteriorate in November as Ansar Allah (AA) forces consolidated territorial gains across southwestern fronts, pushed essential health, water, and food systems toward collapse, and sustained cross-border missile and drone strikes that heightened regional instability. Heavy fighting remained concentrated in Taiz and Lahj alongside ongoing frontline clashes in Marib and Al-Jawf, while AA advances into western Lahj prompted Government of Yemen (GoY) forces to reinforce defenses around Aden. On 30 November, AA sent a peace proposal to Saudi Arabia that calls for a comprehensive ceasefire on land, sea, and air &quot;between Yemen and Saudi Arabia, as well as within Yemen,&quot; but regional security remains precarious with continued cross-border missile and drone strikes through the end of the month.
-79,176 individuals (13,196 households) were recorded to have displaced at least once in IOM DTM tracked governorates this month. Key commercial and humanitarian transport corridors to Taiz City remained blocked or compromised, critically isolating the population, while the Health Emergency Operation Center (HEOC) reported cumulative conflict casualties of 13,924 (11,464 injured and 2,460 deaths) between August and 30 November. Food insecurity and economic hardship worsened due to supply interruptions and severe access restrictions, and higher transport and fuel costs eroded household purchasing power. Although key food items remained available in markets, the cost of the Minimum Food Basket rose by 5 per cent or more across the assessed governorates.
-Despite severe security challenges, movement restrictions, and operational suspensions in frontline areas, IOM sustained its emergency response and multi-sectoral assistance across Yemen in November. Water, sanitation, and hygiene (WASH) interventions reached 26,551 beneficiaries through water supply and sanitation activities while supporting an additional 12,287 households (approximately 73,722 individuals) via IOM-hosted Emergency WASH Common Pipeline. Essential health services were supported across eight governorates, delivering 30,718 primary healthcare consultations. Site management, shelter, and non-food item (NFI) assistance continued across 21 displacement sites in five governorates—reaching approximately 27,689 households (an estimated 141,203 individuals). IOM also completed rehabilitation works at 13 schools in Aden, Lahj, and Taiz, and advanced Cash-for-Work, livelihood, and community cohesion activities. Protection assistance reached approximately 3,817 people across Aden, Marib, and Sana'a, while the Rapid Response Mechanism (RRM) provided RRM kits to 4,708 individuals (556 households) and distributed emergency Multi-Purpose Cash Assistance (MPCA) to 22,442 individuals (3,758 households) across eight governorates.

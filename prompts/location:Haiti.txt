@@ -1,6 +1,9 @@
 Crisis / situation: Haiti
 
---- Report 1: OCHA (2026-12-16) ---
+--- Report 1: IOM (2026-12-17) ---
+Haiti’s context remained marked by continued population movements and mounting humanitarian pressures in November 2026. Forced returns from neighboring and regional countries remained a significant driver of needs during the month, with the cumulative number of forcibly returned migrants in 2026 exceeding 284,000 by the end of November. At the same time, armed violence continued to generate new displacement and protection concerns, further increasing demands on host communities and already stretched services. Heavy rainfall and flooding in southern Haiti further compounded vulnerabilities, causing damage to shelters, loss of household belongings, and disruption to livelihoods and access in affected communities. Against this backdrop, IOM and partners continued to support displaced populations, returning migrants, and host communities through life-saving assistance, while strengthening local capacities to respond to ongoing and emerging humanitarian needs and advance recovery and stabilization efforts where conditions permitted.
+
+--- Report 2: OCHA (2026-12-16) ---
 HIGHLIGHTS
 
 More than 30,000 people have been displaced by armed violence in Carrefour and Port-au-Prince since30 November, according to a partial count by the International Organization for Migration (IOM).
@@ -11,7 +14,7 @@ About 127,027 children no longer have access to ducation in Carrefour, where abo
 Markets in Carrefour are disrupted. According to the World Food Programme (WFP), the price of a cup (
 gobelet) of rice (14.5 ounces) has reportedly risen from about US$0.76 to $2.29 (100 to 300 gourdes) at some traders.
 
---- Report 2: UNICEF (2026-12-16) ---
+--- Report 3: UNICEF (2026-12-16) ---
 Highlights
 • Since 30 November, armed confrontations in the communes of Carrefour and Port-au-Prince, Ouest Department, have displaced an estimated 30,421 people (8,006 households), 70 per cent of whom are in displacement sites. Figures remain partial1 .
 • Children and families remaining in Carrefour face acute protection risks and severe disruptions to essential services. Some 16,000 displaced people are reported stranded at the Abraham/Karoli maritime terminal. Ongoing fighting in Gressier commune is also severely restricting humanitarian access.

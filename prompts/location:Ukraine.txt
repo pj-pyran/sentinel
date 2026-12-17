@@ -1,6 +1,13 @@
 Crisis / situation: Ukraine
 
---- Report 1: Health Cluster (2026-12-16) ---
+--- Report 1: GBV AoR (2026-12-17) ---
+This brief provides an overview of conflict-related sexual violence (CRSV) in Ukraine, including the national legal and policy framework, key response and coordination mechanisms, available support services, and documented gaps in the response.
+Developed as an orientation resource for GBV Workstream partners and colleagues new to the response, it highlights key considerations for ensuring a safe, coordinated and survivor-centred approach to CRSV, guided by the principles of confidentiality, informed choice and do no harm.
+_________________________________________________________________
+У цьому документі представлено огляд сексуального насильства, пов’язаного з конфліктом (СНПК), в Україні, зокрема національної нормативно-правової бази та державної політики, ключових механізмів реагування й координації, доступних послуг підтримки та виявлених прогалин у системі реагування.
+Документ розроблено як ознайомчий матеріал для партнерів Робочого напряму з питань ГЗН та колег, які нещодавно долучилися до реагування. У ньому висвітлено ключові аспекти забезпечення безпечного, скоординованого та орієнтованого на постраждалих підходу до реагування на СНПК із дотриманням принципів конфіденційності, поінформованого вибору та &quot;не нашкодь&quot;.
+
+--- Report 2: Health Cluster (2026-12-16) ---
 The terminology, designations and presentation of information in this publication do not constitute or imply any position by Health Cluster Ukraine or the World Health Organization (WHO) regarding the legal status of any country, territory or city, or the delimitation of boundaries and borders. Dotted or dashed lines on maps represent approximate boundaries.
 While all reasonable measures have been taken to verify the information presented, the material is provided without warranty of any kind. Responsibility for its interpretation and use rests with the reader. Neither Health Cluster Ukraine nor WHO accepts liability for any damages resulting from its use. Data subject to frequent changes, particularly civilian casualty figures, may become outdated rapidly; readers are therefore advised to consult regularly published situation reports for the most recent information.
 Methodology and Data Interpretation
@@ -14,7 +21,7 @@ The findings of this PHSA should be interpreted with due consideration of the ch
 • Data comparability and institutional coverage: Official national statistics, administrative records, international estimates, modelled data and survey findings differ in their methodologies and analytical purposes. National medical statistics may also vary in their coverage of health facilities across different types of ownership and administrative subordination. These differences should be considered when interpreting absolute numbers, proportions and trends.
 • Population estimates and denominators: The limited availability of up-to-date population estimates, including age-sex disaggregated data at subnational level, together with ongoing population displacement, constrains the calculation, interpretation and comparability of epidemiological and health-related indicators. Population-based indicators should therefore be interpreted in relation to the respective source, reference period and territorial coverage.
 
---- Report 2: ACLED (2026-12-15) ---
+--- Report 3: ACLED (2026-12-15) ---
 Ukraine Conflict Monitor Update
 Russia targets one of Ukraine’s key bridges as Ukraine makes territorial gains as part of Operation Whale.
 1,733 conflict events

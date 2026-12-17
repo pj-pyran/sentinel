@@ -1,13 +1,29 @@
 Crisis / situation: Sudan
 
---- Report 1: ABC Sudan (2026-12-14) ---
-The November 2026 Darfur Area-Based Coordination (ABC) Monthly Overview presents key humanitarian developments, operational priorities, response progress and critical service gaps across West, Central, South and North Darfur.
-During the reporting period, coordination efforts focused on supporting the implementation of the integrated food security and nutrition operational plan covering 37 priority localities across Darfur. ABC and OCHA worked with humanitarian partners to identify response capacity, secure operational commitments and monitor assistance delivery.
-The report highlights emerging displacement, escalating food insecurity and malnutrition, disease outbreaks, humanitarian access constraints and gaps in assistance to underserved populations. It also examines the anticipated closure of humanitarian services in December 2026 and the implications for continuity of assistance into 2027.
-Drawing on joint assessments, partner consultations, service mapping and operational monitoring, the report identifies priority areas requiring collective action, resource mobilization and strategic engagement to strengthen humanitarian coverage and accountability to affected population.
+--- Report 1: IFPRI (2026-12-17) ---
+Key Takeaways | November 2026
+Food and agricultural input prices rose across Sudan’s monitored markets in November 2026. Wheat grain, sorghum, millet, wheat flour, rice, lentils, pigeon
+peas, and animal products became more expensive, and the share of traders reporting high availability for most of these commodities fell. Cooking oil, fava
+beans, seeds, fertilizers, and parallel-market fuel also became more expensive. Price differences across states remained pronounced, particularly in Darfur
+and Kordofan, and the parallel-market exchange rate reached roughly twice the official rate.
+In November 2026, 360 merchants were surveyed about commodity prices and availability, out of which 193 merchants provided reflections on various
+market conditions. Of those 193 merchants, 37 percent reported supply chain and logistical challenges, up from 29 percent in October. The share reporting
+financial or liquidity constraints fell from 30 to 27 percent, and the share reporting higher profit margins fell from 34 to 32 percent. Over the next one to three
+months, 69 percent expected to continue their trading as usual, down from 74 percent in October, and 17 percent planned to increase their trade volumes,
+down from 18 percent in October.
 
---- Report 2: WHO (2026-12-14) ---
-Monthly highlights
-• WHO and the Federal Ministry of Health supported integrated dengue vector control campaigns across seven priority localities in Sennar and Blue Nile, reaching more than 719 800 people. The interventions contributed to a 34.5% decline in reported dengue cases during the campaign period, alongside reductions in Aedes mosquito populations.
-• The Doctors of Rahman Emergency Medical Team conducted field missions to provide specialized care to more than 2500 patients and performed over 150 major surgical procedures across four locations, working alongside Sudanese health professionals to extend access to specialized care in conflict-affected communities.
-• WHO-supported maternity hospitals in Khartoum provided 5768 maternal, newborn and reproductive health services for the month of November, including 1901 skilled deliveries and 1345 caesarean sections, helping sustain lifesaving care for women and neonates amid continuing disruptions to health services.
+--- Report 2: Insecurity Insight (2026-12-16) ---
+Data collected by Insecurity Insight shows that at least 837 incidents affecting health care took place in Sudan since fighting started between the SAF and RSF in April 2023 and 30 November 2026. In these incidents, health facilities were attacked and damaged 238 times, 226 health workers were killed, 19 kidnapped and 149 arrested. At least 86 attacks reported armed drones impacting health care.
+View the incidents on our interactive map. Download the data. Data is continuously updated and numbers may change if/ when further information is made available. See here for methodology. For data enquiries, please get in touch. Suggested citation: Insecurity Insight. 2026. 16-30 November 2026 Attacks on Health Care in Sudan. Switzerland: Insecurity Insight. https://bit.ly/16-30Nov2026SDNHealth
+Documented incidents
+16-30 November 2026
+The publicly reported incidents below are not a complete nor a representative list of all incidents that affected the provision of health care between 16-30 November 2026. The incidents below have not been verified through ground investigations. There is a delay in reporting incidents due to our open source verification protocol.
+As reported on 17 November 2026: In Al-Rayl town, Bilel locality, South Darfur state, a health centre was raided and looted by unidentified gunmen during the night, forcing it to suspend its operations. The perpetrators stole laboratory equipment, computers and medicines, worth over 40 million Sudanese pounds. An unspecified number of residents were arrested on suspicion of collaborating with those responsible for the looting. Source: Darfur24
+19 November 2026: In the Shabana Qibli area, Al-Qold locality, Northern state, a pharmacist was shot and killed by unidentified gunmen during an attempted robbery of his car. Source: Radio Dabanga
+19 November 2026: In Al-Mazad neighbourhood, Nyala city, South Darfur state, a site near the Sudanese Relief and Humanitarian Operations Agency building was struck by a SAF drone, killing 27 people. The affected area houses the headquarters of MSF, CARE International, GAMCO, Mercy Corps and the National Initiatives for Development Organization (NIDO). Source: Darfur24
+23 November 2026: In Al-Damazin city, Blue Nile state, three volunteers working with a community initiative at Accident Hospital were arrested by Sudan’s General Intelligence Service. No reason was given for their arrests, though they came amid wider security operations by a joint security unit comprising members of the army, police, and General Intelligence Service across the Blue Nile region. Source: Darfur24
+24 November 2026: In Blue Nile state, an unspecified number of health facilities were damaged during drone strikes on Al Damazin and Al Rusayris towns by an unspecified conflict party. Source: OCHA
+28 November 2026***:***In Al-Laait Jar Al-Nabi town, North Darfur state, a health centre was damaged and rendered out of service following an aerial bombardment by a drone by suspected SAF. An RSF combat vehicle was stationed nearby. Source: Darfur24
+Past briefs: 16-31 October; 01-15 October; 16-30 September; 01-15 September; 19-31 August; 05-18 August; 22 July-04 August; 08-21 July; 24 June-07 July; 10-23 June; 27 May-09 June; 13-26 May; 29 April-12 May; 15-28 April; All
+SHCC chapters (EN): 2025; 2024; 2023; 2022; 2021. (AR): 2025; 2024; 2023; 2022; 2021.
+Help support the protection of health care by sharing this resource. Please copy and paste this link: https://bit.ly/16-30Nov2026SDNHealth
