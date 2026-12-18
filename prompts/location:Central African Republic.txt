@@ -1,22 +1,33 @@
 Crisis / situation: Central African Republic
 
---- Report 1: OCHA (2026-11-20) ---
+--- Report 1: WFP (2026-12-18) ---
+KEY HIGHLIGHTS
+• WFP continued providing food, cash-based assistance, school feeding and resilience support to refugees, internally displaced persons and vulnerable host communities across eastern and northeastern C.A.R..
+• WFP continued to combine humanitarian assistance with investments in school feeding, agricultural livelihoods and resilient food systems, supporting both vulnerable populations and the Government's development priorities.
+SITUATION OVERVIEW
+• The Central African Republic remains affected by a fragile regional environment, with crossborder insecurity linked to the Sudan crisis continuing to drive displacement, refugee inflows and access constraints, particularly in northeastern border areas such as Vakaga.
+• Humanitarian needs remain exceptionally high despite modest improvements in food security conditions. The provisional October 2026 IPC analysis projects 1.89 million people in IPC Phase 3 or above, including 224,493 people in IPC Phase 4 (Emergency).
+• Humanitarian needs in northeastern C.A.R. continue to outpace response capacity. Insecurity and continued arrivals from Sudan and population movements in Vakaga are increasing pressure on humanitarian actors, while access constraints and funding limitations continue to hinder assistance delivery.
+• Internal displacement remains elevated due to insecurity, localized violence and population movements linked to the Sudan crisis. Most displaced people continue to be hosted by families and communities despite growing pressure on already limited resources.
+
+--- Report 2: OCHA (2026-12-16) ---
 HIGHLIGHTS
 
-Despite a still volatile context, some humanitarian movements have resumed around Zémio.
-Infrastructure has been installed in Ouham-Pendé to help prevent agro-pastoral conflicts and reduce tensions between herders and farmers.
-3,900 students received school kits in Kaga-Bandoro and M’brès.
+Humanitarian partners strengthen preparedness and response to the risk of Ebola importation.
+Access to health care compromised for more than 23,000 people following the looting of two health facilities in Zémio.
 
 GENERAL CONTEXT
 Haut-Mbomou Prefecture – South-East
-The security situation remains volatile in the Zémio area, despite a relative improvement recently observed along certain roads around the town. In this context, humanitarian actors have gradually resumed some movements and activities in areas affected by movement restrictions that have been in place since September. A limited resumption of civilian movement has also been observed on the main road corridors, while staff from peripheral health facilities have been able to travel to Zémio to replenish medical supplies. No incidents have recently been reported on these routes. A humanitarian organization also conducted movements along the Zémio-Dembia axis to carry out assessments. Given the continuing volatility of the security environment, humanitarian partners are closely monitoring developments and maintaining existing security and risk-management measures.
-HUMANITARIAN NEEDS AND RESPONSE
-Health
-Haute-Kotto Prefecture – Central
-On 11 November, the United Nations Population Fund (UNFPA) and its partner International Medical Corps (IMC) concluded their campaign providing comprehensive care for women living with obstetric fistula. A total of 33 patients received specialized treatment in Bria, with an 88 per cent success rate. 15 other patients faced transportation challenges in reaching Bria from Ndele in Bamingui-Bangoran Prefecture. To improve access to services in that area, a second two-week campaign is being conducted in Ndele from 12 to 26 November 2026.
-Multi-sector
-Vakaga Prefecture – North-East
-On 11 November, the NGO COHEB, under a labour-intensive work project implemented through the Emergency Project to Support the Stabilization and Recovery of Refugees and Host Communities in the Lake Chad Basin (PASRRC), distributed cash assistance to 400 beneficiaries, including 150 Sudanese refugees and 250 members of host communities. Through the cash-for-work approach, each beneficiary received 30,000 CFA francs to support livelihoods and meet priority household needs.
 
---- Report 2: UNHCR (2026-11-20) ---
-UNHCR's operations in the Central African Republic (CAR) are built on protection through presence, the cornerstone of the humanitarian response. Amid volatile security conditions and the spillover of the crisis in Sudan, UNHCR also remains ready to respond to emergencies. Durable solutions are another top priority supporting the voluntary, safe, and dignified return of Central African refugees, their sustainable reintegration, and their contribution to national development. Together with the Government of CAR and its partners, UNHCR provides protection and multisectoral assistance to internally displaced people (IDPs) and refugees, including Sudanese and Chadian refugees, while promoting durable solutions for Central Africans returning home. Its work is aligned with national priorities: the National Development Plan, the National Strategy for Durable Solutions and the Solutions Support Platform established under the 2022 Yaoundé Declaration.
+The health facilities in Banangui and Tabane, located 65 km and 20 km from Zémio, respectively, were looted and vandalized following military operations conducted from 7 to 10 December. These incidents occurred amid persistent insecurity and repeated attacks on health facilities, compromising access to health care for more than 23,000 people. Fearing further attacks, some residents have been preventively displaced, contributing to a decline in attendance at health facilities and mobile clinics in Zémio. Between 27 November and 10 December, the number of curative consultations dropped from 729 to 444, a 39 per cent decrease.
+
+HUMANITARIAN NEEDS AND RESPONSE
+Multisectoral
+Ouham Prefecture – West
+
+On 9 December, a bushfire of unknown origin destroyed around 100 shelters in Bowaye village, 35 km from Nana-Bakassa. Affected households lost most of their belongings, forcing some to seek refuge with host families. Urgent needs for shelter and essential household items have been reported. The incident risks exacerbating the vulnerability of communities already affected by persistent insecurity, intercommunal tensions and recurrent displacement. Humanitarian partners are mobilizing to conduct a multisectoral needs assessment to inform an appropriate emergency response.
+
+Health
+Mbomou and Haut-Mbomou Prefectures – South-East
+
+To date, no cases of Ebola virus disease (EVD) have been reported in the Central African Republic (CAR). Preparedness and response measures are ongoing in high-risk areas. The World Health Organization (WHO) and the United Nations Children's Fund (UNICEF) are supporting Regional Health Directorate No. 6, particularly in risk communication and community engagement (RCCE). Seven WHO epidemiologists are providing supportive supervision activities in health facilities. In Mbomou Prefecture, preparations are underway to establish an Ebola treatment centre (ETC) in Béma and set up isolation tents in Ouango. UNICEF plans to drill boreholes at high-risk health facilities and is exploring the establishment of childcare facilities within ETCs. In Haut-Mbomou Prefecture, teams have been deployed to Bambouti, community awareness-raising activities have been conducted in Obo, and 15 community health workers have been trained and equipped with kits in Zémio, with support from Solidarités International. Training sessions are also ongoing in Basse-Kotto Prefecture.

@@ -1,6 +1,12 @@
 Crisis / situation: Pacific: Drought - Sep 2026
 
---- Report 1: Govt. Fiji (2026-12-17) ---
+--- Report 1: WFP (2026-12-18) ---
+KEY HIGHLIGHTS
+• Drought impacts are intensifying across the Pacific. Three countries have declared drought emergencies, with worsening water shortages and agricultural losses threatening food security and livelihoods through mid2027. The ongoing cyclone season compounds these risks.
+• WFP is delivering operational support to government-led responses. Emergency supplies have reached Tonga, telecommunications equipment has been deployed to Tonga and Fiji, and drought impact assessments in Fiji are informing government targeting and response planning.
+• WFP is preparing to scale up targeted assistance as needs emerge. Cash transfer arrangements and implementing partnerships are being developed, supported by augmented logistics, telecommunications, and monitoring capacities.
+
+--- Report 2: Govt. Fiji (2026-12-17) ---
 National response and actions
 
 Day 28 of 30. The State of National Disaster runs from 18 November to 17 December 2026. NEOC remains at
@@ -16,7 +22,7 @@ Agriculture and food security. Of 6,752 applicant households, 4,560 have been ve
 Of those verified, 2,347 are severely affected and 2,260 are prioritised for immediate support. The cluster carted
 60,800 L for livestock across 22 operations and placed one 5,000 L tank on Batiki
 
---- Report 2: Govt. Tonga (2026-12-16) ---
+--- Report 3: Govt. Tonga (2026-12-16) ---
 Response Highlights
 Tongatapu Water Distribution
 
