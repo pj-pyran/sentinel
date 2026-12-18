@@ -1,6 +1,24 @@
 Crisis / situation: Yemen
 
---- Report 1: FAO (2026-12-17) ---
+--- Report 1: IFRC (2026-12-18) ---
+A. SITUATION ANALYSIS
+Description of the crisis
+Renewed hostilities across Yemen have sharply worsened an already severe humanitarian crisis. Escalations intensified from August 2026 and has affected several governorates in Yemen, compounding more than a decade of conflict, economic deterioration and weakened public services. The United Nations and humanitarian organizations report that 22.3 million people require humanitarian assistance and protection in 2026; the latest escalation has added large-scale displacement, conflict-related casualties and further disruption to essential services.
+By December 1, the Health Emergency Operations Centre (HEOC) had recorded 13,924 conflict-related casualties, including 11,464 injuries and 2,460 deaths. These figures are provisional and are likely to understate the actual toll.
+Population movement and displacement
+As of 11 December 2026, IOM’s Displacement Tracking Matrix (DTM) had recorded more than 400,000 as a result of the escalation in western Yemen, including more than 77,163 people displaced in November alone.
+Separately, the Ministry of Foreign Affairs and Expatriates reported approximately 80,000 displaced households by the end of September 2026. These figures reflect different reporting periods, geographic coverage and data collection methodologies and should not be aggregated or interpreted as representing Yemen’s total internally displaced population.
+The UN Joint Statement on Yemen, 1 December, reported that around half of those displaced were children, approximately one-third of displaced households were headed by women, and many families had already experienced displacement. These figures represent displacement recorded by DTM in the areas covered by the escalation dataset and should not be interpreted as Yemen’s total internally displaced population. New arrivals are placing additional pressure on already overstretched host communities and displacement sites. UNHCR reported on 23 November that around 75 per cent of displaced families were living in displacement sites, where access to basic services and humanitarian assistance was under increasing pressure.
+Repeated displacement, loss of assets and income, and separation from livelihoods and support networks are further weakening household coping capacity and making it harder for families to meet their basic needs.
+Humanitarian access and essential services
+Humanitarian access and supply routes remain severely constrained. Food, fuel, cooking gas, medicines and clean water are reported to be running low in several governorates. Hospitals are only partially functional or have stopped operating, and only few continue to provide maternal health services. UNICEF has also reported that water production fell by nearly 50 per cent, while food and fuel prices more than doubled; shortages of medicines, fuel, medical oxygen and electricity are threatening emergency, maternal and newborn care. Disruption to roads and supply corridors is affecting both humanitarian deliveries and civilians’ access to essential goods and services.
+Humanitarian outlook
+Continued hostilities, restricted humanitarian access and disruption of commercial supply routes are expected to sustain displacement and further deteriorate humanitarian conditions in the coming months. More than 18.3 million people across Yemen were facing acute food insecurity as of 1 December 2026, with three in four households in accessible areas reportedly unable to meet their basic food needs.
+FEWS Net October 2026 assessment projects emergency levels of food insecurity (IPC Phase 4) in Al Hudaydah, Hajjah, Ta’iz and Lahj through May 2027. A credible risk of Famine (IPC Phase 5) has been identified in Ta’iz City between February and May 2027 should existing conditions persist and access restrictions intensify. This remains a conditional risk rather than the most likely projected outcome.
+The anticipated increase in rainfall and associated risk of localised flooding may further exacerbate vulnerabilities, particularly in displacement sites, where 36 per cent of 1,907 assessed displacement sites were identified as frequently affected by severe flooding.
+These overlapping risks underscore the importance of maintaining emergency response readiness, replenishing relief stocks and ensuring flexible assistance arrangements that can adapt to changing population movements, humanitarian access and emerging needs.
+
+--- Report 2: FAO (2026-12-17) ---
 Agricultural households in need of assistance
 In November, an estimated 821 104 agricultural households were in need of urgent food and livelihood support. This was split fairly evenly between internationally recognized government-controlled areas and areas controlled by the Sana’a-based authorities. These households need external support to prevent further food security and livelihood degradation.
 Persisting critical food security situation for agricultural households
@@ -14,7 +32,7 @@ Marginal improvements were observed in the proportion of households reporting si
 Expressed needs of agricultural households across Yemen
 About 95 percent of agricultural households expressed a need for assistance in the coming months. The provision of seasonal agricultural support is critical to improving access to food and agricultural livelihoods. While 34 percent of households requested food assistance only, agricultural livelihood support appeared in 41 percent of the assistance packages requested by the households, usually in combination with non-farm and/or food assistance.
 
---- Report 2: IOM (2026-12-16) ---
+--- Report 3: IOM (2026-12-16) ---
 IOM Yemen DTM’s Rapid Displacement Tracking (RDT) tool collects data on estimated numbers of households forced to flee on a daily basis from their locations of origin or displacement, allowing for regular reporting of new displacements in terms of estimated numbers, geography, and needs. It also tracks returnees who returned to their location of origin.
 From 1 January to 12 December 2026, IOM Yemen DTM tracked 71,967 households (HH) (431,802 Individuals) who experienced displacement at least once.
 Between 6 and 12 December 2026, IOM Yemen DTM tracked 828 households (4968 individuals) displaced at least once. The majority of people moved into/within the following governorates and districts:
