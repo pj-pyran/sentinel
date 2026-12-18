@@ -1,13 +1,77 @@
 Crisis / situation: Ukraine
 
---- Report 1: GBV AoR (2026-12-17) ---
+--- Report 1: WFP (2026-12-18) ---
+HIGHLIGHTS:
+
+WFP assisted an estimated 488,700 people across its activities in frontline areas of Ukraine in November.
+WFP is preparing for a three-month urban area winter response covering seven Ukrainian cities from January – March.
+As winter arrives, attacks targeting civilian infrastructure, including energy and food production facilities, are adversely affecting the civilian population, domestic food systems, and global food security.
+Security incidents in Ukraine affecting WFP and its cooperating partners are occurring at a rate nearly twice that of 2025, with 69 incidents recorded so far this year.
+
+SITUATION OVERVIEW
+Security Situation:
+
+As winter arrives in Ukraine, November saw a notable uptick in large-scale attacks targeting Ukrainian population centres and energy infrastructure.
+19-20 November saw one of the largest attacks on Kyiv in recent months, with 24 hours of near-constant attacks using drones, ballistic missiles, and cruise missiles. The attacks caused severe disruptions in water and heating supplies across multiple areas of the city.
+Across Ukraine, attacks also caused hundreds of civilian casualties, and damaged energy, transport, industrial, agricultural and residential infrastructure across several other regions, causing electricity outages, public transport disruptions and railway delays.
+
+WFP Impact:
+
+Security incidents affecting WFP and its cooperating partners are occurring at a rate nearly twice that of 2025, with 69 such incidents reported so far this year, already 92 percent higher than the 2025 total.
+
+Food Security Situation:
+
+Attacks against Ukraine’s food industry are negatively impacting the Ukrainian economy, destabilizing domestic food systems, and impacting global food security through upwards pressure on food prices.
+At least 62 attacks against food production facilities and warehouses have reportedly been recorded this year, nearly twice as many as over the past four years combined.
+The Security Council held a high-level meeting on Ukraine on 23 November, where the WFP Executive Director emphasized the global food security impacts of the Black Sea blockade, advocating for a new coordination mechanism to facilitate humanitarian grain shipments from Russia and Ukraine through the Black Sea.
+
+--- Report 2: ACLED (2026-12-18) ---
+Ukraine Conflict Monitor  Update
+Russia strikes energy infrastructure and heat and power generation facilities across Ukraine, while Ukraine carries out strikes on Russia’s oil infrastructure.
+1,566 conflict events
+10% decrease compared to last week
+143 incidents of violence targeting civilians
+37% decrease compared to last week
+At least 89 civilians killed by targeted violence
+26% decrease compared to last week
+1,040 air- and drone strikes
+12% decrease compared to last week
+209 shelling events
+7% decrease compared to last week
+313 armed clashes
+3% increase compared to last week
+230 Russian attacks on civilian infrastructure
+9% decrease compared to last week
+Number of events and change compared to last week (per target):
+Education: 18 events
+Healthcare: 16 events
+Energy: 70 events
+Residential: 161 events
+
+Russia further increased pressure on energy infrastructure during the week, striking gas production and processing facilities, as well as heat and power generation facilities across multiple regions in Ukraine. These included strikes on gas production sites in the Dnipropetrovsk, Kharkiv, and Poltava regions, on oil and gas infrastructure in the Kirovohrad region, and on a combined heat and power plant in Kherson. The attacks left the country bracing for widespread power, water, and heating outages, as a separate attack on Kyiv’s water infrastructure left parts of the city without water. Further strikes are likely and risk disrupting ongoing repairs and maintenance of damaged infrastructure in winter conditions.
+Ukraine carried out multiple strikes on Russian oil infrastructure, including an oil depot in Krasnodar Krai, two oil-refining complexes in the Tyumen and Bashkortostan regions, and oil and gas facilities in the Leningrad region. Ukraine's strikes have reduced Russian refinery processing to post-Soviet lows and driven fuel shortages, which are expected to intensify further.
+
+
+
+9 Dec.
+Rostov, Russia — Ukraine strikes the Atlant Aero plant in Taganrog, which produces components for Russian attack drones, killing 16 people
+
+
+11 Dec.
+Zaporizhia — Russian strikes on public buses kill 27 civilians in Zaporizhia city
+
+
+11 Dec.
+Kyiv— A car bomb in central Kyiv city kills four, including three high-ranking Ukrainian service members
+
+--- Report 3: GBV AoR (2026-12-17) ---
 This brief provides an overview of conflict-related sexual violence (CRSV) in Ukraine, including the national legal and policy framework, key response and coordination mechanisms, available support services, and documented gaps in the response.
 Developed as an orientation resource for GBV Workstream partners and colleagues new to the response, it highlights key considerations for ensuring a safe, coordinated and survivor-centred approach to CRSV, guided by the principles of confidentiality, informed choice and do no harm.
 _________________________________________________________________
 У цьому документі представлено огляд сексуального насильства, пов’язаного з конфліктом (СНПК), в Україні, зокрема національної нормативно-правової бази та державної політики, ключових механізмів реагування й координації, доступних послуг підтримки та виявлених прогалин у системі реагування.
 Документ розроблено як ознайомчий матеріал для партнерів Робочого напряму з питань ГЗН та колег, які нещодавно долучилися до реагування. У ньому висвітлено ключові аспекти забезпечення безпечного, скоординованого та орієнтованого на постраждалих підходу до реагування на СНПК із дотриманням принципів конфіденційності, поінформованого вибору та &quot;не нашкодь&quot;.
 
---- Report 2: Health Cluster (2026-12-16) ---
+--- Report 4: Health Cluster (2026-12-16) ---
 The terminology, designations and presentation of information in this publication do not constitute or imply any position by Health Cluster Ukraine or the World Health Organization (WHO) regarding the legal status of any country, territory or city, or the delimitation of boundaries and borders. Dotted or dashed lines on maps represent approximate boundaries.
 While all reasonable measures have been taken to verify the information presented, the material is provided without warranty of any kind. Responsibility for its interpretation and use rests with the reader. Neither Health Cluster Ukraine nor WHO accepts liability for any damages resulting from its use. Data subject to frequent changes, particularly civilian casualty figures, may become outdated rapidly; readers are therefore advised to consult regularly published situation reports for the most recent information.
 Methodology and Data Interpretation
