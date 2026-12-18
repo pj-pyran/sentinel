@@ -30,37 +30,3 @@ Ta’iz (321 HHs) – Dhubab (90 HHs), Al Waziyah (41 HHs), Al Mudhaffar (36 HHs
 Al Hodeidah (74 HHs) – Al Khukhah (31 HHs), Hays (27 HHs), At Tuhayta (7 HHs) districts.
 
 IOM identified 828 additional households displaced in the previous reporting period, which covered 29 November - 05 December 2026, in the governorates of Aden (449 HHs), Lahj (173 HHs), Ta'iz (92 HHs), Ma'rib (56 HHs), Abyan (25 HHs), Hadramawt (17 HHs), and Shabwah (16 HHs). These figures have been added to the cumulative displacement total recorded since the beginning of the year.
-
---- Report 3: FAO (2026-12-15) ---
-Overview:
-During the second dekad of December 2026, Yemen will continue to experience a gradual decrease in precipitation and temperatures, in line with seasonal trends. While predominantly dry weather supports post-harvest storage, severe nighttime cooling and recurrent frost episodes pose considerable risks to irrigated vegetables, fruit orchards, coffee, qat, and livestock across the Northern and Central Highlands
-Key Concerns:
-
-Precipitation: Dry conditions are expected to dominate across the Central Highlands, Eastern Plateau, and Tihama Coastal Plains, with cumulative dekadal rainfall remaining below 5 mm. In contrast, episodic showers reaching up to 40 mm are anticipated across Socotra Island. Despite overall dryness, forecast models from the International Research Institute for Climate and Society (IRI) indicate slightly wetter-than-average tendencies relative to the long-term mean, most pronounced across the Central Highlands and northern parts of the Eastern regions.
-Temperature: Amid seasonal cooling ahead of winter, temperatures are expected to show contrasting spatial patterns. While above-average temperatures are likely across coastal areas (with probabilities exceeding 80%), minimum temperatures are projected to drop to 2–4°C across the Northern and Central Highlands, creating a localized, low-probability risk of frost episodes (Fig. 1A).
-
-Implications on Agricultural Livelihoods
-Based on the weather projections, several implications for agricultural livelihoods are anticipated across Yemen:
-Crops and Horticulture
-
-Highlands: Severe frost—predominantly nocturnal—is expected to pose a high risk of freezing damage, leaf scorching, and yield loss to frost-sensitive irrigated winter crops, coffee, and qat.
-Coastal Plains: Mild daytime temperatures favor winter vegetable and fruit production, although elevated humidity will increase pest and disease pressure, while minimal rainfall keeps irrigation requirements high.
-Eastern Plateau and Desert Regions: Rainfed cropping remains dormant. Irrigated winter wheat, citrus, and date palms rely entirely on groundwater extraction, compounding aquifer depletion and fuel or solar pumping costs.
-
-Livestock and Rangelands
-
-Highlands: Freezing overnight temperatures heighten the risk of cold stress and respiratory illness among newborn livestock in poorly insulated shelters, while depleted rangelands increase reliance on stored crop residues and fodder.
-Lowlands and Desert Rangelands: Drying rangelands and scarce surface water points are forcing pastoralists in Al Jawf, Ma’rib, Shabwah, and interior Hadramawt to rely more heavily on water trucking and supplementary concentrate feeding, squeezing household livestock margins.
-
-Fisheries
-
-Red Sea, Gulf of Aden, and Arabian Sea: Sea conditions remain generally favorable for artisanal fishing, though seasonal northeasterly monsoon winds may generate moderate swells around Socotra, warranting routine caution for small boats.
-
-Recommendations and Coping Strategies
-To mitigate these anticipated risks, FAO and partners recommend the following targeted actions:
-
-Authorities: Issue localized frost advisories across highland governorates, coordinate responses to increased pest pressure along the Red Sea and Gulf of Aden coastal plains, and enforce water-saving irrigation measures in groundwater-stressed basins.
-Local Agricultural Offices and Extension Services: Guide highland farmers on immediate frost protection (light evening/pre-dawn irrigation, mulching, row covers/plastic tunnels for nurseries and potatoes, and controlled orchard smudging during clear, calm nights) and promote integrated pest management (IPM) against fungal diseases in Tihama.
-Livestock and Veterinary Services: Advise herders to draft-proof night shelters, keep newborn and pregnant animals indoors overnight, supply high-energy supplementary feed (urea-treated straw, fodder blocks), and administer preventive vaccinations and treatments for cold-induced respiratory illnesses.
-Fishery Associations and Coastal Authorities: Check daily marine wind forecasts for the Gulf of Aden and Socotra before boats depart offshore, and strengthen cold-chain storage to curb post-harvest losses.
-Humanitarian and Development Partners: Expand early warning outreach via SMS, community radio, and Farmer Field Schools, and provide emergency frost-protection supplies (plastic sheeting, mulch, cold-tolerant seeds) alongside livestock fodder.
