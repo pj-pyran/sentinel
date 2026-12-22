@@ -1,33 +1,29 @@
 Crisis / situation: Yemen
 
---- Report 1: IFRC (2026-12-18) ---
-A. SITUATION ANALYSIS
-Description of the crisis
-Renewed hostilities across Yemen have sharply worsened an already severe humanitarian crisis. Escalations intensified from August 2026 and has affected several governorates in Yemen, compounding more than a decade of conflict, economic deterioration and weakened public services. The United Nations and humanitarian organizations report that 22.3 million people require humanitarian assistance and protection in 2026; the latest escalation has added large-scale displacement, conflict-related casualties and further disruption to essential services.
-By December 1, the Health Emergency Operations Centre (HEOC) had recorded 13,924 conflict-related casualties, including 11,464 injuries and 2,460 deaths. These figures are provisional and are likely to understate the actual toll.
-Population movement and displacement
-As of 11 December 2026, IOM’s Displacement Tracking Matrix (DTM) had recorded more than 400,000 as a result of the escalation in western Yemen, including more than 77,163 people displaced in November alone.
-Separately, the Ministry of Foreign Affairs and Expatriates reported approximately 80,000 displaced households by the end of September 2026. These figures reflect different reporting periods, geographic coverage and data collection methodologies and should not be aggregated or interpreted as representing Yemen’s total internally displaced population.
-The UN Joint Statement on Yemen, 1 December, reported that around half of those displaced were children, approximately one-third of displaced households were headed by women, and many families had already experienced displacement. These figures represent displacement recorded by DTM in the areas covered by the escalation dataset and should not be interpreted as Yemen’s total internally displaced population. New arrivals are placing additional pressure on already overstretched host communities and displacement sites. UNHCR reported on 23 November that around 75 per cent of displaced families were living in displacement sites, where access to basic services and humanitarian assistance was under increasing pressure.
-Repeated displacement, loss of assets and income, and separation from livelihoods and support networks are further weakening household coping capacity and making it harder for families to meet their basic needs.
-Humanitarian access and essential services
-Humanitarian access and supply routes remain severely constrained. Food, fuel, cooking gas, medicines and clean water are reported to be running low in several governorates. Hospitals are only partially functional or have stopped operating, and only few continue to provide maternal health services. UNICEF has also reported that water production fell by nearly 50 per cent, while food and fuel prices more than doubled; shortages of medicines, fuel, medical oxygen and electricity are threatening emergency, maternal and newborn care. Disruption to roads and supply corridors is affecting both humanitarian deliveries and civilians’ access to essential goods and services.
-Humanitarian outlook
-Continued hostilities, restricted humanitarian access and disruption of commercial supply routes are expected to sustain displacement and further deteriorate humanitarian conditions in the coming months. More than 18.3 million people across Yemen were facing acute food insecurity as of 1 December 2026, with three in four households in accessible areas reportedly unable to meet their basic food needs.
-FEWS Net October 2026 assessment projects emergency levels of food insecurity (IPC Phase 4) in Al Hudaydah, Hajjah, Ta’iz and Lahj through May 2027. A credible risk of Famine (IPC Phase 5) has been identified in Ta’iz City between February and May 2027 should existing conditions persist and access restrictions intensify. This remains a conditional risk rather than the most likely projected outcome.
-The anticipated increase in rainfall and associated risk of localised flooding may further exacerbate vulnerabilities, particularly in displacement sites, where 36 per cent of 1,907 assessed displacement sites were identified as frequently affected by severe flooding.
-These overlapping risks underscore the importance of maintaining emergency response readiness, replenishing relief stocks and ensuring flexible assistance arrangements that can adapt to changing population movements, humanitarian access and emerging needs.
+--- Report 1: UNHCR (2026-12-22) ---
+Highlights
+▪ Hostilities continue to force families to flee, with an estimated 412,0001 people newly
+internally displaced across Yemen since 1 August. Since 15 November, over 8,600 refugees
+have fled Kharaz camp for Aden, with an estimated 700 remaining in the camp. UNHCR is
+scaling up its emergency response amid access challenges.
+▪ As of 20 December, 4,593 arrivals from Yemen had been recorded, with 83% of profiled
+individuals registered. The Markazi site extension has been completed, with 350 tents
+installed, while preparations continue to accommodate additional arrivals.
+▪ Arrivals from Yemen reached 1,773 individuals as of 20 December, an increase of 141
+(9%) since 16 December. Puntland recorded the majority (1,466 arrivals), while authorities
+warned of up to 5,000 additional arrivals from Aden in the coming weeks, raising urgent
+reception and protection needs
 
---- Report 2: FAO (2026-12-17) ---
-Agricultural households in need of assistance
-In November, an estimated 821 104 agricultural households were in need of urgent food and livelihood support. This was split fairly evenly between internationally recognized government-controlled areas and areas controlled by the Sana’a-based authorities. These households need external support to prevent further food security and livelihood degradation.
-Persisting critical food security situation for agricultural households
-The overall food security and livelihoods situation of agricultural households in Yemen continues to be a very serious concern. The summer crop harvest has done little to improve access to food despite favourable prospects, with almost 75 percent of households classified as highly food-insecure in November, similar to the pre-harvest period.
-Economic shocks and income decline
-Yemen’s weak economic outlook for 2026 is also reflected at household level as almost one-third of the agricultural households reported loss of work as a critical shock. Income decline compared to the same period last year was widely reported by two-thirds of agricultural households. Nearly half of the agricultural households relied primarily on casual farm and off-farm work over the six months preceding the survey. About two-thirds reported earning less from their main income source than in the same period a year earlier. In November, nearly half relied primarily on casual work, with 25 percent citing off-farm work and 23 percent citing farm work as their main source of income.
-Crisis and emergency coping
-In November, 85 percent of agricultural households fell into the crisis or emergency livelihood coping categories, including 14 percent in the emergency category. Twenty- two percent had consumed seed stock held for next season.
-Crop livestock and fish production problems
-Marginal improvements were observed in the proportion of households reporting significant crop and livestock production problems compared to July 2026, although the level remains very high at 85 percent and 70 percent respectively. The main difficulties related to lack of irrigation for crop producers and access to feed for livestock producers. The proportion of fishing households facing production difficulties increased by 14 percentage points.
-Expressed needs of agricultural households across Yemen
-About 95 percent of agricultural households expressed a need for assistance in the coming months. The provision of seasonal agricultural support is critical to improving access to food and agricultural livelihoods. While 34 percent of households requested food assistance only, agricultural livelihood support appeared in 41 percent of the assistance packages requested by the households, usually in combination with non-farm and/or food assistance.
+--- Report 2: FAO (2026-12-20) ---
+SHORT-TERM OUTLOOK AND IMPLICATIONS ON FOOD SECURITY:
+Acute food insecurity in Yemen is projected to worsen through early-to-mid 2027 as import dependency, climate shocks, funding shortfalls, and regional spillovers compound renewed conflict. Food Security Agriculture Cluster (FSAC) briefings put humanitarian needs about 18.9 million people—roughly 67% in SBA-controlled areas and 33% in GoY-controlled areas—including over 820,000 households requiring urgent agricultural emergency support. Since July (and intensifying from September across Ta’iz, the western coast, and southern flashpoints), fighting, displacement, and road/maritime disruptions have driven up fuel and freight costs while constraining humanitarian assistance. Combined with measles and cholera risks and humanitarian assistance cuts, prolonged blockade conditions affecting over one million people in Ta’iz and nearby areas since late September pose a credible risk of Famine (IPC Phase 5) without immediate access and scaled-up assistance.
+KEY HIGHLIGHTS:
+
+EXCHANGE RATES: Currency stability continued. In GoY-controlled areas, the Yemeni rial held broadly steady in November—trading roughly 4% stronger year-on-year and 10% above its three-year average.
+FOOD PRICES: Modest Decline in Key Imported Food Prices. Imported wheat flour and basmati rice prices fell by 2.0% and 2.2% month-on-month, respectively. Sunflower oil edged down 1.0%, while kidney bean prices ticked up slightly by 0.7%.
+MINIMUM FOOD BASKET (MFB): Food basket costs eased slightly. The minimum food basket edged down 1.2% month-on-month, yet remained 13.4% above a year earlier—keeping household food affordability under strain.
+FOOD AND FUEL IMPORTS: Wheat Imports Rebound as Southern Ports’ Fuel Arrivals Drop. Recorded wheat and flour imports rose 19.8% nationally, driven by a rebound in arrivals at southern ports. Over the same period, combined recorded petrol and diesel arrivals at southern ports fell 30.2%, while petrol and diesel import data for northern ports remained unavailable.
+FUEL PRICES: Fuel Prices Climb Further Above Last Year’s Levels. Diesel and petrol prices rose 3.5% and 5.1% month-on-month, respectively, staying roughly 59% and 50% above year-ago levels.
+TERMS OF TRADE (ToT): Wage Terms of Trade Improve, Yet Purchasing Power Lags. Agricultural and casual labor-to-wheat-flour terms of trade rose by 16.4% and 10.9%, respectively. Even so, casual labor purchasing power remained 16.7% below last year’s levels, with employment opportunities still constrained across conflict-affected areas.
+CASUAL LABOR WAGE RATES: Mixed Gains in Agricultural and Casual Labor Wages. Agricultural and casual labor wages rose 14.1% and 8.7% month-on-month, respectively. Year-on-year, agricultural wages stood 16.8% higher, while casual wages remained 4.6% below last year’s levels.
+LIVESTOCK PRICES: Small Ruminant Prices Dip Slightly, Remaining Above Multi-Year Averages: Goat and sheep prices fell by 2.8% and 2.0% month-on-month, respectively. Year-on-year, goat prices stood 2.9% lower while sheep prices were 1.5% higher, with both remaining above their three-year averages.
