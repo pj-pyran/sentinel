@@ -1,6 +1,13 @@
 Crisis / situation: Lebanon
 
---- Report 1: IFRC (2026-12-22) ---
+--- Report 1: OCHA (2026-12-23) ---
+HIGHLIGHTS
+
+Critical gaps in heating support for collective shelters. A recent Site Management Coordination winterization assessment found that 16 of 22 Collective Shelters located at 800 meters and above, where exposure to cold is most severe, have no or insufficient heating. Overall, 86% of collective shelters assessed reported no or insufficient heating.
+Persistent movement restrictions and limited access to essential services exacerbate protection risks in isolated villages. Key concerns include heightened GBV risks, disruption to education and rehabilitation services for children, barriers to obtaining civil documentation, and the rising cost of essential goods.
+Joint NGO assessment across six governorates underscores that continued displacement and population returns are placing additional pressure essential public services such as water networks, electricity supply, roads and solid waste management, among others.
+
+--- Report 2: IFRC (2026-12-22) ---
 Description of the Event
 Date of event
 08-12-2026
@@ -9,13 +16,13 @@ On 8 December 2026, Lebanon experienced a sharp nationwide escalation of civil u
 The escalated unrest has primarily concentrated in Beirut and Mount Lebanon—including central Beirut (Grand Serail/Riad al-Solh, Martyrs' Square, Zoqaq al-Blat, Ring Bridge, Salim Salam, Bechara el-Khoury), Hamra, Raouche, Mar Elias, Tayouneh, Galerie Semaan, Dahieh (southern suburbs), the Beirut Airport highway, Choueifat, Hazmieh, and northern Metn—with recurrent roadblocks, sit-ins, and convoys also affecting South Lebanon (Tyre, Haret Saida), Nabatieh, Bekaa (Zahle, Chtaura), and Baalbek-Hermel.
 As of 17 December 2026 (nine days after the 8 December trigger), cumulative incidents since the onset of tensions have resulted in approximately 150 injured security personnel (as of 14 December), one soldier killed in a hit-and-run amid roadblocks on 1 December, and civilian demonstrators and residents requiring first aid or hospital care for tear gas inhalation, rubber-bullet injuries, and blunt trauma. Heavy tear gas deployment in densely populated residential alleys (such as Zoqaq al-Blat) and near the emergency entrance of Al- Rasoul Al-Aazam Hospital has heightened respiratory risks for bystanders and obstructed emergency medical access, while closures along the Costa Brava landfill access road have caused solid waste to accumulate in Beirut. These acute disruptions compound pre-existing vulnerabilities across communities already coping with severe economic hardship, mid-December winter storms, ongoing hostilities in southern Lebanon and Baalbek, and protracted displacement (with approximately 290,104 people remaining internally displaced nationwide as of November 2026). Following the 8 December escalation, an estimated 100,000 people are directly affected and 25,000 people are in need of urgent humanitarian and emergency medical support—needs expected to intensify further with a major rally called in Downtown Beirut for 20 December 2026, exceeding LRC's routine domestic response capacity.
 
---- Report 2: UNFPA (2026-12-21) ---
+--- Report 3: UNFPA (2026-12-21) ---
 The humanitarian situation in Lebanon remains fluid. In southern Lebanon, continued military activity and movement restrictions have impeded the return of displaced residents. As of 11 December, 290,104 people remained displaced, including approximately 8,100 people residing in 111 collective shelters. Protection concerns remain acute in collective shelters and hard-to-reach communities.
 Since the onset of the crisis on 2 March, UNFPA and its implementing partners have reached 58,940 women and adolescent girls with sexual and reproductive health services, including supporting 5,602 women to access facility-based deliveries. UNFPA has also supplied inter-agency reproductive health kits to hospitals and primary healthcare centres to cover the needs of approximately 50,000 women of reproductive age.
 UNFPA reached around 61,600 internally displaced people with information and services for gender-based violence, including close to 13,900 people who received specialized support. A total of 41,144 dignity kits containing a three-month supply of essential items to maintain hygiene and health have been distributed to women and adolescent girls.
 As of 11 December, only 28 per cent of the US$25 million UNFPA required for humanitarian response in Lebanon has been received, leaving a critical funding gap of US$18.1 million.
 
---- Report 3: WFP (2026-12-21) ---
+--- Report 4: WFP (2026-12-21) ---
 KEY HIGHLIGHTS
 
 To sustain assistance over a longer period and maximize the use of available resources, WFP reduced the number of Syrian refugees receiving cash assistance from 280,000 to 243,000 refugees, covering just 61 percent of the refugees eligible for assistance.
