@@ -1,23 +1,78 @@
 Crisis / situation: Pacific: Drought - Sep 2026
 
---- Report 1: WFP (2026-12-18) ---
-KEY HIGHLIGHTS
-• Drought impacts are intensifying across the Pacific. Three countries have declared drought emergencies, with worsening water shortages and agricultural losses threatening food security and livelihoods through mid2027. The ongoing cyclone season compounds these risks.
-• WFP is delivering operational support to government-led responses. Emergency supplies have reached Tonga, telecommunications equipment has been deployed to Tonga and Fiji, and drought impact assessments in Fiji are informing government targeting and response planning.
-• WFP is preparing to scale up targeted assistance as needs emerge. Cash transfer arrangements and implementing partnerships are being developed, supported by augmented logistics, telecommunications, and monitoring capacities.
+--- Report 1: Govt. Tonga (2026-12-23) ---
+Response Highlights
+Tongatapu Water Distribution
 
---- Report 2: Govt. Fiji (2026-12-17) ---
-National response and actions
+NDRMO continues to facilitate free water trucking services to communities and households, with recipients bearing only the cost of the water supplied.
+Through ongoing coordination with District and Town Officers, a total of 28 communities have reported the status of their community water tanks to the National Emergency Operations Centre (NEOC). Of these, 19 communities have reported that their community water tanks are empty. A detailed breakdown is provided in the attached Annex.
+The ADV Reliant continues to support drought response operations at Vuna Wharf, with 20,000 litres of water currently available onshore and ready for distribution during the period of 16–18 December 2026.
+To date, NDRMO has facilitated the delivery of 71,000 litres of water to communities in response to water assistance requests.
+NDRMO received humanitarian relief supplies from the New Zealand Defence Force (NZDF) at Fua’amotu International Airport to support ongoing drought response operations. The consignment comprised the following:
 
-Day 28 of 30. The State of National Disaster runs from 18 November to 17 December 2026. NEOC remains at
-RED. The operational period covers 7–15 December.
-National water supply. 29 of 44 monitored sources are critical. WAF reports a 21.83 million L/day production
-deficit affecting approximately 31,348 people. Vaturu Dam stands at 520.410 m, within Level 3 reserves, and
-could reach the 519 m floor around 3 January without significant rain.
-Water deliveries. WAF land carting has reached 75.5 million L since 30 October. Government Shipping Services
-reports 3,767,086 L delivered by sea cumulatively, including 495,000 L this period. MLC Vatulawa is replenishing at Waiyevo Jetty. Sigavou is undergoing trials ahead of planned sign-off in January.
-Power and weather. Monasavu stood at 725.90 m at 1400 hrs on 15 December, 5.90 m above the minimum
-safe operating level. EFL relies heavily on thermal generation and has received FJD 19.66 million in government support. The SITREP reports a strong wind warning for Lomaiviti, Kadavu and Lau waters and an active trough approaching Rotuma.
-Agriculture and food security. Of 6,752 applicant households, 4,560 have been verified and 2,192 are pending.
-Of those verified, 2,347 are severely affected and 2,260 are prioritised for immediate support. The cluster carted
-60,800 L for livestock across 22 operations and placed one 5,000 L tank on Batiki
+280 Family Hygiene Kits (containers)
+680 Mother and Infant Kits (containers)
+59 Tarpaulins (bundles)
+74 Collaspsilbe Water Containers (cartons)
+2 Diesel Generators (single heavy duty)
+
+
+
+Ha’apai Water Distribution
+
+Preparations are underway for the deployment of the ADV Reliant to provide further water assistance to drought-affected communities. Ongoing consultations with District and Town Officers are being undertaken to ensure effective coordination of water distribution and associated logistical arrangements. The vessel is expected to depart Tongatapu later this week.
+The Tonga Red Cross Society (TRCS) is progressing operational and logistical preparations for its deployment to the Lulunga Island Group to support emergency water assistance and address the immediate water needs of drought-affected communities.
+
+Niuatoputapu &amp; Niuafo’ou Response
+
+The VOEA Late successfully delivered humanitarian assistance to the Ongo Niua Island Group during the period of 14–15 December 2026. Details of humanitarian relief supplies delivered to Niuafo’ou were previously reported in Situation Report No. 12.
+Niuatoputapu received the following humanitarian assistance to support ongoing drought response operations:
+
+70,000 litres of bulk water for replenishment of water tanks;
+162 individual bottles of drinking water (600 ml);
+1,415 individual bottles of drinking water (1.5 litres); and
+400 packs of bottled drinking water (1.5 litres).
+
+
+
+Tax Exemption and Customs Clearance
+
+NDRMO continues to coordinate with the Ministry of Revenue and Customs to facilitate tax exemption requests under the State of Emergency.
+Between 26th November and 15th December 2026, NDRMO processed a total of 398 tax exemption requests.
+
+Permits under the National Conditions and Directions
+
+NDRMO continues to coordinate the processing of permit applications for construction activities, mass gatherings and car wash operations under the National Conditions and Directions.
+Joint assessment and approval forms have been developed to facilitate technical assessment and inter-agency coordination prior to final approval.
+Coordination with relevant technical agencies and Tonga Police supports the implementation and enforcement of the National Conditions and Directions.
+Joint assessment and approval forms have been developed to facilitate technical assessment and inter-agency coordination prior to final approval) Ministry of Infrastructure, Ministry of Health, Tonga Water Board and Tonga Police.
+
+Action Plan Execution
+
+Consultations with local authorities in Tongatapu and Ha’apai remain ongoing to coordinate water delivery and distribution arrangements, utilizing designated community halls and evacuation centres as distribution points.
+The Australian Defence Vessel (ADV) Reliant departed Tongatapu for the Ha’apai Island Group on 16 December 2026 to support ongoing emergency water assistance and humanitarian response operations.
+Arrangements are underway to secure additional water storage tanks to facilitate the reception, storage and effective distribution of water supplied by ADV Reliant.
+Coordination remains ongoing to implement revised water distribution arrangements for Niuafo’ou and Niuatoputapu, aimed at sustaining emergency water assistance and ensuring continuity of supply over the next three months.
+Through bilateral arrangements with commercial vessel operators, the Kelesi vessle departed Tongatapu on 16 December 2026, transporting humanitarian relief supplies, including bottled drinking water, to the Ongo Niua Island Group.
+Ongoing coordination with Non-Governmental Organisations (NGOs), particularly those registered under the Tala Kei Kapa Project, continues to consolidate information on humanitarian response activities, assistance provided and geographical coverage across Tonga. This will support the identification of response gaps, minimise duplication of assistance and strengthen overall drought response coordination.
+
+--- Report 2: Govt. Tonga (2026-12-23) ---
+Situation Overview
+1.1 Key Highlights
+
+To date, 1,633,078 litres of water have been delivered across six reporting areas, comprising 1,549,660 litres of desalinated water (94.9%) and 83,418 litres of bottled water (5.1%). Desalination operations have served a total of 397 households across four island groups.
+Ha’apai continues to account for the largest share of national water assistance, receiving 843,592 litres (51.7%) of total confirmed water deliveries, while Tafahi remains the only reporting area with no confirmed water delivery recorded.
+NDRMO continues to provide free water trucking services across Tongatapu to support household and community water needs, with the cost of water borne by the recipients.
+Note: The third statement should be retained subject to confirmation from the Logistics Cluster. Distinguishing between free transportation and the cost of water itself is important for accurate operational reporting.
+
+1.2 State of Emergency Status
+
+The declaration of a State of Emergency has been renewed pursuant to Section 8 of the Disaster Risk Management Act 2021, effective from 11:00 am on Thursday, 17 December 2026, to 11:00 am on Thursday, 14 January 2027, in response to the ongoing drought conditions.
+
+1.3 Affected Areas
+
+The ongoing drought is affecting all island groups across Tonga, with varying levels of severity. Access to safe drinking water and water for essential household use remains a priority, particularly for remote and vulnerable communities. Response efforts continue to be guided by assessed needs and emerging impacts.
+
+1.4 Current Drought Conditions
+
+Groundwater Resources: Declining groundwater levels, as reported by the Ministry of Lands and Natural Resources
