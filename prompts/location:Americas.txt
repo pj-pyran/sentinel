@@ -1,10 +1,18 @@
 Crisis / situation: Americas
 
---- Report 1: PAHO (2026-06-19) ---
-No summary available.
+--- Report 1: PAHO (2026-12-22) ---
+ln the epidemiological week (EW) 47 of 2026, a total of 2,180,757 suspected cases of dengue were reported, resulting in a cumulative incidence of 215 cases por 100,000 population. This represents a decrease of 49% compared to the same period in 2025 and 57% compared to the average of the last 5 years. Figure 1 shows the trend of suspected dengue cases as of EW 47.
+Out of the 2,180,757 reported dengue cases in the Region, 692,430 cases (31%) were laboratory-confirmed, and 4,996 (0.2%) were classified as severe dengue. A total of 815 deaths have been recorded, resulting in a case fatality rate (CFR) of 0.037%.
+21 countries and territories within the region reported dengue cases in epidemiological week (EW) 47, accounting for 55,292 new suspected cases. Of these, 206 were classified as severe dengue (0.4%), and 40 deaths reported, yielding a case fatality rate of 0.072%. The distribution of cases by country is detailed in Table 1.
+Analysis by subregion
+Central America and Mexico Sub-region. A total of 4,563 new suspected dengue cases were registered in EW 4 7 As of this week, the subregion exhibits an decrease of 28% compared to the same week in 2025 and 61% compared to the average of the last five years (Figure 3). The cases reported this week by Costa Rica represent an increase of 26% compared to the previous four epidemiological weeks (Figure 2).
+Caribbean Sub-region. 216 new suspected dengue cases were registered in EW 47. As of this week, the subregion exhibits an decrease of 64% compared to the same week in 2025 and 74% compared to the average of the last five years (Figure 4 ). The cases reported this week by Republica Dominicana represent an increase of 28% compared to the previous four epidemiological weeks (Figure 2).
+Andean Sub-region. ln EW 47, 22,984 new suspected dengue cases were registered. As of this week, the subregion exhibits an increase of 41% compared to the same week in 2025 and 14% compared to the average of the last five years (Figure 5). The cases reported this week by Bolivia represent an increase of 41 %, Peru of 37%, Colombia of 15% compared to the previous four epidemiological weeks (Figure 2).
+Southern Cone Sub-region. 27,529 new suspected dengue cases were reported in EW 47. As of this week, the subregion exhibits an decrease of 59% compared to the same week in 2025 and 63% compared to the average of the last five years (Figure 6). The cases reported this week by Brasil represent an increase of 23%, Paraguay of 16% compared to the previous four epidemiological weeks (Figure 2).
 
---- Report 2: PAHO (2026-06-19) ---
-Situation Overview
-Between epidemiological week (EW) 1 and EW 23 of 2026 (ending on 13 June 2026), the Region of the Americas reported 22,324 confirmed measles cases from 17 countries and territories, including 38 deaths, representing a 207% increase compared to the same period in 2025. Mexico (11,532), Guatemala (6,895), the United States (2,073) and Canada (1,071) accounted for the majority (97%) of confirmed cases.
-During EW 21 and EW 22 of 2026, the Region of the Americas reported 827 new confirmed measles cases across seven countries and territories, representing a 29.1% decrease compared with the previous two-week period (EW19-20; 1,166 new cases). This decline was driven primarily by continued decreases in Canada and Mexico. The United States showed plateauing trends, while Peru's recent weekly case counts appear stable at the national level, with transmission remaining concentrated in Puno. Trends in Guatemala should be interpreted with caution, given possible reporting delays or updates in recent weeks.
-In the context of the upcoming FIFA World Cup 2026™, countries are encouraged to strengthen preparedness and prevention measures, particularly in host countries and in countries receiving travelers returning from areas with active transmission. This includes ensuring early detection and reporting of suspected measles cases, strengthening laboratory capacity for timely testing and confirmation, and maintaining timely investigation and response capacities.
+--- Report 2: PAHO (2026-12-22) ---
+C. Public health events managed
+During November 2026, a total of 13 new events pertaining to 11 Member States were managed for the Americas Region (Table 2), of which 11 were infectious-related, one was radionuclear-related, and one was undetermined. The infectious-related events were due to various diseases/conditions including malaria, avian influenza, norovirus, tuberculosis, and Candida auris, amongst others.
+[...]
+PAHO support and collaboration among Member States (IHR Article 44)
+During November 2026, there were 74 situations, of which some were not necessarily notifiable events under the IHR, that required collaboration and assistance either from PAHO or between and among Member States.

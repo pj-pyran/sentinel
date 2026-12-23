@@ -1,0 +1,35 @@
+Crisis / situation: Technological Disaster
+
+--- Report 1: UN RC Chile (2026-12-22) ---
+Date: 22 December 2026
+Reporting cut-off: Morning, 22 December 2026
+Location: Metropolitan Region of Santiago, Chile
+Incident: Mining-related water contamination affecting the Estero San Francisco and Río Mapocho
+Anglo American Sur S.A. – Los Bronces Mine
+Overview
+An environmental emergency originating at Anglo American’s Los Bronces copper mine has resulted in repeated discharges of mining-process solutions containing dissolved metals into the Estero San Francisco, a tributary of the Río Mapocho. The initial incident occurred on 25 November 2026, reportedly following an electrical failure affecting pumping and containment systems during exceptional snowmelt. Subsequent leaks and discharges, including a further significant incident on 19 December, have prolonged the emergency.
+As of 22 December, the main developments are:
+
+Anglo American reported that discharges into the Estero San Francisco ceased late on 20 December. Independent verification remains necessary.
+The Superintendency of the Environment (SMA) ordered a ten-day suspension of normal mining operations, effective 19 December.
+Six of eight drinking-water treatment plants dependent on the Mapocho remain closed as a precaution. Urban drinking-water supply is being maintained through alternative sources.
+Nineteen irrigation intakes along the Mapocho have been closed.
+Approximately 12,000–32,000 hectares of agricultural land may be affected, although estimates vary according to the definition of the area considered.
+
+The Metropolitan Region, with approximately 8 million inhabitants, is potentially concerned by the wider water-security implications; this does not mean that the population has been directly exposed to contaminated water.
+Regulatory investigations have identified significant deficiencies in water-management infrastructure, including pumping failures and several overflow and pipeline-discharge incidents. The SMA has initiated proceedings identifying three alleged environmental violations, classified as one very serious, one serious, and one minor. Potential sanctions include fines of up to USD 14 M, closure or revocation of environmental authorization.
+The full volume of pollutants was discharged, the extent of river contamination and the total area of environmental damage remain under investigation.
+
+--- Report 2: IFRC (2026-12-22) ---
+Description of the Event
+Date of event
+12-12-2026
+What happened, where and when?
+In the early hours of Saturday, 12 December 2026 (first information received at 03:30), a series of powerful explosions occurred at the &quot;Prva Iskra – Namenska&quot; defence industry factory in Barič, City Municipality of Obrenovac, City of Belgrade, Republic of Serbia. The incident resulted in loss of life, numerous injuries and significant damage to residential properties. The Ministry of the Interior ordered the immediate evacuation of all residents of Barič and parts of the surrounding settlements.
+According to the competent authorities, 1,772 residents of Barič and the surrounding settlements have received medical treatment within the national healthcare system for injuries sustained in the explosion. Barič has approximately 6,610 inhabitants (Statistical Office of the Republic of Serbia). The total affected population of Barič and the surrounding settlements (Mislođin, Umka, Jasenak, Draževac, Mala Moštanica and the town of Obrenovac) is estimated at 16,000, of whom an estimated 9,000 people (around 3,000 households) are in need of assistance.
+According to the Republic Geodetic Authority, there are approximately 2,000 residential buildings in Barič. The Ministry of the Interior reported that a large number of buildings and households have been damaged in Barič and the surrounding settlements, including Mislođin and Umka.
+The Belgrade Institute of Public Health has advised that water from the Obrenovac water supply system must not be used for drinking until further notice; it may only be used for sanitary and hygiene purposes. The Faculty of Chemistry has advised residents of Barič and the surrounding area to wear N95 masks and to keep a safe distance from the factory, as increased concentrations of PM2.5 particulate matter and nitrogen oxides are expected after the detonation. Electricity Distribution of Serbia disconnected electricity throughout Barič as a precautionary measure and Serbia Gas shut down the entire gas distribution system in Obrenovac and the surrounding settlements.
+Traffic has been interrupted due to damaged infrastructure.
+The situation is ongoing. Evacuated residents are accommodated in temporary shelters (initially three primary schools in Obrenovac; as of 15 December, 347 people are accommodated in Halls 2 and 3 of the Belgrade Fair). With winter temperatures, no electricity or gas and no safe drinking water, the most urgent needs are shelter and emergency repairs, drinking water, food, hygiene items, health and psychosocial support.
+The State of emergency was declared on Saturday, 15 December 2026.
+The Red Cross of Serbia, in coordination with the Red Cross of Belgrade and the Red Cross of Obrenovac, launched its response operation on the same day.
