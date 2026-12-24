@@ -1,6 +1,13 @@
 Crisis / situation: occupied Palestinian territory: Floods - Nov 2026
 
---- Report 1: UNRWA (2026-12-23) ---
+--- Report 1: WFP (2026-12-23) ---
+HIGHLIGHTS
+
+Gaza’s markets remain fragile despite signs of recovery in November, supported by increased commercial inflows that helped stabilize food prices. However, limited household purchasing power continues to constrain access to food. The onset of winter, with heavy rainfall and flooding, is further exacerbating already difficult living conditions, increasing household vulnerabilities and compounding humanitarian needs.
+WFP continues to mitigate weather-related disruptions and sustain critical food assistance. However, funding shortfalls have already left 500,000 people in Gaza without monthly assistance since October, with further cuts expected in 2027, exacerbating food insecurity risks.
+Humanitarian access to Gaza remains severely constrained. With Kerem Shalom the only operational cargo crossing, access restrictions, congestion and adverse weather continue to disrupt cargo movements and delay humanitarian deliveries. Multiple entry points are urgently needed to sustain the scale, diversity and continuity of humanitarian assistance required by a population already facing immense hardship, while enabling more timely and efficient delivery across Gaza.
+
+--- Report 2: UNRWA (2026-12-23) ---
 Highlights
 The Gaza Strip
 
@@ -47,7 +54,7 @@ In the northern West Bank, more than 33,000 Palestine Refugees remain forcibly d
 UNRWA continued to distribute food assistance packages to Bedouin and herder communities in Area C[5] of the West Bank. Between 23 November and 15 December, 2,531 food parcels were delivered to 1,693 households affected by movement restrictions and economic hardship.
 UNRWA’s Social Safety Net Programme payment for the final quarter of 2026 was finalised, with 5,760 Palestine Refugee households across the West Bank receiving financial assistance from the Agency to meet their basic needs and alleviate economic hardship. The allocation totalled US$ 1,211,459.
 
---- Report 2: UNICEF (2026-12-22) ---
+--- Report 3: UNICEF (2026-12-22) ---
 Highlights
 
 The update highlights the worsening winter emergency in Gaza: heavy rain and strong winds damaged or destroyed shelters at 510 displacement sites, affecting about 48,000 households. Some 956,000 people live in displacement sites at risk of flooding. Ten children have reportedly died, including five from hypothermia, from flooding, hypothermia and shelter-related incidents since November, according to Ministry of Health reports that UNICEF has not independently verified.
