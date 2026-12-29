@@ -1,29 +1,30 @@
 Crisis / situation: Sudan
 
---- Report 1: IOM (2026-12-23) ---
-Between 11 January and 12 December 2026, an estimated 378,439 individuals (76,155 households) were displaced due to heightened insecurity across Blue Nile state.
+--- Report 1: WFP (2026-12-29) ---
+In November, WFP assisted 2.5 million people, including 478,000 people in areas classified as at Risk of Famine (RoF).
 
-The number of IDPs displaced due to insecurity across Blue Nile state increased by 51 per cent compared to 251,385 individuals, recorded on 25 November 2026.
-Over a quarter million IDPs (258,657 individuals) were reportedly displaced within the previous two months, between 15 October and 12 December 2026.
-The vast majority of newly displaced IDPs were recorded at locations within Blue Nile State (98%, 370,087 IDPs), while the remaining minority were recorded across seven other states in Sudan, including Aj Jazirah (4,683 IDPs), Sennar (1,206 IDPs), Khartoum (904 IDPs), Gedaref (449 IDPs), Northern (430 IDPs), Red Sea (430 IDPs), and White Nile (50 IDPs).
-Newly displaced IDPs were recorded primarily at informal gathering sites (58%), as well as schools and other public buildings (27%). A smaller proportion of newly displaced IDPs stayed with host families (13%), in formal camps (1%), or forms of rented accommodation (less than 1%).
-In total, Blue Nile state hosted over half a million IDPs (553,190 IDPs) by the end of November 2026.
 
-For further information on displacement across Sudan, see DTM Sudan Displacement and Return Snapshot (12). DTM reports on all events triggering displacement within Sudan via Early Warning Flash Alerts.
+November marked WFP’s lowest monthly reach in 2026, down from 3.4 million people in October. The decline reflects the combined impact of funding shortfalls, which forced WFP to cut emergency food assistance for 900,000 people from October through the end of the year, and severe operational constraints, including insecurity, fuel shortages, administrative restrictions and delayed clearances.
 
---- Report 2: IOM (2026-12-22) ---
-The Sudan Displacement and Return Snapshot includes information on internally displaced persons (IDPs) and returnees, based on data from over 13,000 locations, 185 localities, and all 18 states in Sudan.
-Main Findings
 
-An estimated 8,679,478 internally displaced persons (IDPs) were recorded across all 18 states.
-The states hosting the most IDPs were: South Darfur (1,761,040 IDPs), North Darfur (1,644,707 IDPs), and Central Darfur (1,001,700 IDPs).
-An estimated 5,510,562 returned individuals were recorded across ten states.
-The states hosting the most returnees were Khartoum (2,964,001 returned individuals) and Aj Jazirah (1,332,220 returned individuals).
-Eighty-one per cent of returnees moved back from internal displacement, while 19 per cent returned from abroad.
+WFP reached 1.1 million people with 11,000 mt of food through in-kind General Food Assistance (GFA) and provided USD 5.6 million to 897,000 people through cash-based transfers (CBT) and its Shock-Responsive Emergency Safety Net programme.
 
-Key Trends
 
-The number of IDPs decreased by 25 per cent compared to the highest-recorded displaced population, but increased slightly compared to the previous month (&lt;1%).
-The number of returnees increased by two per cent compared to the previous month.
+WFP provided nutrition assistance to 297,000 children under five and pregnant and breastfeeding women and girls (PBWGs) across 17 states and reached more than 232,000 schoolchildren, the highest monthly school feeding reach in 2026. In addition, WFP reached 3,000 people through resilience activities.
 
-For further information, see the DTM Methodological Note and the DTM Sudan Interactive Dashboard.
+
+In November, WFP maintained assistance in conflict-affected areas, supported newly displaced populations and advanced food deliveries through the Adré corridor.
+
+
+WFP also resumed school feeding in Khartoum and expanded agricultural support for the winter planting season.
+
+--- Report 2: UNHCR (2026-12-27) ---
+Situation Overview and Humanitarian Needs
+▪ According to the Blue Nile Emergency Room, approximately 79,000 people were newly displaced between 10 and 23 December 2026, bringing the total displaced since 1 November to approximately 298,000 people. Most were displaced from Geisan, Al Kurmuk, Baw and Wad Al Mahi localities.
+▪ On 25 December, a drone strike reportedly hit Al Salam IDP camp, approximately 6 km south of Damazine. According to initial reports, two internally displaced people (IDPs) and one international NGO contractor were killed, while 18 displaced people were injured. The incident highlights serious risks to civilian safety and humanitarian operations in the area.
+▪ Humanitarian needs continue to outpace available assistance, particularly in shelter, food, health, water, sanitation and hygiene (WASH), gender-based violence (GBV) and child protection. Reports of armed elements in displacement sites, coupled with limited services for people with specific needs, underscore the importance of strengthening protection monitoring, targeted assistance and measures to preserve the civilian character of IDP sites.
+▪ The security situation in Camp 6, hosting approximately 9,000 refugees, remained relatively calm. Essential services resumed following temporary disruptions linked to recent security developments, with humanitarian and government actors maintaining their operational presence to support the refugee population. In coordination, with the Commission of Refugees in Blue Nile State, refugee communities have been briefed on contingency planning measures. Health services remain overstretched, as the area’s only health also serves IDPs in surrounding villages.
+▪ As of 14 November 2026, authorities had recorded 113,493 Sudanese returnees (24,410 households) from South Sudan at Al Karama gathering sites 5–10.
+▪ Between 1 and 12 December, 521 Sudanese refugee returnees from South Sudan (93 households) had arrived through Joda border crossing point and settled in Al Karama 10.
+▪ During December, a new displacement site was established in Abshandi in Wad Al-Mahi locality, accommodating internally displaced families from Geisan who were previously hosted near Camp 6 and Dam Town 6, easing pressure on already strained health and water services in these two locations.
+▪ Despite improvements in service provision, critical humanitarian needs persist, particularly in shelter, water, sanitation, healthcare and food assistance. Protection risks remain acute, underscoring the need to strengthen civilian protection and ensure sustained access to specialised services, particularly for women and children.
