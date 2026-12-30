@@ -1,23 +1,21 @@
 Crisis / situation: Haiti
 
---- Report 1: IOM (2026-12-17) ---
-Haiti’s context remained marked by continued population movements and mounting humanitarian pressures in November 2026. Forced returns from neighboring and regional countries remained a significant driver of needs during the month, with the cumulative number of forcibly returned migrants in 2026 exceeding 284,000 by the end of November. At the same time, armed violence continued to generate new displacement and protection concerns, further increasing demands on host communities and already stretched services. Heavy rainfall and flooding in southern Haiti further compounded vulnerabilities, causing damage to shelters, loss of household belongings, and disruption to livelihoods and access in affected communities. Against this backdrop, IOM and partners continued to support displaced populations, returning migrants, and host communities through life-saving assistance, while strengthening local capacities to respond to ongoing and emerging humanitarian needs and advance recovery and stabilization efforts where conditions permitted.
+--- Report 1: WFP (2026-12-30) ---
+KEY HIGHLIGHTS
+• In November, WFP reached 711,194 people, bringing its 2026 reach to more than 2.7 million people and surpassing its full-year 2025 coverage.
+• Renewed armed violence in Carrefour and Port-auPrince triggered a displacement crisis, forcing more than 30,000 people from their homes, according to IOM. With humanitarian access inside Carrefour still severely restricted, WFP will support government-led community kitchens to provide hot meals to families in areas receiving people fleeing the violence.
+• Haiti's UN Country Team approved the Integrated Supply Chain Operating Model, marking a significant step towards more integrated UN operations. Led by WFP and UNICEF, the initiative aims to consolidate transport, warehousing, customs clearance and fuel services, reducing duplication and improving the efficiency of humanitarian operations.
+• The expanding international security presence, including Salvadoran forces operating outside the Gang Suppression Force (GSF), continues to complicate humanitarian operations. As security operations intensify, timely notification and effective deconfliction remain essential to enable safe, predictable access to communities that assistance has not been able to reach.
+SITUATION OVERVIEW
+• Haiti remains one of FAO and WFP’s most concerning hunger hotspots for December 2026 to May 2027. In November, insecurity continued to disrupt markets and livelihoods, while flooding in the south added pressure on farming households.
+• Following the latest IPC findings indicating record levels of food insecurity, further analysis confirms acute malnutrition is expected to worsen through 2027, affecting over 250,000 children under five. In line with GAM findings, results indicate a marked deterioration in urban and peri-urban areas, as the main drivers of this deterioration include armed violence, displacement and persistent food insecurity, which are disrupting access to food, health and nutrition services.
+• November marked a significant shift in Haiti’s security environment, with intensified operations and an estimated 4,500 international security personnel deployed, including a substantial Salvadoran contingent operating separately from the Gang Suppression Force (GSF). Operations expanded across Port-au-Prince and Artibonite, targeting gangcontrolled areas and strategic corridors linking the capital to the rest of the country. In Martissant, a critical gateway to southern Haiti, renewed operations raised prospects of restoring connectivity but also triggered the displacement of 2,021 people, illustrating the continued humanitarian consequences of security operations.
+• Despite reported territorial gains, improvements in civilian safety and humanitarian access remain limited, while prolonged insecurity continues to disrupt essential services, markets and livelihoods. With only 24.5 percent of health facilities nationwide fully functional, according to WHO, and flooding further affecting agricultural livelihoods in southern Haiti, the humanitarian situation remains fragile.
 
---- Report 2: OCHA (2026-12-16) ---
-HIGHLIGHTS
-
-More than 30,000 people have been displaced by armed violence in Carrefour and Port-au-Prince since30 November, according to a partial count by the International Organization for Migration (IOM).
-The Directorate General of Civil Protection (DGPC) and the Economic and Social Assistance Fund (FAES) are organizing transport for displaced people to other communes in Ouest department and to Sud department.
-Diquini Adventist Hospital has been closed since 11December, and only the maternity ward and emergency department are still operating at Raoul Pierre-Louis Hospital in Carrefour.
-GOAL, Médecins Sans Frontières (MSF) and Mouvman Fanm Vizyonè Dayiti (MOFAVIDA) have suspended activities in and around Carrefour due to access and security constraints.
-About 127,027 children no longer have access to ducation in Carrefour, where about 90 per cent of schools are no longer operating, according to the Education Cluster.
-Markets in Carrefour are disrupted. According to the World Food Programme (WFP), the price of a cup (
-gobelet) of rice (14.5 ounces) has reportedly risen from about US$0.76 to $2.29 (100 to 300 gourdes) at some traders.
-
---- Report 3: UNICEF (2026-12-16) ---
+--- Report 2: UNICEF (2026-12-28) ---
 Highlights
-• Since 30 November, armed confrontations in the communes of Carrefour and Port-au-Prince, Ouest Department, have displaced an estimated 30,421 people (8,006 households), 70 per cent of whom are in displacement sites. Figures remain partial1 .
-• Children and families remaining in Carrefour face acute protection risks and severe disruptions to essential services. Some 16,000 displaced people are reported stranded at the Abraham/Karoli maritime terminal. Ongoing fighting in Gressier commune is also severely restricting humanitarian access.
-• UNICEF is scaling up assistance in Léogâne commune and supporting partner-led interventions in Gressier despite significant access constraints. As of 14 December, 273 hygiene kits had been distributed, approximately 623 displaced people reached with hygiene promotion and 138 people provided with essential primary health care services.
-• UNICEF is mobilizing additional emergency supplies and strengthening operational readiness to expand multisectoral assistance in displacement sites and host communities, and to reach affected populations in Carrefour and Gressier as access conditions permit.
-• Additional flexible funding is urgently needed to scale up child protection, education, water, sanitation and hygiene (WASH), health, nutrition and other cross-sectoral emergency interventions.
+
+Since 30 November, armed clashes in the communes of Carrefour and Port-au-Prince have displaced an estimated 39,000 people (10,855 households), 67 per cent of whom sought refuge in host communities, 18 per cent in displacement sites and 15 per cent who are stranded in two transit ports. Humanitarian access to Carrefour, a commune of more than 400,000 people prior to the latest escalation of violence, remains restricted.
+UNICEF is scaling up the provision of life-saving assistance and services in communes hosting the displaced, including Léogâne and Gressier. More than 25,600 liters of water and 700 hygiene kits have been distributed, 150 cartons of ready-to-use therapeutic food have been distributed, more than 270 people received primary healthcare via mobile clinics and 260 children benefitted from psychosocial support.
+UNICEF is mobilizing additional emergency supplies and finalizing additional partnerships to strengthen operational readiness and to expand the multisectoral assistance in displacement sites and host communities.
+An inter-agency Flash Appeal calls for US$ 60.1 million to deliver critical support to 184,000 affected by the violence and 340,000 people who require urgent help.

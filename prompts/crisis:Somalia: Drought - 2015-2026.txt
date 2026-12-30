@@ -1,15 +1,23 @@
 Crisis / situation: Somalia: Drought - 2015-2026
 
---- Report 1: WFP (2026-12-14) ---
-KEY FINDINGS
-The national total food and non-food basket costs US$209, 1.3 percent below a year ago and 0.5 percent below October, and has held above $200 since October 2025. This month, cheaper camel milk offset slightly dearer sorghum and cowpeas; over the year, lower sorghum and cowpea prices offset higher goat meat, rice and vegetable oil.
-Puntland recorded the sharpest rise in the food basket (+5.5 percent), as goat meat climbed 22 percent and sorghum 6 percent. In Somaliland, sorghum rose 20 percent after a below-average karan harvest [FEWSNET] and lower-than-expected market volumes [WFP field reports], but cheaper goat meat left the basket 3.7 percent lower. Nationally, camel milk fell 7 percent, consistent with the seasonal rise in deyr milk production [FEWSNET].
-Terms of trade improved for livestock keepers: a goat now buys 94 kg of sorghum, up from 82 kg in October and 88 kg a year ago. Goat prices rose 15.7 percent, led by Puntland (+51%) and Jubaland (+20%), consistent with better livestock body conditions and fewer distress sales during the deyr [FEWSNET]. A day's wage buys 7.6 kg against 8.9 kg a year ago (−15%), with wages flat.
-Diesel eased 4.5 percent to US$1.20 per litre, still 23 percent higher than a year ago and 29 percent above pre-Middle East crisis levels. Jubaland (−11%) and Southwest (−8%) led the fall, after Brent crude averaged 23 percent less in November than in October [EIA] as oil flows through the Strait of Hormuz recovered [AA].
+--- Report 1: WFP (2026-12-30) ---
+KEY HIGHLIGHTS
 
---- Report 2: OCHA (2026-12-14) ---
-Humanitarian needs in Somalia are rising but the resources needs to respond are dwindling, forcing humanitarian agencies to scale back assistance.
-Somalia is among global hunger hotspots of highest concern. An estimated 5.3 million people are facing acute food insecurity, while 1.92 million children are expected to experience acute malnutrition.
-With the 2026 Humanitarian Response Plan only 37 per cent funded, critical health, nutrition and food security services have been scaled back even as needs continue to rise.
-In 2027, an estimated 5.8 million people are expected to require humanitarian assistance, around 20 per cent more than in 2026. Sustained donor engagement and additional funding will be needed.
-The Somalia Humanitarian Fund (SHF) continues to play a critical role as a flexible financing mechanism, allocating US$25.87 million to meet urgent needs this year.
+An estimated 5.3 million people are projected to face Crisis or worse levels of hunger (IPC Phase 3+) through the end of 2026, including 1.46 million in Emergency (IPC Phase 4).
+The latest IPC analysis no longer projects a risk of famine among internally displaced people (IDPs) in Baidoa through December 2026. Baidoa IDPs remain in Emergency (IPC Phase 4), and acute malnutrition among IDP children rose from 16.1 to 18.2 percent between April and October 2026. Renewed conflict since 6 December threatens to worsen food insecurity, drive further displacement and restrict humanitarian access.
+Nutrition needs remain critical, with 1.92 million children under five and 155,000 pregnant and breastfeeding women projected to require treatment through June 2027, including 437,000 children with severe acute malnutrition (SAM).
+WFP's response capacity continues to shrink despite rising humanitarian needs. WFP plans to reach approximately 283,000 people per month through emergency and relief assistance in the first quarter of 2027, but assistance is expected to halt in April without additional funding.
+
+SITUATION OVERVIEW
+• Somalia faces a severe humanitarian crisis driven by climate shocks, conflict, displacement, rising costs and declining humanitarian assistance. Despite a slight improvement in IPC projections from 5.4 million to 5.3 million people facing IPC Phase 3+ through December 2026, recovery remains constrained by past droughts, household debt, depleted livestock holdings and limited livelihood opportunities, particularly among displaced populations and pastoral communities.
+• Localized flooding has affected vulnerable communities during the Deyr season, but declining rainfall and river levels have reduced immediate flood risks. Recent forecasts indicate predominantly dry conditions, with river levels below flood-risk thresholds along the Shabelle and Juba rivers. As seasonal rains subside, declining water availability and deteriorating pasture conditions remain concerns in drought-affected areas.
+• Conflict and insecurity continue to drive displacement and humanitarian needs across southern Somalia. Renewed fighting in Baidoa since 6 December displaced about 30,000 people, caused nine civilian deaths and 180 conflict-related injuries, damaged or looted five health facilities and much of the main market, and disrupted essential services and humanitarian operations. In Baidoa, the monthly food basket cost rose by a reported 14.2 percent, from about USD 146 to about USD 167. The daily wage remained at USD 5.
+• Between January and November, nearly 893,000 people were newly displaced nationwide, placing additional pressure on already-stretched resources and host communities. • Despite broadly functional markets, household purchasing power remains constrained. WFP's November market analysis shows that the national food and non-food basket cost USD 209, slightly below last year's level, while diesel prices remained 23 percent higher than a year earlier, increasing transport and delivery costs.
+
+--- Report 2: WFP (2026-12-29) ---
+KEY MESSAGES
+Market closed, then reopened. Fighting since 6 December has disrupted movement, services and humanitarian operations [1]. The main market closed for three days and reopened on 9 December; explosions destroyed much of it, including the cereal and vegetable sections, and traders sell from surviving shops and stalls [3].
+Prices are climbing within the week. The food basket rose from US$146 on 3 December to US$154 on 10 December and US$167 on 13 December (+14.2%), about 3 percent below the alert level. Goat meat drove most of the rise (US$5.00, then 6.00, then 8.00/kg); maize (+20%), sugar (+14%), vegetable oil (+11%), rice (+9%) and diesel (+8%) also rose.
+Local staples are holding. Red sorghum (US$0.70/kg), cowpeas and camel milk have not changed since 3 December. The rises are in meat and in goods that reach Baidoa by road, consistent with the closure of the Mogadishu–Burhakaba–Baidoa corridor [4].The road has since reopened, but the main market was severely damaged [7].
+Effects beyond Baidoa. Elsewhere in Southwest the basket moved little between 3 and 10 December (+1.1% on average), but goat meat rose in CeelBarde (+14%) and Afgooye(+9%). In Mogadishu it rose from US$5.50 to US$6.00/kg, which traders link to disrupted livestock supply from Baidoa [6].
+Purchasing power. Wages are unchanged at US$5.00 a day, so a day's work still buys 7.1 kg of sorghum but 0.6 kg of goat meat, against 1.0 kg on 3 December.A fare out of Baidoa now costs US$60–70, up from US$20 [8].
