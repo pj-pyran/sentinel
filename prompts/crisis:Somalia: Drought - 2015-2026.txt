@@ -1,6 +1,14 @@
 Crisis / situation: Somalia: Drought - 2015-2026
 
---- Report 1: WFP (2026-12-30) ---
+--- Report 1: FAO (2026-12-31) ---
+Review Summary:
+
+Another dry week across most of the country. During 22–29 December only two stations reported rain, both very light: Afgooye in Lower Shabelle (4.2 mm) and Bargaal in Bari (4.3 mm), each in one day. Satellite estimates (IMERG, 23–30 December) show almost no rain over the river catchments (0.2 mm upstream of Belet Weyne and 0.1 mm upstream of Luuq).
+Deyr season ends with 47 of 66 stations at or above normal. The Deyr (October–December) rainy season has come to an end. 47 of the 66 stations with a Deyr normal are at or above it, including Baidoa (432.7 mm, 188%) and Bualle (247.4 mm, 152%), while Botor (43%), Mogadishu (35%), Borama (16%) and Qulujeed (6%) remain below half of their Deyr normal.
+River levels continue to fall on both rivers, well below flood-risk levels. Jowhar fell from 2.55 m to 1.80 m during the week, 3.20 m below its moderate flood-risk level, and Belet Weyne from 2.48 m to 2.18 m, 4.32 m below its moderate level. On the Juba, Luuq fell to 2.12 m and Dollow to 2.12 m.
+Standing flood water persists in Jowhar district. Satellite flood mapping (22–29 December) detected about 27 km² of flood water in Jowhar district and about 4 km² in Balcad district, from earlier river breakages rather than from high river levels.
+
+--- Report 2: WFP (2026-12-30) ---
 KEY HIGHLIGHTS
 
 An estimated 5.3 million people are projected to face Crisis or worse levels of hunger (IPC Phase 3+) through the end of 2026, including 1.46 million in Emergency (IPC Phase 4).
@@ -14,7 +22,7 @@ SITUATION OVERVIEW
 • Conflict and insecurity continue to drive displacement and humanitarian needs across southern Somalia. Renewed fighting in Baidoa since 6 December displaced about 30,000 people, caused nine civilian deaths and 180 conflict-related injuries, damaged or looted five health facilities and much of the main market, and disrupted essential services and humanitarian operations. In Baidoa, the monthly food basket cost rose by a reported 14.2 percent, from about USD 146 to about USD 167. The daily wage remained at USD 5.
 • Between January and November, nearly 893,000 people were newly displaced nationwide, placing additional pressure on already-stretched resources and host communities. • Despite broadly functional markets, household purchasing power remains constrained. WFP's November market analysis shows that the national food and non-food basket cost USD 209, slightly below last year's level, while diesel prices remained 23 percent higher than a year earlier, increasing transport and delivery costs.
 
---- Report 2: WFP (2026-12-29) ---
+--- Report 3: WFP (2026-12-29) ---
 KEY MESSAGES
 Market closed, then reopened. Fighting since 6 December has disrupted movement, services and humanitarian operations [1]. The main market closed for three days and reopened on 9 December; explosions destroyed much of it, including the cereal and vegetable sections, and traders sell from surviving shops and stalls [3].
 Prices are climbing within the week. The food basket rose from US$146 on 3 December to US$154 on 10 December and US$167 on 13 December (+14.2%), about 3 percent below the alert level. Goat meat drove most of the rise (US$5.00, then 6.00, then 8.00/kg); maize (+20%), sugar (+14%), vegetable oil (+11%), rice (+9%) and diesel (+8%) also rose.
