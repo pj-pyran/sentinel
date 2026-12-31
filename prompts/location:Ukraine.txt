@@ -1,65 +1,28 @@
 Crisis / situation: Ukraine
 
---- Report 1: WFP (2026-12-18) ---
-HIGHLIGHTS:
+--- Report 1: UNHCR (2026-12-31) ---
+OPERATIONAL CONTEXT &amp; HIGHLIGHTS:
+• Throughout November, the Russian Federation (RF) continued large-scale missile and drone attacks across Ukraine, repeatedly targeting energy, transport and other critical infrastructure and causing significant casualties. According to the UN HRMMU, at least 337 civilians were killed and 1,372 injured in November 2026. Intense attacks damaged power generation and transmission facilities, disrupted electricity, heating and water supplies, and affected transport links, including major bridges in Kyiv. As temperatures dropped, repeated power outages and heating disruptions made it increasingly difficult for people to keep their homes warm and meet basic daily needs.
+• UNHCR and NGO partners are assisting the most vulnerable during the cold winter season as part of the broader interagency winter response, complementing Government efforts. UNHCR is providing cash assistance to help vulnerable people cover winter-specific needs, such as solid fuel, insulation support to keep homes warm, and winter-focused protection services.
+• Humanitarian personnel remain exposed to heightened risks, making the delivery of assistance particularly challenging. In November, two incidents following RF attacks affected UNHCR partners while implementing UNHCR’s programmes.
+• In the fifth year since the start of the Russian full-scale invasion of Ukraine, and more than 12 years since the war began, UNHCR’s programme in Ukraine increasingly aims to help war-affected and displaced people to find durable solutions, particularly through housing and strategic protection advocacy.
 
-WFP assisted an estimated 488,700 people across its activities in frontline areas of Ukraine in November.
-WFP is preparing for a three-month urban area winter response covering seven Ukrainian cities from January – March.
-As winter arrives, attacks targeting civilian infrastructure, including energy and food production facilities, are adversely affecting the civilian population, domestic food systems, and global food security.
-Security incidents in Ukraine affecting WFP and its cooperating partners are occurring at a rate nearly twice that of 2025, with 69 incidents recorded so far this year.
-
-SITUATION OVERVIEW
-Security Situation:
-
-As winter arrives in Ukraine, November saw a notable uptick in large-scale attacks targeting Ukrainian population centres and energy infrastructure.
-19-20 November saw one of the largest attacks on Kyiv in recent months, with 24 hours of near-constant attacks using drones, ballistic missiles, and cruise missiles. The attacks caused severe disruptions in water and heating supplies across multiple areas of the city.
-Across Ukraine, attacks also caused hundreds of civilian casualties, and damaged energy, transport, industrial, agricultural and residential infrastructure across several other regions, causing electricity outages, public transport disruptions and railway delays.
-
-WFP Impact:
-
-Security incidents affecting WFP and its cooperating partners are occurring at a rate nearly twice that of 2025, with 69 such incidents reported so far this year, already 92 percent higher than the 2025 total.
-
-Food Security Situation:
-
-Attacks against Ukraine’s food industry are negatively impacting the Ukrainian economy, destabilizing domestic food systems, and impacting global food security through upwards pressure on food prices.
-At least 62 attacks against food production facilities and warehouses have reportedly been recorded this year, nearly twice as many as over the past four years combined.
-The Security Council held a high-level meeting on Ukraine on 23 November, where the WFP Executive Director emphasized the global food security impacts of the Black Sea blockade, advocating for a new coordination mechanism to facilitate humanitarian grain shipments from Russia and Ukraine through the Black Sea.
-
---- Report 2: ACLED (2026-12-18) ---
-Ukraine Conflict Monitor  Update
-Russia strikes energy infrastructure and heat and power generation facilities across Ukraine, while Ukraine carries out strikes on Russia’s oil infrastructure.
-1,566 conflict events
-10% decrease compared to last week
-143 incidents of violence targeting civilians
-37% decrease compared to last week
-At least 89 civilians killed by targeted violence
-26% decrease compared to last week
-1,040 air- and drone strikes
-12% decrease compared to last week
-209 shelling events
-7% decrease compared to last week
-313 armed clashes
-3% increase compared to last week
-230 Russian attacks on civilian infrastructure
-9% decrease compared to last week
-Number of events and change compared to last week (per target):
-Education: 18 events
-Healthcare: 16 events
-Energy: 70 events
-Residential: 161 events
-
-Russia further increased pressure on energy infrastructure during the week, striking gas production and processing facilities, as well as heat and power generation facilities across multiple regions in Ukraine. These included strikes on gas production sites in the Dnipropetrovsk, Kharkiv, and Poltava regions, on oil and gas infrastructure in the Kirovohrad region, and on a combined heat and power plant in Kherson. The attacks left the country bracing for widespread power, water, and heating outages, as a separate attack on Kyiv’s water infrastructure left parts of the city without water. Further strikes are likely and risk disrupting ongoing repairs and maintenance of damaged infrastructure in winter conditions.
-Ukraine carried out multiple strikes on Russian oil infrastructure, including an oil depot in Krasnodar Krai, two oil-refining complexes in the Tyumen and Bashkortostan regions, and oil and gas facilities in the Leningrad region. Ukraine's strikes have reduced Russian refinery processing to post-Soviet lows and driven fuel shortages, which are expected to intensify further.
-
-
-
-9 Dec.
-Rostov, Russia — Ukraine strikes the Atlant Aero plant in Taganrog, which produces components for Russian attack drones, killing 16 people
-
-
-11 Dec.
-Zaporizhia — Russian strikes on public buses kill 27 civilians in Zaporizhia city
-
-
-11 Dec.
-Kyiv— A car bomb in central Kyiv city kills four, including three high-ranking Ukrainian service members
+--- Report 2: REACH (2026-12-29) ---
+Introduction
+Residents of frontline areas of Khersonska Oblast are entering their fifth winter since the full-scale invasion, with damaged
+housing, frequent power outages and continued attacks on energy infrastructure. While existing assessments provide
+quantitative data on the scale of winter-related needs in the oblast, less is known about how households approach winter
+preparations, how they expect to cope with winter conditions and disruptions to heating and electricity, and how these
+conditions impact their decisions to stay in place or relocate.
+In November 2026, REACH, in partnership with the NGO The Tenth of April, conducted a qualitative assessment of winter
+preparedness among residents of unsafe areas of Khersonska Oblast, defined as within 0 to 30 kilometres of the front line. The
+assessment aims to inform humanitarian actors involved in winter assistance programming in frontline areas of Khersonska
+Oblast, including efforts to adapt winter assistance, improve access to support for households with limited capacity to cope,
+and address barriers to temporary relocation.
+The assessment sought to answer four main research questions: 1. How are households preparing for winter 2026–2027,
+and what constrains their preparedness? 2. How do households expect to cope with prolonged disruptions to heating and
+electricity? 3. How do winter conditions factor into decisions to remain in the settlement or relocate? 4. How do these
+experiences vary by factors such as age, gender, disability and household composition?
+Data collection comprised 15 semi-structured interviews with residents of Kherson city and the village of Kyselivka, conducted
+between 1 and 14 November 2026. Interview data were analysed thematically, and findings are indicative and are not
+statistically representative of the wider population.
